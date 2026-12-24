@@ -39,3 +39,27 @@ INSERT INTO textos (clave, pais, titulo, texto)
   SELECT codigo || '-1', codigo, titulo, texto FROM paises WHERE titulo IS NOT NULL AND texto IS NOT NULL
   ON CONFLICT (clave) DO NOTHING;
 UPDATE preguntas SET texto = pais || '-1' WHERE texto IS NULL;
+
+-- Progreso de cada jugador. El id es el de su cuenta del gamehub
+CREATE TABLE IF NOT EXISTS jugadores (
+  id           text PRIMARY KEY,
+  nombre       text NOT NULL,
+  estado       jsonb, -- personaje, colores, complementos y mezclas
+  creado       timestamptz NOT NULL DEFAULT now(),
+  actualizado  timestamptz NOT NULL DEFAULT now()
+);
+
+-- Una foto por jugador, país y nivel. partida es el id del resultado en el gamehub: NULL si aún no se ha enviado
+CREATE TABLE IF NOT EXISTS fotos (
+  jugador    text NOT NULL REFERENCES jugadores (id) ON DELETE CASCADE,
+  pais       text NOT NULL,
+  nivel      smallint NOT NULL CHECK (nivel BETWEEN 0 AND 2),
+  personaje  smallint NOT NULL,
+  texto      text NOT NULL,
+  puntos     smallint NOT NULL,
+  imagen     bytea NOT NULL,
+  fecha      timestamptz NOT NULL DEFAULT now(),
+  partida    text,
+  intento    timestamptz,
+  PRIMARY KEY (jugador, pais, nivel)
+);

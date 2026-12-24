@@ -110,13 +110,13 @@ body.dis>:is(.side,#top,#chars,#stage,#tabs){-webkit-mask-image:var(--mk);mask-i
 <section id="mv" aria-label="Muro de recuerdos"><button id="mback" class="gho press">Volver a pintar</button><p id="mtx" class="glass" role="status"></p></section>
 <section id="trip" hidden aria-label="Viaje por el mundo"><div id="tb"><button id="back" class="gho press">Volver a pintar</button><button id="book2" class="gho press">Mi colección</button></div><div id="q" class="glass" aria-live="polite"></div></section>
 <style>
-#album{width:min(980px,calc(100vw - 16px))}#an{margin:0 0 14px;color:var(--mute)}
+#album{width:min(980px,calc(100vw - 16px))}#an{margin:0 0 4px;color:var(--mute)}#cuenta{margin:0 0 14px;color:var(--mute)}#cuenta a{color:var(--stext);font-weight:600}
 #fotos{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px}#fotos h3{margin:0 0 6px;color:var(--ink);font-size:15px}
 .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.ft{border-radius:10px;overflow:hidden;background:var(--soft);border:1px solid var(--hair);padding:0 0 4px;color:var(--mute)}
 .ft img,.ft b{display:grid;place-items:center;width:100%;aspect-ratio:1080/1370;object-fit:cover}.ft b{font:700 15px "Instrument Sans",sans-serif}.ft small{font-size:13px;font-weight:600}.ft:disabled{cursor:default}
 #saved{margin:0 0 12px;font-size:14px;color:var(--mute)}#tb{display:flex;justify-content:space-between;width:100%}#book2{background:var(--flat)}.opts button:disabled{opacity:.5}
 </style>
-<dialog id="album" aria-labelledby="at"><header><h2 id="at">Mi colección</h2><button id="noalbum" class="gho press">Cerrar</button></header><p id="an"></p><div id="fotos"></div></dialog>
+<dialog id="album" aria-labelledby="at"><header><h2 id="at">Mi colección</h2><button id="noalbum" class="gho press">Cerrar</button></header><p id="an"></p><p id="cuenta"></p><div id="fotos"></div></dialog>
 <dialog id="photo" aria-labelledby="pt"><header><h2 id="pt"></h2></header><img id="shot" alt="Foto de tu personaje"><p id="saved" role="status"></p><footer><button id="again" class="gho press">Cerrar</button><button id="next" class="gho press">Otro viaje</button><button id="copy" class="gho press">Copiar foto</button><button id="dl" class="pri press" hidden>Descargar foto</button></footer></dialog><div id="flash"></div>
 <style>
 /* Móvil: barra con tres botones y un solo panel abierto a la vez. En pantallas grandes no se aplica nada de esto */

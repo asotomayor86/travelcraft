@@ -72,8 +72,13 @@ const ITEMS={
 
 // Estado
 let st={char:0,color:0,paint:CHARS.map(()=>({})),acc:CHARS.map(()=>({})),mixes:[]};
-try{const s=JSON.parse(localStorage.getItem('pinta2')||localStorage.getItem('pinta1'));if(s&&Array.isArray(s.paint)&&s.paint.length===CHARS.length)st={...st,...s}}catch(e){}
-const save=()=>{try{localStorage.setItem('pinta2',JSON.stringify({...st,col:undefined,leidos:undefined}))}catch(e){}};
+// Con cuenta del gamehub se guarda en el servidor; sin cuenta no se guarda nada
+const yo=CUENTA.usuario;{const e=CUENTA.estado;if(e&&['paint','acc'].every(k=>Array.isArray(e[k])&&e[k].length===CHARS.length)&&Array.isArray(e.mixes))for(const k in st)if(e[k]!=null)st[k]=e[k];if(!CHARS[st.char])st.char=0}
+const api=(ruta,method,body,extra)=>fetch(ruta,{method,headers:{'Content-Type':'application/json','X-Travelcraft':'1'},body:JSON.stringify(body),...extra});
+let tGuardar=0,ultimo='';const estado=()=>({char:st.char,color:st.color,paint:st.paint,acc:st.acc,mixes:st.mixes});if(yo)ultimo=JSON.stringify(estado());
+const subir=async extra=>{clearTimeout(tGuardar);tGuardar=0;const e=estado(),j=JSON.stringify(e);if(j===ultimo)return;try{const r=await api('api/progreso','PUT',{estado:e},extra);if(r.ok)ultimo=j;else if(r.status===401)tip('Tu sesión ha caducado: vuelve a entrar para guardar');else throw 0}catch(x){if(!extra)tGuardar=setTimeout(subir,15000)}};
+const save=()=>{if(yo){clearTimeout(tGuardar);tGuardar=setTimeout(subir,1500)}};
+addEventListener('pagehide',()=>{if(tGuardar)subir({keepalive:true})});
 const cans=()=>COLORS.concat(st.mixes);if(!cans()[st.color])st.color=0;
 const past=[],mark=()=>{past.push([st.char,JSON.stringify([st.paint[st.char],st.acc[st.char]])]);if(past.length>80)past.shift()};
 const tip=t=>$('tip').textContent=t;
@@ -246,11 +251,21 @@ const pasoMuro=t=>{const d=still?1:Math.min(1,(t-mu)/1300),q=mt?d:1-d;mz=q*q*(3-
  if(d>=1){mu=null;if(mt){turn.visible=false;document.body.classList.add('solo');$('mback').focus({preventScroll:true})}else{uDis.value=0;document.body.classList.remove('dis')}}};
 $('muro').onclick=()=>irMuro(1);$('mback').onclick=()=>irMuro(0);
 let trip=null,foto=null;
-// Colección: una foto por país y nivel. st.col = {'ES-2':{f:fecha,c:personaje}}; las imágenes están en frescas.
-// De momento no se guarda: dura lo que dure la partida. PENDIENTE (GameHub): cargarla al entrar y enviar cada foto en guardar().
-st.col={};st.leidos=[];const CC=Object.keys(PAISES),TOTAL=CC.length*3,has=(k,l)=>!!st.col[k+'-'+l],full=k=>[0,1,2].every(l=>has(k,l)),count=()=>CC.reduce((n,k)=>n+[0,1,2].filter(l=>has(k,l)).length,0),frescas={};
-const guardar=(id,cn)=>{st.col[id]={f:Date.now(),c:st.char};frescas[id]=cn.toDataURL('image/jpeg',.88);colgar();$('saved').textContent=`${count()} de ${TOTAL} fotos en esta partida`};
-const url=id=>st.col[id]&&frescas[id],nom=id=>PAISES[id.slice(0,2)].pais+' · '+NIV[+id.slice(3)];
+// Colección: una foto por país y nivel. st.col = {'ES-2':{f:fecha,c:personaje,s:está en el servidor}}; las de esta partida, en frescas
+st.col=Object.fromEntries((CUENTA.fotos||[]).map(f=>[f.id,{f:f.fecha,c:f.personaje,s:1,p:f.puntos}]));st.leidos=(CUENTA.fotos||[]).map(f=>f.texto);const CC=Object.keys(PAISES),TOTAL=CC.length*3,has=(k,l)=>!!st.col[k+'-'+l],full=k=>[0,1,2].every(l=>has(k,l)),count=()=>CC.reduce((n,k)=>n+[0,1,2].filter(l=>has(k,l)).length,0),frescas={};
+const total=()=>Object.values(st.col).reduce((n,f)=>n+(f.p||0),0),cola=[];let tCola=0;
+const enviar=async()=>{clearTimeout(tCola);while(cola.length){const f=cola[0],di=t=>{if($('photo').open&&foto&&foto.id===f.id)$('saved').textContent=t};di('Guardando en tu cuenta…');let r;
+  try{r=await api('api/foto','POST',f)}catch(e){}
+  if(r&&r.ok){const j=await r.json();cola.shift();if(st.col[f.id])Object.assign(st.col[f.id],{s:1,p:j.puntos});di(`${j.nueva?'+'+j.puntos+(j.puntos>1?' puntos':' punto')+' · ':''}${count()} de ${TOTAL} fotos guardadas`)}
+  else if(r&&r.status===401)return di('Tu sesión ha caducado y la foto no se ha guardado. Descárgala antes de volver a entrar.');
+  else if(r&&r.status===400){cola.shift();di('No se ha podido guardar esta foto.')}
+  else{di('Sin conexión: la foto se guardará en cuanto se pueda.');tCola=setTimeout(enviar,15000);return}}};
+addEventListener('beforeunload',e=>{if(cola.length)e.preventDefault()});
+const guardar=(id,cn)=>{st.col[id]={f:Date.now(),c:st.char};frescas[id]=cn.toDataURL('image/jpeg',.88);colgar();foto={k:id.slice(0,2),id};
+ if(!yo||!trip.q){$('saved').textContent=`${count()} de ${TOTAL} fotos en esta partida`+(yo?'':'. Sin cuenta no se guardan');return}
+ const c=document.createElement('canvas');c.width=810;c.height=Math.round(cn.height*.75);c.getContext('2d').drawImage(cn,0,0,c.width,c.height);const vacia=!cola.length;
+ cola.push({id,personaje:st.char,texto:trip.t.clave,enunciado:trip.q,respuesta:trip.r,imagen:c.toDataURL('image/jpeg',.85)});if(vacia)setTimeout(enviar)};
+const url=id=>st.col[id]&&(frescas[id]||(st.col[id].s&&`api/imagen?id=${id}&v=${Math.round(st.col[id].f)}`)),nom=id=>PAISES[id.slice(0,2)].pais+' · '+NIV[+id.slice(3)];
 const ver=id=>{const u=url(id),k=id.slice(0,2);$('pt').textContent=nom(id);$('shot').src=u;$('shot').alt='Selfie con '+PAISES[k].mon;$('saved').textContent='';foto={k};$('next').hidden=true;$('photo').showModal()};
 // Recuerdos en la pared: las fotos del personaje actual, alrededor de él y tan grandes como quepan
 const wall=new T.Group(),lam={};wall.position.z=-23.4;scene.add(wall);const centro=new T.Group();let dim=[40,40],wk='',muro=null,mk='';
@@ -267,7 +282,10 @@ let muestra=[0,0];
 colgar();
 const marcos=()=>[...wall.children,...(centro.visible?centro.children:[])].filter(g=>g!==centro).flatMap(g=>g.children);
 const hitFoto=e=>{ray.setFromCamera({x:e.clientX/innerWidth*2-1,y:1-e.clientY/innerHeight*2},cam);const h=ray.intersectObjects(marcos())[0];return h&&h.object.userData.foto};
-const album=()=>{const g=$('fotos'),nn=k=>[0,1,2].filter(l=>has(k,l)).length;$('an').textContent=`${count()} de ${TOTAL} fotos · ${CC.filter(full).length} de ${CC.length} países completos`;
+{const c=$('cuenta'),l=(t,h)=>{const a=document.createElement('a');a.textContent=t;a.href=h;return a},casa=/(^|\.)gamehub\.family$/.test(location.hostname);
+ if(yo)c.append('Juegas como '+yo.nombre+'. ',l('Volver al gamehub','https://gamehub.family/hub/'));else if(CUENTA.error)c.append('No se ha podido comprobar tu cuenta, así que ahora no se guarda nada. Recarga la página para reintentarlo.');else c.append('Juegas sin cuenta: al salir se pierde todo. ',l('Entrar con mi cuenta',casa?'/login/':'https://gamehub.family/travelcraft/'));
+ tip(yo?`¡Hola, ${yo.nombre}! Elige un bote y toca una zona`:CUENTA.error?'No se ha podido comprobar tu cuenta: no se guarda nada':'Juegas sin cuenta: no se guarda nada')}
+const album=()=>{const g=$('fotos'),nn=k=>[0,1,2].filter(l=>has(k,l)).length;$('an').textContent=`${count()} de ${TOTAL} fotos · ${CC.filter(full).length} de ${CC.length} países completos`+(yo?` · ${total()} puntos`:'');
  g.replaceChildren(...CC.slice().sort((a,b)=>nn(b)-nn(a)||PAISES[a].pais.localeCompare(PAISES[b].pais,'es')).map(k=>{const P=PAISES[k],c=el('div','pa'),f=el('div','tres');NIV.forEach((x,l)=>{const id=k+'-'+l,v=st.col[id],s=el('button','ft'+(v?' press':''));s.disabled=!v;s.setAttribute('aria-label',P.pais+', '+x+(v?'':': sin conseguir'));
    const u=url(id);if(u){const i=new Image();i.loading='lazy';i.alt='';i.src=u;s.append(i)}else s.append(el('b','',v?'Repetir':'?'));s.append(el('small','',x));
    s.onclick=()=>{if(u)ver(id);else{$('album').close();trip={k,P,done:true};selfie(l)}};f.append(s)});
@@ -285,7 +303,7 @@ const levels=()=>{const P=trip.P,o=el('div','opts three');NIV.forEach((x,i)=>{co
 // Cada país tiene varios textos: sale uno al azar de los que aún no se han acertado
 const elegir=()=>{const T=trip.P.textos,L=T.filter(t=>!st.leidos.includes(t.clave)),B=L.length?L:T;trip.t=B[Math.random()*B.length|0]};
 const read=lv=>{const P=trip.t,x=el('div','lec');P.texto.split('\n\n').forEach(t=>x.append(el('p','',t)));Q(el('h2','',P.titulo),x,el('p','','Lee con atención: el texto desaparecerá y la pregunta será sobre él.'),btn('Ya lo he leído','pri',()=>ask(lv)));$('q').scrollTop=0};
-const ask=lv=>{const P=trip.t,ps=P.preguntas[lv],{enunciado:q,correcta:ok,falsas}=ps[Math.random()*ps.length|0],A=[ok,...falsas];for(let i=3;i>0;i--){const j=Math.random()*(i+1)|0;[A[i],A[j]]=[A[j],A[i]]}
+const ask=lv=>{const P=trip.t,ps=P.preguntas[lv],{enunciado:q,correcta:ok,falsas}=ps[Math.random()*ps.length|0],A=[ok,...falsas];trip.q=q;trip.r=ok;for(let i=3;i>0;i--){const j=Math.random()*(i+1)|0;[A[i],A[j]]=[A[j],A[i]]}
  const o=el('div','opts'),B=A.map(x=>btn(x,'gho',()=>{B.forEach(b=>{b.disabled=true;if(x===ok&&b.textContent===ok)b.classList.add('ok')});if(x===ok){if(!st.leidos.includes(P.clave))st.leidos.push(P.clave);save();msg.textContent='¡Correcto! Prepara la sonrisa…';const me=trip;setTimeout(()=>{if(trip===me)selfie(lv)},still?300:1100)}
   else{B[A.indexOf(x)].classList.add('no');msg.textContent='Casi. Vuelve a leerlo e inténtalo otra vez.';const f=el('div','opts');f.append(btn('Volver a leer','gho',()=>read(lv)),btn('Girar el mundo','pri',spin));$('q').append(f)}}));o.append(...B);
  const msg=el('p','','Nivel '+NIV[lv].toLowerCase()+': '+LEJ[lv].toLowerCase());Q(el('p','ask',q),o,msg)};
@@ -313,8 +331,8 @@ const selfie=lv=>{const P=trip.P,k=trip.k,ci=st.char,s=new T.Scene();s.backgroun
  const cn=document.createElement('canvas');cn.width=1080;cn.height=1370;const g=cn.getContext('2d');g.fillStyle='#fff';g.fillRect(0,0,1080,1370);g.drawImage(ren.domElement,60,60);g.fillStyle='#0b0f14';g.textAlign='center';let fs=44;const tx=P.mon[0].toUpperCase()+P.mon.slice(1);do g.font=`700 ${fs--}px Unbounded, "Instrument Sans", sans-serif`;while(g.measureText(tx).width>960);g.fillText(tx,540,1252);
  g.font='600 32px "Instrument Sans", sans-serif';g.fillStyle='#55616b';g.fillText(P.pais,540,1298);for(let i=0;i<3;i++){const x=540+(i-1)*52,on=i<=lv;g.fillStyle=on?'#ffb000':'#d5dbe0';['0001000','0011100','1111111','0111110','0110110'].forEach((q,b)=>[...q].forEach((v,a)=>{if(+v)g.fillRect(x+(a-3.5)*6,1318+b*6,6,6)}))}
  size();fl.geometry.dispose();
- guardar(k+'-'+lv,cn);foto={k};$('next').hidden=false;$('pt').textContent=lv===2?'¡Eres un campeón de la geografía!':'¡Selfie conseguido! Nivel '+TIT[lv].toLowerCase();
- $('shot').src=cn.toDataURL('image/png');$('shot').alt=`Selfie de tu personaje con ${P.mon}`;const f=$('flash');f.classList.remove('on');void f.offsetWidth;f.classList.add('on');$('photo').showModal()};
+ $('photo').showModal();guardar(k+'-'+lv,cn);$('next').hidden=false;$('pt').textContent=lv===2?'¡Eres un campeón de la geografía!':'¡Selfie conseguido! Nivel '+TIT[lv].toLowerCase();
+ $('shot').src=cn.toDataURL('image/png');$('shot').alt=`Selfie de tu personaje con ${P.mon}`;const f=$('flash');f.classList.remove('on');void f.offsetWidth;f.classList.add('on');0};
 $('snap').onclick=()=>{hover('');spin()};$('back').onclick=quit;addEventListener('keydown',e=>{if(e.key==='Escape'&&mt&&!mu&&!$('photo').open)return irMuro(0);if(e.key==='Escape'&&trip&&!$('photo').open)quit()});
 $('next').onclick=()=>{$('photo').close();spin()};
 const tripFrame=t=>{const g=globe.userData.g,k=Math.min(1,(t-trip.t0)/(still?1:4200)),e=1-Math.pow(1-k,3);if(!trip.done||k<1){g.rotation.y=trip.y0+(trip.y1-trip.y0)*e;globe.rotation.x=trip.x0+(trip.x1-trip.x0)*e;if(k>=1&&!trip.done)land()}

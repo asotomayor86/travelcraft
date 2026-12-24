@@ -29,6 +29,17 @@ Volver a sembrar sobrescribe los textos y las respuestas con los de `preguntas.j
 
 Una fila en `paises`, uno o más textos en `textos` (clave `XX-1`, `XX-2`…), al menos una pregunta por nivel (0 fácil, 1 media, 2 difícil) para cada texto y su monumento en `monumentos.js` con el mismo código. Lo más cómodo es añadirlo a `preguntas.json` y desplegar. Sin monumento, el país no entra en el sorteo.
 
-## Progreso
+## Cuentas, progreso y puntos
 
-De momento no se guarda: la colección de fotos dura lo que dura la partida. Los colores y complementos se recuerdan solo en el navegador. La cuenta y el guardado llegarán con GameHub; el punto de enganche está en `juego.js` (`st.col` y `guardar`).
+El juego se abre en `gamehub.family/travelcraft/` (regla en `next.config.ts` del gamehub). Allí el navegador manda la cookie de sesión del gamehub y `api/_lib/cuenta.js` le pregunta al gamehub de quién es. En `travelcraft-two.vercel.app` no llega esa cookie, así que se juega sin cuenta y no se guarda nada.
+
+| Ruta | Qué hace |
+| --- | --- |
+| `GET api/yo` | Jugador, progreso y lista de fotos |
+| `PUT api/progreso` | Guarda personaje, colores, complementos y mezclas |
+| `POST api/foto` | Comprueba la respuesta, guarda la foto y envía los puntos |
+| `GET api/imagen?id=ES-2` | La foto, solo para su dueño |
+
+Los datos están en las tablas `jugadores` y `fotos` (la imagen va dentro). Cada foto suma una vez en el gamehub: 1 punto la fácil, 2 la media y 3 la difícil. Si el gamehub no responde, `fotos.partida` queda vacío y se reintenta la próxima vez que el jugador entre o consiga otra foto.
+
+Variables: `DATABASE_URL`, `HUB_RESULT_SECRET` y, si cambia la dirección del gamehub, `HUB_URL`.

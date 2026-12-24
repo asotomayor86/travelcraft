@@ -7,7 +7,12 @@
   };
   const aviso = document.getElementById('cargando');
   try {
-    const lista = await pedir('/api/preguntas', 6000).catch(() => pedir('/datos/preguntas.json', 15000));
+    // Rutas relativas: el juego vive en la raíz de Vercel y también en gamehub.family/travelcraft/
+    const [lista, cuenta] = await Promise.all([
+      pedir('api/preguntas', 6000).catch(() => pedir('datos/preguntas.json', 15000)),
+      pedir('api/yo', 12000).catch(() => ({ usuario: null, error: true })),
+    ]);
+    window.CUENTA = cuenta;
     // Solo entran en el sorteo los países con monumento dibujado y con algún texto que tenga pregunta en los tres niveles
     window.PAISES = Object.fromEntries(lista
       .map(p => ({ ...p, textos: p.textos.filter(t => [0, 1, 2].every(n => t.preguntas[n]?.length)) }))
