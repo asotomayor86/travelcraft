@@ -155,10 +155,9 @@ const ib=[];for(const s in ITEMS){const h=document.createElement('h3'),g=documen
  for(const n in ITEMS[s]){const b=tileBtn(n,'',false,()=>{mark();const a=st.acc[st.char],on=a[s]===n;if(on)delete a[s];else a[s]=n;refresh();tip(on?n+': guardado':n+': puesto. También se pinta')});g.append(b);ib.push([s,n,b,build(ITEMS[s][n])])}}
 const itemImgs=()=>ib.forEach(q=>{const p=st.paint[st.char],k=q[3].children.map(m=>[p[m.userData.zone],...[0,1,2,3,4,5].map(f=>p[m.userData.key+':'+f])].join()).join();if(q[4]===k)return;q[4]=k;q[3].children.forEach(m=>dye(m,p));q[2].firstChild.src=shot(q[3],q[0]==='Espalda'?[.5,.25,-1]:[.5,.35,1])});
 // Barra del móvil: cada botón abre o cierra su panel y muestra lo que está elegido
-const tabs=[...$('tabs').children],pestanas=()=>{const[a,b,c]=tabs.map(t=>t.firstChild);a.src=cb[st.char].firstChild.src;const[n,k]=cans()[st.color]||COLORS[0];b.src=$('activa').firstChild.src=can(k);$('activa').setAttribute('aria-label','Pintura activa: '+n+'. Cambiar');const m=ib.find(q=>q[1]==='Corona')[2].firstChild.getAttribute('src');if(m)c.src=m};
+const tabs=[...$('tabs').children],pestanas=()=>{const[a,b,c]=tabs.map(t=>t.firstChild);a.src=cb[st.char].firstChild.src;const[n,k]=cans()[st.color]||COLORS[0];b.src=can(k);$('activa').textContent=n;const m=ib.find(q=>q[1]==='Corona')[2].firstChild.getAttribute('src');if(m)c.src=m};
 pestanas.movil=()=>$('tabs').offsetHeight>0;
-tabs.forEach(t=>t.onclick=()=>{const p=document.body.dataset.panel===t.dataset.p?'':t.dataset.p;document.body.dataset.panel=p;tabs.forEach(x=>x.setAttribute('aria-expanded',x.dataset.p===p))});
-$('activa').onclick=()=>tabs[1].click();
+tabs.forEach(t=>t.onclick=()=>{const p=document.body.dataset.panel===t.dataset.p?'':t.dataset.p;document.body.dataset.panel=p;tabs.forEach(x=>x.setAttribute('aria-expanded',x.dataset.p===p));size()});
 const marks=()=>{cb.forEach((b,i)=>b.setAttribute('aria-pressed',i===st.char));ib.forEach(([s,n,b])=>b.setAttribute('aria-pressed',st.acc[st.char][s]===n));[...$('cans').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===st.color));$('drop').hidden=st.color<COLORS.length;pestanas()};
 const refresh=()=>{hover('');dress(st.char);fit();thumb(st.char);itemImgs();marks();save()};
 const drawCans=()=>{$('cans').replaceChildren(...cans().map(([n,c],i)=>tileBtn(n,can(c),i===st.color,()=>{st.color=i;marks();save();tip(n+': toca una zona')})));marks()};
@@ -166,7 +165,7 @@ const drawCans=()=>{$('cans').replaceChildren(...cans().map(([n,c],i)=>tileBtn(n
 const turn=new T.Group();scene.add(turn);
 let ry=-.45,rx=.1,D=100,cy=0,goal=[100,17],colgar=()=>{},fit=()=>{},off=[0,0],ov=null,mz=0,mt=0,mu=null,auto=!still,pops=[],bits=[];
 const size=()=>{const W=innerWidth,H=innerHeight,b=$('stage').getBoundingClientRect();if(!W||!H||!b.height)return;ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.setSize(W,H,false);cam.aspect=W/H;
- const t=Math.tan(14*Math.PI/180),mob=$('tabs').offsetHeight>0,top=b.top+34,h=b.height-34-(mob?6:56);fit=()=>{const B=new T.Box3().setFromObject(models[st.char]),y=Math.max(30,B.max.y);goal=[Math.max((y+(mob?(h<330?4:9):b.width>420?17:9))*H/h,32*H/b.width)/2/t+6,y/2+(!mob&&b.width>420?3:1)];colgar()};fit();if(!cy)[D,cy]=goal;off=[W/2-(b.left+b.width/2),H/2-(top+h/2)];if(!ov||still)ov=[...off];cam.setViewOffset(W,H,ov[0]*(1-mz),ov[1]*(1-mz),W,H)};
+ const t=Math.tan(14*Math.PI/180),mob=$('tabs').offsetHeight>0,top=b.top+34,h=b.height-34-(mob?(document.body.dataset.panel==='pal'?6:36):56);fit=()=>{const B=new T.Box3().setFromObject(models[st.char]),y=Math.max(30,B.max.y);goal=[Math.max((y+(mob?(h<330?4:9):b.width>420?17:9))*H/h,32*H/b.width)/2/t+6,y/2+(!mob&&b.width>420?3:1)];colgar()};fit();if(!cy)[D,cy]=goal;off=[W/2-(b.left+b.width/2),H/2-(top+h/2)];if(!ov||still)ov=[...off];cam.setViewOffset(W,H,ov[0]*(1-mz),ov[1]*(1-mz),W,H)};
 const ro=new ResizeObserver(size);ro.observe($('stage'));ro.observe(document.body);
 const hover=(z,f=null)=>{hov=z;hf=f;tint(st.char)};
 const CARA=['lado izquierdo','lado derecho','arriba','abajo','delante','detrás'],cara=h=>h.object.userData.key+':'+(h.faceIndex>>1);
