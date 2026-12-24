@@ -1,0 +1,14 @@
+{
+  "name": "travelcraft",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "db:sembrar": "node --env-file-if-exists=.env.local scripts/sembrar.mjs"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.0"
+  },
+  "engines": { "node": ">=22" }
+}

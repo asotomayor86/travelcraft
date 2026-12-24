@@ -1,0 +1,1474 @@
+[
+ {
+  "codigo": "ES",
+  "ciudad": "Madrid",
+  "pais": "España",
+  "monumento": "la Puerta de Alcalá",
+  "lat": 40.4,
+  "lon": -3.7,
+  "suelo": "piedra",
+  "titulo": "La Puerta de Alcalá",
+  "texto": "Hace unos 250 años, Madrid estaba rodeada por una cerca y para entrar había que cruzar una de sus puertas. Al rey Carlos III la del camino de Alcalá de Henares le parecía demasiado sencilla, así que encargó otra mucho más grande al arquitecto italiano Francesco Sabatini. Se terminó en 1778.\n\nTiene cinco huecos: tres arcos en el centro y una puerta rectangular a cada lado. Si te fijas bien, sus dos caras no son iguales. Además, es más antigua que el Arco de Triunfo de París. La cerca desapareció hace mucho tiempo, pero la puerta sigue en pie en la plaza de la Independencia, muy cerca del parque del Retiro.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué rey mandó construir la Puerta de Alcalá?",
+     "correcta": "Carlos III",
+     "falsas": [
+      "Felipe II",
+      "Alfonso XIII",
+      "Fernando VII"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántos huecos tiene la Puerta de Alcalá para poder pasar?",
+     "correcta": "Cinco",
+     "falsas": [
+      "Tres",
+      "Cuatro",
+      "Siete"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿En qué año se terminó la Puerta de Alcalá?",
+     "correcta": "1778",
+     "falsas": [
+      "1678",
+      "1808",
+      "1878"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "FR",
+  "ciudad": "París",
+  "pais": "Francia",
+  "monumento": "la Torre Eiffel",
+  "lat": 48.9,
+  "lon": 2.3,
+  "suelo": "hierba",
+  "titulo": "La Torre Eiffel",
+  "texto": "En 1889, París organizó una gran Exposición Universal y quiso sorprender al mundo con algo nunca visto. La empresa del ingeniero Gustave Eiffel propuso una torre de hierro altísima. Unos obreros muy valientes unieron más de 18 000 piezas en unos dos años.\n\nA muchos artistas de la época les pareció horrible y protestaron. Además, la torre solo iba a estar en pie 20 años. ¿Qué la salvó? Que era perfecta para colocar antenas de radio. Hoy mide 330 metros y, como el hierro se dilata con el calor, en verano puede crecer unos centímetros. Para que no se oxide, la pintan entera más o menos cada siete años.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿De qué material está hecha la Torre Eiffel?",
+     "correcta": "Hierro",
+     "falsas": [
+      "Madera",
+      "Mármol",
+      "Ladrillo"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué evitó que desmontaran la torre a los 20 años?",
+     "correcta": "Que servía para poner antenas de radio",
+     "falsas": [
+      "Que vivía en ella el presidente",
+      "Que era demasiado pesada",
+      "Que la compró un artista"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas piezas unieron los obreros, más o menos?",
+     "correcta": "18 000",
+     "falsas": [
+      "1 800",
+      "50 000",
+      "180 000"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "IT",
+  "ciudad": "Roma",
+  "pais": "Italia",
+  "monumento": "el Coliseo",
+  "lat": 41.9,
+  "lon": 12.5,
+  "suelo": "piedra",
+  "titulo": "El Coliseo",
+  "texto": "Imagina un estadio de hace casi 2000 años. Eso era el Coliseo de Roma. Lo empezó el emperador Vespasiano y lo inauguró su hijo Tito en el año 80, con cien días de fiestas y espectáculos.\n\nCabían unas 50 000 personas, que iban a ver luchas de gladiadores y animales salvajes. Tenía 80 entradas numeradas, así que el público podía entrar y salir muy deprisa. Cuando hacía mucho sol, unos marineros extendían un toldo gigante sobre las gradas. Debajo de la arena había túneles, jaulas y ascensores de madera para que los animales aparecieran por sorpresa. Los terremotos derribaron una parte y muchas de sus piedras se usaron en otros edificios.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Quiénes luchaban en el Coliseo?",
+     "correcta": "Los gladiadores",
+     "falsas": [
+      "Los piratas",
+      "Los samuráis",
+      "Los vikingos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Para qué extendían los marineros un toldo gigante?",
+     "correcta": "Para dar sombra al público",
+     "falsas": [
+      "Para recoger agua",
+      "Para esconder a los animales",
+      "Para anunciar al ganador"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas entradas numeradas tenía el Coliseo?",
+     "correcta": "80",
+     "falsas": [
+      "20",
+      "50",
+      "100"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "GB",
+  "ciudad": "Londres",
+  "pais": "Reino Unido",
+  "monumento": "el Big Ben",
+  "lat": 51.5,
+  "lon": -0.1,
+  "suelo": "hierba",
+  "titulo": "El Big Ben",
+  "texto": "Casi todo el mundo llama Big Ben a esta torre de Londres, pero en realidad ese es el apodo de la gran campana que hay dentro. Pesa más de 13 toneladas, ¡como dos elefantes grandes! La torre se llama Torre Isabel desde 2012, en honor a la reina Isabel II.\n\nEl reloj empezó a funcionar en 1859 y tiene cuatro esferas, una en cada lado. Es famoso por su puntualidad. ¿Sabes cómo lo ajustan? Colocan monedas antiguas de un penique sobre el péndulo: cada una cambia la marcha del reloj casi medio segundo al día. La torre forma parte del Parlamento, el edificio donde se debaten las leyes del país.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué es en realidad el Big Ben?",
+     "correcta": "Una campana",
+     "falsas": [
+      "Un rey",
+      "Un puente",
+      "Un barco"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué usan para ajustar el péndulo del reloj?",
+     "correcta": "Monedas",
+     "falsas": [
+      "Piedras",
+      "Imanes",
+      "Plumas"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿En qué año empezó a funcionar el reloj?",
+     "correcta": "1859",
+     "falsas": [
+      "1759",
+      "1912",
+      "2012"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "DE",
+  "ciudad": "Berlín",
+  "pais": "Alemania",
+  "monumento": "la Puerta de Brandeburgo",
+  "lat": 52.5,
+  "lon": 13.4,
+  "suelo": "piedra",
+  "titulo": "La Puerta de Brandeburgo",
+  "texto": "Esta puerta de Berlín se terminó en 1791 y su arquitecto se inspiró en la entrada de la Acrópolis de Atenas. Tiene doce columnas enormes y, arriba, una cuadriga: un carro tirado por cuatro caballos y conducido por una diosa.\n\nEn 1806, Napoleón conquistó la ciudad y se llevó la cuadriga a París como trofeo. Ocho años después, los berlineses la recuperaron. Mucho más tarde, en 1961, se construyó el Muro de Berlín, que partió la ciudad en dos, y la puerta quedó cerrada justo al lado. Cuando el muro cayó, en 1989, miles de personas lo celebraron allí. Desde entonces es un símbolo de paz y de unión para toda Alemania.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué hay encima de la Puerta de Brandeburgo?",
+     "correcta": "Un carro con cuatro caballos",
+     "falsas": [
+      "Un águila gigante",
+      "Un reloj",
+      "Un león dormido"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Quién se llevó la cuadriga a París?",
+     "correcta": "Napoleón",
+     "falsas": [
+      "Julio César",
+      "Cristóbal Colón",
+      "Carlos III"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas columnas tiene la puerta?",
+     "correcta": "Doce",
+     "falsas": [
+      "Seis",
+      "Ocho",
+      "Veinte"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "GR",
+  "ciudad": "Atenas",
+  "pais": "Grecia",
+  "monumento": "el Partenón",
+  "lat": 38,
+  "lon": 23.7,
+  "suelo": "arena",
+  "titulo": "El Partenón",
+  "texto": "En lo alto de una colina de Atenas, llamada la Acrópolis, está el Partenón. Los antiguos griegos lo construyeron hace casi 2500 años para dar las gracias a Atenea, la diosa de la sabiduría, que dio nombre a la ciudad.\n\nDentro había una estatua de la diosa de unos doce metros, cubierta de oro y marfil. El templo tiene un truco: sus columnas están un poquito inclinadas y son más anchas por el centro, para que nuestros ojos las vean perfectas. Con los siglos fue iglesia y también mezquita. En 1687 se usaba para guardar pólvora, una bomba cayó encima y explotó. Por eso hoy vemos solo una parte.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿A qué diosa estaba dedicado el Partenón?",
+     "correcta": "Atenea",
+     "falsas": [
+      "Afrodita",
+      "Hera",
+      "Artemisa"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Por qué quedó en ruinas en 1687?",
+     "correcta": "Explotó la pólvora que guardaba",
+     "falsas": [
+      "Se lo tragó el mar",
+      "Lo tapó un volcán",
+      "Lo desmontaron para venderlo"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cómo son en realidad sus columnas?",
+     "correcta": "Un poco inclinadas y más anchas por el centro",
+     "falsas": [
+      "Totalmente rectas e iguales",
+      "Cuadradas y huecas",
+      "Más finas por el centro"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "RU",
+  "ciudad": "Moscú",
+  "pais": "Rusia",
+  "monumento": "la Catedral de San Basilio",
+  "lat": 55.8,
+  "lon": 37.6,
+  "suelo": "nieve",
+  "titulo": "La Catedral de San Basilio",
+  "texto": "Parece un palacio de caramelo, pero es una iglesia. La Catedral de San Basilio está en la Plaza Roja de Moscú, y la mandó construir el zar Iván el Terrible para celebrar una victoria militar. Los zares eran los emperadores de Rusia. Las obras terminaron en 1561.\n\nNo es un único edificio grande, sino nueve capillas juntas, unidas por pasillos estrechos como un laberinto. Cada cúpula tiene forma de cebolla y un dibujo distinto. Lo curioso es que al principio no eran así: los colores vivos se añadieron mucho después. Una leyenda cuenta que el zar dejó ciego al arquitecto para que no hiciera otra igual, pero los historiadores creen que no es verdad.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué forma tienen las cúpulas de San Basilio?",
+     "correcta": "De cebolla",
+     "falsas": [
+      "De pirámide",
+      "De estrella",
+      "De cubo"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué zar mandó construir la catedral?",
+     "correcta": "Iván el Terrible",
+     "falsas": [
+      "Pedro el Grande",
+      "Nicolás II",
+      "Alejandro I"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas capillas juntas forman el edificio, según el texto?",
+     "correcta": "Nueve",
+     "falsas": [
+      "Cinco",
+      "Siete",
+      "Doce"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "EG",
+  "ciudad": "El Cairo",
+  "pais": "Egipto",
+  "monumento": "las Pirámides de Guiza",
+  "lat": 30,
+  "lon": 31.2,
+  "suelo": "arena",
+  "titulo": "Las Pirámides de Guiza",
+  "texto": "Hace unos 4500 años, los egipcios construyeron estas tres pirámides cerca del río Nilo. Eran tumbas para sus reyes, los faraones. La más grande es la de Keops: se usaron más de dos millones de bloques de piedra y fue el edificio más alto del mundo durante más de 3800 años.\n\nAl principio no eran marrones. Estaban cubiertas de piedra caliza blanca y muy lisa, que brillaba con el sol. Durante mucho tiempo se creyó que las hicieron esclavos, pero los arqueólogos han encontrado las casas de los trabajadores: comían pan y carne, y tenían médicos. A su lado vigila la Gran Esfinge, con cuerpo de león y cabeza humana.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Para qué servían las pirámides?",
+     "correcta": "Eran tumbas de los faraones",
+     "falsas": [
+      "Eran escuelas",
+      "Eran graneros",
+      "Eran castillos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué cuerpo tiene la Gran Esfinge?",
+     "correcta": "De león",
+     "falsas": [
+      "De caballo",
+      "De cocodrilo",
+      "De águila"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿De qué color eran las pirámides cuando se construyeron?",
+     "correcta": "Blancas",
+     "falsas": [
+      "Rojas",
+      "Negras",
+      "Doradas"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "IN",
+  "ciudad": "Nueva Delhi",
+  "pais": "India",
+  "monumento": "el Taj Mahal",
+  "lat": 28.6,
+  "lon": 77.2,
+  "suelo": "hierba",
+  "titulo": "El Taj Mahal",
+  "texto": "El Taj Mahal parece un palacio, pero es una tumba construida por amor. El emperador Shah Jahan se puso tristísimo cuando murió su esposa, Mumtaz Mahal, y decidió hacerle el monumento más bonito del mundo. Las obras empezaron en 1632 en la ciudad de Agra.\n\nTrabajaron unas 20 000 personas, y se cuenta que mil elefantes ayudaron a transportar los materiales. Es de mármol blanco, con flores hechas de piedras preciosas. Según la hora del día, parece cambiar de color: rosado al amanecer, blanco al mediodía y dorado con la luna. Sus cuatro torres están un poco inclinadas hacia fuera para que, si hay un terremoto, no caigan sobre la tumba.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Por qué se construyó el Taj Mahal?",
+     "correcta": "En recuerdo de una esposa muy querida",
+     "falsas": [
+      "Para guardar tesoros",
+      "Para celebrar una guerra",
+      "Para vivir en verano"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué animales ayudaron a transportar los materiales, según se cuenta?",
+     "correcta": "Elefantes",
+     "falsas": [
+      "Camellos",
+      "Caballos",
+      "Bueyes"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Por qué están inclinadas hacia fuera las cuatro torres?",
+     "correcta": "Para no caer sobre la tumba en un terremoto",
+     "falsas": [
+      "Porque el suelo se hundió",
+      "Para dar más sombra",
+      "Por un error del arquitecto"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "CN",
+  "ciudad": "Pekín",
+  "pais": "China",
+  "monumento": "la Gran Muralla china",
+  "lat": 39.9,
+  "lon": 116.4,
+  "suelo": "hierba",
+  "titulo": "La Gran Muralla china",
+  "texto": "La Gran Muralla no es un solo muro, sino muchos, construidos durante más de 2000 años. Los emperadores chinos querían protegerse de los pueblos del norte. Si sumamos todos sus tramos, mide más de 21 000 kilómetros: ¡la mitad de la vuelta al mundo!\n\nLa parte más famosa es de la dinastía Ming. Para pegar algunos ladrillos usaron un ingrediente sorprendente: arroz pegajoso mezclado con cal. En las torres, los soldados vigilaban y avisaban del peligro con humo de día y con fuego de noche, así que el mensaje viajaba más rápido que un caballo. Seguro que has oído que se ve desde la Luna, pero no es verdad: es demasiado estrecha.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Para qué se construyó la Gran Muralla?",
+     "correcta": "Para protegerse",
+     "falsas": [
+      "Para hacer carreras",
+      "Para guardar agua",
+      "Para separar dos ríos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cómo avisaban del peligro durante el día?",
+     "correcta": "Con humo",
+     "falsas": [
+      "Con campanas",
+      "Con palomas",
+      "Con espejos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué ingrediente sorprendente usaron para pegar ladrillos?",
+     "correcta": "Arroz pegajoso",
+     "falsas": [
+      "Miel",
+      "Huevos de pato",
+      "Harina de trigo"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "JP",
+  "ciudad": "Tokio",
+  "pais": "Japón",
+  "monumento": "un torii y el monte Fuji",
+  "lat": 35.7,
+  "lon": 139.7,
+  "suelo": "agua",
+  "titulo": "El torii y el monte Fuji",
+  "texto": "Cuando en Japón ves una gran puerta roja sin paredes, has encontrado un torii. Marca la entrada a un santuario sintoísta: al cruzarla, pasas del mundo de todos los días a un lugar sagrado. Algunos se construyen dentro del agua y parece que flotan.\n\nDetrás asoma el monte Fuji, la montaña más alta de Japón, con 3776 metros. Aunque parezca tranquila, es un volcán, y su última erupción fue en 1707. La ceniza llegó hasta la ciudad que hoy es Tokio. Cada verano, miles de personas suben de noche para ver el amanecer desde la cima. Los artistas japoneses la han pintado muchísimas veces, casi siempre con su gorro de nieve.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué marca un torii?",
+     "correcta": "La entrada a un lugar sagrado",
+     "falsas": [
+      "El final de una carretera",
+      "Una parada de tren",
+      "La casa de un pescador"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué es en realidad el monte Fuji?",
+     "correcta": "Un volcán",
+     "falsas": [
+      "Una pirámide",
+      "Un glaciar",
+      "Una isla"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿En qué año fue la última erupción del Fuji?",
+     "correcta": "1707",
+     "falsas": [
+      "1607",
+      "1807",
+      "1923"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "AU",
+  "ciudad": "Canberra",
+  "pais": "Australia",
+  "monumento": "la Ópera de Sídney",
+  "lat": -35.3,
+  "lon": 149.1,
+  "suelo": "agua",
+  "titulo": "La Ópera de Sídney",
+  "texto": "Aunque la capital de Australia es Canberra, su edificio más famoso está en Sídney, a la orilla del mar. En 1957, un concurso eligió el dibujo de un arquitecto danés, Jørn Utzon. Su tejado hace pensar en velas de barco o en conchas gigantes.\n\nNadie sabía cómo construir algo así. Los ingenieros tardaron años en resolver el problema, y las obras duraron catorce años en vez de cuatro. Utzon se enfadó, se marchó de Australia y nunca volvió para ver su obra terminada. La inauguró la reina Isabel II en 1973. El tejado está cubierto por más de un millón de azulejos, que se limpian casi solos cuando llueve.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿A qué se parece el tejado de la Ópera de Sídney?",
+     "correcta": "A velas de barco",
+     "falsas": [
+      "A una pelota",
+      "A un canguro",
+      "A una escalera"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿De qué país era el arquitecto?",
+     "correcta": "Dinamarca",
+     "falsas": [
+      "Australia",
+      "Inglaterra",
+      "Estados Unidos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántos años duraron las obras?",
+     "correcta": "Catorce",
+     "falsas": [
+      "Cuatro",
+      "Siete",
+      "Veinte"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "US",
+  "ciudad": "Washington D. C.",
+  "pais": "Estados Unidos",
+  "monumento": "la Estatua de la Libertad",
+  "lat": 38.9,
+  "lon": -77,
+  "suelo": "agua",
+  "titulo": "La Estatua de la Libertad",
+  "texto": "La Estatua de la Libertad está en Nueva York, pero nació en Francia. Fue un regalo del pueblo francés, y la diseñó el escultor Bartholdi. ¿Y sabes quién hizo el esqueleto de hierro que la sostiene por dentro? Gustave Eiffel, el de la torre de París.\n\nViajó en barco desmontada en 350 piezas, dentro de más de 200 cajas, y se inauguró en 1886. Está hecha de láminas de cobre, así que al principio era marrón y brillante. Con el aire y la lluvia se fue volviendo verde. Su corona tiene siete puntas. Durante muchos años fue lo primero que veían los emigrantes que llegaban en barco buscando una vida nueva.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué país regaló la Estatua de la Libertad?",
+     "correcta": "Francia",
+     "falsas": [
+      "España",
+      "Italia",
+      "Reino Unido"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Por qué es verde la estatua?",
+     "correcta": "Porque el cobre cambió de color",
+     "falsas": [
+      "Porque la pintaron",
+      "Porque está cubierta de plantas",
+      "Porque es de jade"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas puntas tiene su corona?",
+     "correcta": "Siete",
+     "falsas": [
+      "Cinco",
+      "Nueve",
+      "Doce"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "MX",
+  "ciudad": "Ciudad de México",
+  "pais": "México",
+  "monumento": "la pirámide de Chichén Itzá",
+  "lat": 19.4,
+  "lon": -99.1,
+  "suelo": "hierba",
+  "titulo": "La pirámide de Chichén Itzá",
+  "texto": "En la selva de Yucatán está Chichén Itzá, una gran ciudad de los mayas. Su pirámide más famosa está dedicada a Kukulkán, un dios con forma de serpiente con plumas.\n\nLos mayas eran unos astrónomos increíbles, y la pirámide es también un calendario. Tiene cuatro escaleras y, si sumas sus escalones con la plataforma de arriba, salen 365, como los días del año. Dos veces al año, cuando el día y la noche duran lo mismo, el sol dibuja en la escalera una sombra que parece una serpiente bajando. Y hay más sorpresas: si das una palmada delante, el eco suena como el canto de un pájaro. Dentro se esconde otra pirámide más pequeña.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué pueblo construyó Chichén Itzá?",
+     "correcta": "Los mayas",
+     "falsas": [
+      "Los romanos",
+      "Los vikingos",
+      "Los egipcios"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué animal parece dibujar la sombra en la escalera?",
+     "correcta": "Una serpiente",
+     "falsas": [
+      "Un jaguar",
+      "Un mono",
+      "Una tortuga"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuánto suman los escalones con la plataforma de arriba?",
+     "correcta": "365",
+     "falsas": [
+      "100",
+      "250",
+      "500"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "BR",
+  "ciudad": "Brasilia",
+  "pais": "Brasil",
+  "monumento": "el Cristo Redentor",
+  "lat": -15.8,
+  "lon": -47.9,
+  "suelo": "arena",
+  "titulo": "El Cristo Redentor",
+  "texto": "Desde lo alto del monte Corcovado, a unos 700 metros, una estatua gigante parece abrazar la ciudad de Río de Janeiro. Es el Cristo Redentor, inaugurado en 1931. Mide 30 metros, sin contar el pedestal, y sus brazos abiertos tienen 28 metros de punta a punta.\n\nEstá hecho de hormigón y recubierto con miles de triangulitos de una piedra blanda llamada esteatita. Muchas voluntarias los pegaron a mano sobre tela, y se cuenta que algunas escribieron detrás los nombres de sus familiares. Como está tan alto, le caen varios rayos cada año, y en 2014 uno le rompió la punta de un pulgar. Para subir puedes tomar un trenecito que cruza el bosque.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué ciudad se ve a los pies del Cristo Redentor?",
+     "correcta": "Río de Janeiro",
+     "falsas": [
+      "Buenos Aires",
+      "Lima",
+      "Lisboa"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué le rompió la punta de un pulgar?",
+     "correcta": "Un rayo",
+     "falsas": [
+      "Un terremoto",
+      "Un avión",
+      "Una tormenta de nieve"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuánto miden sus brazos de punta a punta?",
+     "correcta": "28 metros",
+     "falsas": [
+      "15 metros",
+      "38 metros",
+      "50 metros"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "AR",
+  "ciudad": "Buenos Aires",
+  "pais": "Argentina",
+  "monumento": "el Obelisco de Buenos Aires",
+  "lat": -34.6,
+  "lon": -58.4,
+  "suelo": "piedra",
+  "titulo": "El Obelisco de Buenos Aires",
+  "texto": "En 1936, Buenos Aires celebró que habían pasado 400 años desde su primera fundación. Para la fiesta, el arquitecto Alberto Prebisch diseñó un obelisco, y se levantó a toda velocidad: en poco más de cuatro semanas estaba terminado.\n\nMide 67 metros y es hueco. Dentro hay una escalera de 206 escalones que lleva a un mirador con cuatro ventanitas. Al principio no gustó a todo el mundo, y pocos años después el ayuntamiento votó derribarlo, pero al final se salvó. Está en la avenida 9 de Julio, una de las más anchas del mundo. Hoy los argentinos se reúnen a su alrededor para celebrar las grandes victorias de su selección de fútbol.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Dónde celebran los argentinos sus victorias de fútbol?",
+     "correcta": "Alrededor del Obelisco",
+     "falsas": [
+      "En la playa",
+      "En el aeropuerto",
+      "En lo alto de los Andes"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué hay dentro del Obelisco?",
+     "correcta": "Una escalera",
+     "falsas": [
+      "Un ascensor de oro",
+      "Una campana",
+      "Un museo de cera"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué se celebraba cuando se construyó?",
+     "correcta": "Los 400 años de la primera fundación de la ciudad",
+     "falsas": [
+      "La independencia de Argentina",
+      "Un Mundial de fútbol",
+      "El cumpleaños de un presidente"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "PT",
+  "ciudad": "Lisboa",
+  "pais": "Portugal",
+  "monumento": "la Torre de Belém",
+  "lat": 38.7,
+  "lon": -9.1,
+  "suelo": "agua",
+  "titulo": "La Torre de Belém",
+  "texto": "Hace unos 500 años, los barcos portugueses salían de Lisboa para explorar el mundo. Para vigilar la entrada del río Tajo, el rey Manuel I mandó construir la Torre de Belém. Se terminó hacia 1519 y tenía cañones para defender la ciudad.\n\nEra lo último que veían los marineros al partir y lo primero que encontraban al volver. Sus paredes están decoradas con cuerdas y nudos de piedra, como los de los barcos. Si buscas bien, descubrirás la cabeza de un rinoceronte: recuerda al que llegó a Lisboa en 1515 como regalo desde la India, cuando casi nadie en Europa había visto uno. Con el tiempo, la torre también fue faro y prisión.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Para qué se construyó la Torre de Belém?",
+     "correcta": "Para vigilar la entrada del río",
+     "falsas": [
+      "Para guardar vino",
+      "Para ver las estrellas",
+      "Para dar clases"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué animal está esculpido en la torre?",
+     "correcta": "Un rinoceronte",
+     "falsas": [
+      "Un delfín",
+      "Un dragón",
+      "Un elefante"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué rey mandó construirla?",
+     "correcta": "Manuel I",
+     "falsas": [
+      "Juan II",
+      "Carlos III",
+      "Alfonso X"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "NL",
+  "ciudad": "Ámsterdam",
+  "pais": "Países Bajos",
+  "monumento": "un molino de Kinderdijk",
+  "lat": 52.4,
+  "lon": 4.9,
+  "suelo": "hierba",
+  "titulo": "Los molinos de Kinderdijk",
+  "texto": "Una cuarta parte de los Países Bajos está por debajo del nivel del mar. Para no acabar con los pies mojados, sus habitantes construyeron diques, que son muros contra el agua, y molinos de viento. En Kinderdijk hay 19 molinos, casi todos de alrededor de 1740.\n\nNo servían para hacer harina, sino para sacar agua: el viento movía las aspas y estas hacían girar una rueda que subía el agua de los campos hasta el río. En varios de ellos todavía viven familias de molineros. El nombre del pueblo significa «dique del niño». Según la leyenda, tras una gran inundación apareció flotando una cuna con un bebé, y un gato saltaba de lado a lado para que no volcara.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Para qué servían los molinos de Kinderdijk?",
+     "correcta": "Para sacar agua",
+     "falsas": [
+      "Para hacer harina",
+      "Para dar luz",
+      "Para cortar madera"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "Según la leyenda, ¿qué animal mantuvo la cuna a flote?",
+     "correcta": "Un gato",
+     "falsas": [
+      "Un perro",
+      "Un pato",
+      "Una cabra"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántos molinos hay en Kinderdijk?",
+     "correcta": "19",
+     "falsas": [
+      "9",
+      "28",
+      "40"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "TR",
+  "ciudad": "Ankara",
+  "pais": "Turquía",
+  "monumento": "Santa Sofía",
+  "lat": 39.9,
+  "lon": 32.9,
+  "suelo": "piedra",
+  "titulo": "Santa Sofía",
+  "texto": "La ciudad de Estambul está entre dos continentes, Europa y Asia. Allí se encuentra Santa Sofía, que tiene casi 1500 años. El emperador Justiniano la inauguró en el año 537 como iglesia, y se construyó en menos de seis años, ¡rapidísimo para su época!\n\nSu gran cúpula mide unos 31 metros de ancho y parece flotar, porque en la base tiene 40 ventanas por las que entra la luz. Durante casi mil años fue la catedral más grande del mundo. En 1453, los turcos otomanos conquistaron la ciudad y la convirtieron en mezquita; entonces se le añadieron los minaretes, que son las torres finas. En el siglo XX fue museo, y desde 2020 vuelve a ser mezquita.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿En qué ciudad está Santa Sofía?",
+     "correcta": "Estambul",
+     "falsas": [
+      "Atenas",
+      "Roma",
+      "El Cairo"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Por qué parece flotar la cúpula?",
+     "correcta": "Por las ventanas que tiene en la base",
+     "falsas": [
+      "Porque cuelga de cables",
+      "Porque es de cristal",
+      "Porque se mueve con el viento"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué emperador la inauguró?",
+     "correcta": "Justiniano",
+     "falsas": [
+      "Nerón",
+      "Augusto",
+      "Constantino"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "PE",
+  "ciudad": "Lima",
+  "pais": "Perú",
+  "monumento": "Machu Picchu",
+  "lat": -12,
+  "lon": -77,
+  "suelo": "hierba",
+  "titulo": "Machu Picchu",
+  "texto": "En lo alto de los Andes, a 2430 metros, los incas construyeron una ciudad de piedra entre las nubes. Fue hacia el año 1450, en tiempos del emperador Pachacútec. Machu Picchu significa «montaña vieja» en quechua, la lengua de los incas.\n\nSus paredes son un rompecabezas perfecto: las piedras de los edificios más importantes encajan sin cemento, tan juntas que casi no cabe una hoja de papel. En las laderas hicieron terrazas, como escalones gigantes, para cultivar maíz y para que la lluvia no arrastrara la tierra. Los incas la abandonaron más o menos un siglo después. En 1911, un explorador llamado Hiram Bingham la dio a conocer al mundo. Hoy pasean por allí las llamas.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Quiénes construyeron Machu Picchu?",
+     "correcta": "Los incas",
+     "falsas": [
+      "Los mayas",
+      "Los romanos",
+      "Los españoles"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Para qué servían las terrazas de las laderas?",
+     "correcta": "Para cultivar",
+     "falsas": [
+      "Para jugar a la pelota",
+      "Para guardar barcos",
+      "Para dormir"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué significa Machu Picchu?",
+     "correcta": "Montaña vieja",
+     "falsas": [
+      "Ciudad de oro",
+      "Nido del cóndor",
+      "Puerta del sol"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "CL",
+  "ciudad": "Santiago",
+  "pais": "Chile",
+  "monumento": "los moáis de la Isla de Pascua",
+  "lat": -33.4,
+  "lon": -70.7,
+  "suelo": "hierba",
+  "titulo": "Los moáis de la Isla de Pascua",
+  "texto": "En medio del océano Pacífico, a más de 3500 kilómetros de la costa de Chile, está la Isla de Pascua. Sus habitantes la llaman Rapa Nui. Allí hay unas 900 estatuas gigantes de piedra: los moáis.\n\nLos tallaron hace cientos de años en la roca de un volcán, y representan a los antepasados de cada familia. Casi todos los que están de pie miran hacia el interior de la isla, para proteger a su pueblo. Algunos llevan una especie de moño de piedra roja. ¿Cómo los movieron sin ruedas ni animales? Es un misterio, pero algunos científicos creen que los hacían «caminar» balanceándolos con cuerdas. ¡Y muchos que parecen solo cabezas tienen el cuerpo enterrado!",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué son los moáis?",
+     "correcta": "Estatuas de piedra",
+     "falsas": [
+      "Barcos antiguos",
+      "Volcanes",
+      "Aves marinas"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Hacia dónde miran casi todos los moáis que están de pie?",
+     "correcta": "Hacia el interior de la isla",
+     "falsas": [
+      "Hacia el sol",
+      "Hacia el cielo",
+      "Hacia Chile"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántos moáis hay, más o menos?",
+     "correcta": "900",
+     "falsas": [
+      "90",
+      "300",
+      "5000"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "CA",
+  "ciudad": "Ottawa",
+  "pais": "Canadá",
+  "monumento": "la Torre CN",
+  "lat": 45.4,
+  "lon": -75.7,
+  "suelo": "piedra",
+  "titulo": "La Torre CN",
+  "texto": "La capital de Canadá es Ottawa, pero en su ciudad más grande, Toronto, hay una torre que casi toca las nubes. La Torre CN se terminó en 1976 y mide 553 metros. Durante más de 30 años fue la estructura más alta del mundo que se sostenía sola, sin cables.\n\nSe construyó para enviar bien las señales de radio y televisión, porque los rascacielos las tapaban. La última parte, la antena, la colocó pieza a pieza un helicóptero gigante al que llamaban Olga. Sus ascensores suben en menos de un minuto. Arriba hay un suelo de cristal: puedes mirar entre tus pies y ver la calle a más de 340 metros. ¿Te atreverías?",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿En qué ciudad está la Torre CN?",
+     "correcta": "Toronto",
+     "falsas": [
+      "Ottawa",
+      "Montreal",
+      "Vancouver"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Para qué se construyó la torre?",
+     "correcta": "Para enviar señales de radio y televisión",
+     "falsas": [
+      "Para vigilar barcos",
+      "Para vivir en ella",
+      "Para saltar en paracaídas"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cómo llamaban al helicóptero que colocó la antena?",
+     "correcta": "Olga",
+     "falsas": [
+      "Daisy",
+      "Bruno",
+      "Maple"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "MA",
+  "ciudad": "Rabat",
+  "pais": "Marruecos",
+  "monumento": "la Torre Hasán",
+  "lat": 34,
+  "lon": -6.8,
+  "suelo": "arena",
+  "titulo": "La Torre Hasán",
+  "texto": "Hace más de 800 años, el sultán Yaqub al-Mansur soñó con construir en Rabat una de las mezquitas más grandes del mundo. Empezó por el minarete, la torre desde la que se llama a la oración. Debía medir más de 80 metros.\n\nPero en 1199 el sultán murió y las obras se pararon para siempre. La torre se quedó en 44 metros, más o menos la mitad. A su lado siguen en pie unas columnas de la mezquita que nunca se terminó. Dentro no tiene escaleras, sino rampas. La torre es de piedra rojiza y tiene dos hermanas famosas de la misma época: la Kutubía de Marrakech y la Giralda de Sevilla.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué le pasa a la Torre Hasán?",
+     "correcta": "Que nunca se terminó",
+     "falsas": [
+      "Que está hecha de oro",
+      "Que flota en el mar",
+      "Que está inclinada"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué hay dentro de la torre en lugar de escaleras?",
+     "correcta": "Rampas",
+     "falsas": [
+      "Ascensores",
+      "Toboganes",
+      "Cuerdas"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué torre española es su «hermana»?",
+     "correcta": "La Giralda de Sevilla",
+     "falsas": [
+      "La Torre del Oro",
+      "La Torre de Hércules",
+      "El Micalet de Valencia"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "JO",
+  "ciudad": "Amán",
+  "pais": "Jordania",
+  "monumento": "el Tesoro de Petra",
+  "lat": 31.9,
+  "lon": 35.9,
+  "suelo": "arena",
+  "titulo": "El Tesoro de Petra",
+  "texto": "Petra es una ciudad escondida en el desierto. Para llegar hay que caminar más de un kilómetro por un desfiladero muy estrecho, llamado Siq, con paredes altísimas. Y, de repente, al final aparece una fachada gigante de color rosa: el Tesoro.\n\nNo está construido con bloques, sino tallado directamente en la montaña, hace unos 2000 años. Lo hicieron los nabateos, un pueblo de comerciantes que se hizo rico con las caravanas de camellos que llevaban incienso y especias. También sabían guardar el agua de lluvia en pleno desierto. Se llama Tesoro porque una leyenda decía que la vasija de arriba escondía oro, y mucha gente le disparó para romperla. Pero es de piedra maciza: seguramente era una tumba.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Cómo se hizo el Tesoro de Petra?",
+     "correcta": "Tallando la montaña",
+     "falsas": [
+      "Apilando ladrillos",
+      "Con madera de palmera",
+      "Con cristal"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué pueblo construyó Petra?",
+     "correcta": "Los nabateos",
+     "falsas": [
+      "Los griegos",
+      "Los persas",
+      "Los fenicios"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cómo se llama el desfiladero que lleva hasta el Tesoro?",
+     "correcta": "Siq",
+     "falsas": [
+      "Oasis",
+      "Nilo",
+      "Wadi Rum"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "KH",
+  "ciudad": "Nom Pen",
+  "pais": "Camboya",
+  "monumento": "Angkor Wat",
+  "lat": 11.6,
+  "lon": 104.9,
+  "suelo": "hierba",
+  "titulo": "Angkor Wat",
+  "texto": "En la selva de Camboya está Angkor Wat, el monumento religioso más grande del mundo. Lo mandó construir el rey Suryavarman II hace unos 900 años. Primero fue un templo hinduista, dedicado al dios Visnú, y después pasó a ser budista.\n\nTiene cinco torres con forma de flor de loto que representan el monte Meru, la montaña donde vivían los dioses. Alrededor hay un foso de agua tan ancho como dos campos de fútbol puestos en fila. Sus paredes están cubiertas de relieves con batallas, dioses y bailarinas. Camboya está tan orgullosa de él que aparece en su bandera. Muy cerca hay otro templo donde los árboles han crecido encima de los muros.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Dónde aparece dibujado Angkor Wat?",
+     "correcta": "En la bandera de Camboya",
+     "falsas": [
+      "En la bandera de Japón",
+      "En los sellos de Francia",
+      "En las monedas de euro"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué forma tienen sus cinco torres?",
+     "correcta": "De flor de loto",
+     "falsas": [
+      "De elefante",
+      "De cubo",
+      "De media luna"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué montaña representan las torres?",
+     "correcta": "El monte Meru",
+     "falsas": [
+      "El monte Fuji",
+      "El Everest",
+      "El Olimpo"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "KR",
+  "ciudad": "Seúl",
+  "pais": "Corea del Sur",
+  "monumento": "la puerta Gwanghwamun",
+  "lat": 37.6,
+  "lon": 127,
+  "suelo": "piedra",
+  "titulo": "La puerta Gwanghwamun",
+  "texto": "Gwanghwamun es la puerta principal del gran palacio de los reyes de Corea, en el centro de Seúl. Se construyó en 1395. Tiene una base de piedra con tres arcos y, encima, un pabellón de madera de dos tejados pintado con muchos colores.\n\nCada arco tenía sus normas: por el del centro solo podía pasar el rey, y por los de los lados, los príncipes y los funcionarios. Delante hay dos estatuas de haetae, un animal imaginario parecido a un león que protege del fuego. La puerta lo necesitaba, porque a lo largo de su historia fue destruida varias veces. La última gran restauración terminó en 2010, con granito y madera como la original.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Quién podía pasar por el arco del centro?",
+     "correcta": "El rey",
+     "falsas": [
+      "Los soldados",
+      "Los comerciantes",
+      "Los niños"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿De qué protege el haetae?",
+     "correcta": "Del fuego",
+     "falsas": [
+      "De la lluvia",
+      "De los ladrones",
+      "Del frío"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿En qué año se construyó la puerta por primera vez?",
+     "correcta": "1395",
+     "falsas": [
+      "1195",
+      "1592",
+      "1865"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "AE",
+  "ciudad": "Abu Dabi",
+  "pais": "Emiratos Árabes Unidos",
+  "monumento": "el Burj Khalifa",
+  "lat": 24.5,
+  "lon": 54.4,
+  "suelo": "arena",
+  "titulo": "El Burj Khalifa",
+  "texto": "En la ciudad de Dubái, en medio del desierto, está el Burj Khalifa. Cuando se inauguró, en 2010, se convirtió en el edificio más alto del mundo. Mide 828 metros: ¡como dos torres Eiffel y media, una encima de otra!\n\nConstruirlo llevó unos seis años. Hacía tanto calor que muchas veces echaban el hormigón por la noche y le ponían hielo para que no se secara demasiado deprisa. Visto desde arriba, el edificio tiene forma de Y, inspirada en una flor del desierto, y eso ayuda a que el viento no lo mueva mucho. Limpiar todas sus ventanas lleva unos tres meses. Y cuando los limpiadores terminan… ¡toca empezar otra vez!",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿En qué ciudad está el Burj Khalifa?",
+     "correcta": "Dubái",
+     "falsas": [
+      "Abu Dabi",
+      "Doha",
+      "El Cairo"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Por qué ponían hielo en el hormigón?",
+     "correcta": "Para que no se secara demasiado deprisa",
+     "falsas": [
+      "Para que fuera blanco",
+      "Para que pesara menos",
+      "Para que los obreros bebieran"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿En qué se inspira la forma del edificio?",
+     "correcta": "En una flor del desierto",
+     "falsas": [
+      "En una duna",
+      "En un camello",
+      "En un cohete"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "TH",
+  "ciudad": "Bangkok",
+  "pais": "Tailandia",
+  "monumento": "Wat Arun",
+  "lat": 13.75,
+  "lon": 100.5,
+  "suelo": "agua",
+  "titulo": "Wat Arun, el Templo del Amanecer",
+  "texto": "A la orilla del río Chao Phraya, en Bangkok, brilla Wat Arun, el Templo del Amanecer. Se cuenta que el rey Taksin llegó allí en barco justo cuando salía el sol, después de una guerra contra los birmanos, y prometió arreglar el templo.\n\nSu torre central es altísima y tiene forma de mazorca de maíz. A su alrededor hay otras cuatro más pequeñas. De lejos parece blanca, pero de cerca descubres miles de trocitos de porcelana de colores y conchas marinas que forman flores. ¿De dónde salieron? De los barcos que venían de China: llevaban porcelana en el fondo como peso, para no volcar. ¡Un ejemplo de reciclaje de hace unos 200 años!",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué significa el nombre del templo?",
+     "correcta": "Templo del Amanecer",
+     "falsas": [
+      "Templo de la Luna",
+      "Templo del Tigre",
+      "Templo de la Lluvia"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Con qué está decorada la torre?",
+     "correcta": "Con trocitos de porcelana y conchas",
+     "falsas": [
+      "Con plumas de pavo real",
+      "Con monedas de plata",
+      "Con hojas de té"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Para qué llevaban porcelana en el fondo los barcos chinos?",
+     "correcta": "Como peso, para no volcar",
+     "falsas": [
+      "Para cocinar a bordo",
+      "Para pagar al rey",
+      "Para hacer ruido"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "MY",
+  "ciudad": "Kuala Lumpur",
+  "pais": "Malasia",
+  "monumento": "las Torres Petronas",
+  "lat": 3.1,
+  "lon": 101.7,
+  "suelo": "hierba",
+  "titulo": "Las Torres Petronas",
+  "texto": "En Kuala Lumpur, la capital de Malasia, hay dos rascacielos gemelos que brillan como si fueran de plata. Son las Torres Petronas. Miden 452 metros y tienen 88 pisos. Entre 1998 y 2004 fueron los edificios más altos del mundo.\n\nLas diseñó un arquitecto nacido en Argentina, César Pelli. Quiso que recordaran a la cultura del país, así que, vistas desde arriba, tienen forma de estrella, como los dibujos del arte islámico. A mitad de altura las une un puente a unos 170 metros del suelo. No está sujeto con fuerza a las torres: puede deslizarse un poco, porque cuando sopla el viento cada torre se mueve a su manera. Así el puente no se rompe.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Qué une las dos torres?",
+     "correcta": "Un puente",
+     "falsas": [
+      "Un tobogán",
+      "Una cadena",
+      "Un túnel bajo tierra"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué forma tienen las torres vistas desde arriba?",
+     "correcta": "De estrella",
+     "falsas": [
+      "De triángulo",
+      "De corazón",
+      "De círculo perfecto"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Dónde nació el arquitecto César Pelli?",
+     "correcta": "En Argentina",
+     "falsas": [
+      "En Malasia",
+      "En Italia",
+      "En Japón"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "BE",
+  "ciudad": "Bruselas",
+  "pais": "Bélgica",
+  "monumento": "el Atomium",
+  "lat": 50.8,
+  "lon": 4.4,
+  "suelo": "hierba",
+  "titulo": "El Atomium",
+  "texto": "¿Has visto alguna vez un trocito de hierro tan ampliado que puedas caminar por dentro? En Bruselas sí se puede. El Atomium representa la estructura del hierro, aumentada 165 000 millones de veces.\n\nSe construyó para la Exposición Universal de 1958, cuando la gente soñaba con el futuro y la ciencia. Tiene nueve esferas brillantes, cada una de 18 metros de ancho, unidas por tubos con escaleras mecánicas. En total mide 102 metros. Estaba pensado para durar solo seis meses, pero gustó tanto que nadie quiso desmontarlo. En la esfera más alta hay un mirador, y en otra incluso se ha preparado un lugar para que los colegios pasen la noche. ¡Dormir dentro de un átomo!",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿Cuántas esferas tiene el Atomium?",
+     "correcta": "Nueve",
+     "falsas": [
+      "Cinco",
+      "Siete",
+      "Doce"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuánto tiempo iba a durar al principio?",
+     "correcta": "Seis meses",
+     "falsas": [
+      "Dos semanas",
+      "Diez años",
+      "Cien años"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué material representa, ampliado muchísimas veces?",
+     "correcta": "El hierro",
+     "falsas": [
+      "El oro",
+      "El agua",
+      "La sal"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "ML",
+  "ciudad": "Bamako",
+  "pais": "Malí",
+  "monumento": "la Gran Mezquita de Djenné",
+  "lat": 12.6,
+  "lon": -8,
+  "suelo": "arena",
+  "titulo": "La Gran Mezquita de Djenné",
+  "texto": "En la ciudad de Djenné, en Malí, está el edificio de barro más grande del mundo: su Gran Mezquita. Ha habido una en ese lugar desde hace unos 700 años, pero la que vemos hoy se terminó en 1907.\n\nEstá hecha con ladrillos de adobe, que es barro secado al sol. El problema es que la lluvia lo desgasta. Por eso, cada año todo el pueblo se reúne en una gran fiesta para cubrir las paredes con barro nuevo. ¡Hasta los niños ayudan! Los palos de palmera que salen de los muros no son solo un adorno: sirven de escalera para trabajar. Y en lo alto de cada torre hay un huevo de avestruz, símbolo de pureza.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿De qué está hecha la Gran Mezquita de Djenné?",
+     "correcta": "De barro",
+     "falsas": [
+      "De mármol",
+      "De hierro",
+      "De cristal"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Para qué sirven los palos que salen de los muros?",
+     "correcta": "Para subirse a repararlos",
+     "falsas": [
+      "Para colgar ropa",
+      "Para espantar pájaros",
+      "Para sujetar banderas"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué hay en lo alto de cada torre?",
+     "correcta": "Un huevo de avestruz",
+     "falsas": [
+      "Una media luna de oro",
+      "Una campana",
+      "Un nido de cigüeña"
+     ]
+    }
+   ]
+  ]
+ },
+ {
+  "codigo": "NO",
+  "ciudad": "Oslo",
+  "pais": "Noruega",
+  "monumento": "la iglesia de Borgund",
+  "lat": 59.9,
+  "lon": 10.8,
+  "suelo": "nieve",
+  "titulo": "La iglesia de madera de Borgund",
+  "texto": "En un valle de Noruega hay una iglesia que parece sacada de un cuento de vikingos. La iglesia de Borgund se construyó con madera cortada hacia el año 1180, así que tiene más de 800 años.\n\nEn la Edad Media hubo en Noruega unas mil iglesias de madera como esta, pero hoy solo quedan 28. Sus tejados se apilan unos sobre otros, cubiertos de tablillas que parecen escamas. En lo más alto asoman cuatro cabezas de dragón, como las que llevaban los barcos vikingos en la proa. Se pensaba que asustaban a los malos espíritus. Para que la madera no se pudra, la cubren con alquitrán de pino, que le da su color oscuro.",
+  "preguntas": [
+   [
+    {
+     "enunciado": "¿De qué material es la iglesia de Borgund?",
+     "correcta": "De madera",
+     "falsas": [
+      "De hielo",
+      "De ladrillo",
+      "De hierro"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Qué animales fantásticos hay en el tejado?",
+     "correcta": "Dragones",
+     "falsas": [
+      "Unicornios",
+      "Sirenas",
+      "Grifos"
+     ]
+    }
+   ],
+   [
+    {
+     "enunciado": "¿Cuántas iglesias como esta quedan en Noruega?",
+     "correcta": "28",
+     "falsas": [
+      "8",
+      "100",
+      "280"
+     ]
+    }
+   ]
+  ]
+ }
+]
