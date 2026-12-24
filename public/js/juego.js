@@ -155,9 +155,10 @@ const ib=[];for(const s in ITEMS){const h=document.createElement('h3'),g=documen
  for(const n in ITEMS[s]){const b=tileBtn(n,'',false,()=>{mark();const a=st.acc[st.char],on=a[s]===n;if(on)delete a[s];else a[s]=n;refresh();tip(on?n+': guardado':n+': puesto. También se pinta')});g.append(b);ib.push([s,n,b,build(ITEMS[s][n])])}}
 const itemImgs=()=>ib.forEach(q=>{const p=st.paint[st.char],k=q[3].children.map(m=>[p[m.userData.zone],...[0,1,2,3,4,5].map(f=>p[m.userData.key+':'+f])].join()).join();if(q[4]===k)return;q[4]=k;q[3].children.forEach(m=>dye(m,p));q[2].firstChild.src=shot(q[3],q[0]==='Espalda'?[.5,.25,-1]:[.5,.35,1])});
 // Barra del móvil: cada botón abre o cierra su panel y muestra lo que está elegido
-const tabs=[...$('tabs').children],pestanas=()=>{const[a,b,c]=tabs.map(t=>t.firstChild);a.src=cb[st.char].firstChild.src;b.src=can((cans()[st.color]||COLORS[0])[1]);const m=ib.find(q=>q[1]==='Corona')[2].firstChild.getAttribute('src');if(m)c.src=m};
+const tabs=[...$('tabs').children],pestanas=()=>{const[a,b,c]=tabs.map(t=>t.firstChild);a.src=cb[st.char].firstChild.src;const[n,k]=cans()[st.color]||COLORS[0];b.src=$('activa').firstChild.src=can(k);$('activa').setAttribute('aria-label','Pintura activa: '+n+'. Cambiar');const m=ib.find(q=>q[1]==='Corona')[2].firstChild.getAttribute('src');if(m)c.src=m};
 pestanas.movil=()=>$('tabs').offsetHeight>0;
 tabs.forEach(t=>t.onclick=()=>{const p=document.body.dataset.panel===t.dataset.p?'':t.dataset.p;document.body.dataset.panel=p;tabs.forEach(x=>x.setAttribute('aria-expanded',x.dataset.p===p))});
+$('activa').onclick=()=>tabs[1].click();
 const marks=()=>{cb.forEach((b,i)=>b.setAttribute('aria-pressed',i===st.char));ib.forEach(([s,n,b])=>b.setAttribute('aria-pressed',st.acc[st.char][s]===n));[...$('cans').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===st.color));$('drop').hidden=st.color<COLORS.length;pestanas()};
 const refresh=()=>{hover('');dress(st.char);fit();thumb(st.char);itemImgs();marks();save()};
 const drawCans=()=>{$('cans').replaceChildren(...cans().map(([n,c],i)=>tileBtn(n,can(c),i===st.color,()=>{st.color=i;marks();save();tip(n+': toca una zona')})));marks()};
