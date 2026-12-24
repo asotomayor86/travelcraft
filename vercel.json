@@ -1,7 +1,7 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
-  "buildCommand": "",
+  "buildCommand": "node scripts/sembrar.mjs --si-vacia",
   "outputDirectory": "public",
   "regions": ["fra1"],
   "functions": { "api/preguntas.js": { "includeFiles": "public/datos/preguntas.json" } }

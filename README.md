@@ -17,8 +17,9 @@ Juego familiar con estética de bloques: pintas un personaje, le pones complemen
 
 ## Base de datos
 
-1. Crea la base en Neon y conéctala al proyecto de Vercel, para que exista `DATABASE_URL`.
-2. En local: `npm install`, `npx vercel env pull .env.local` y `npm run db:sembrar`.
+La base de Neon está conectada al proyecto de Vercel, que define `DATABASE_URL`. En cada despliegue se crean las tablas si faltan y, solo si no hay países, se cargan los datos de `preguntas.json`.
+
+Para volver a cargarlos a mano: `npm install`, crea `.env.local` con `DATABASE_URL` (cópiala de Neon) y ejecuta `npm run db:sembrar`.
 
 Sin `DATABASE_URL` el juego funciona con la copia incluida. La cabecera `X-Origen` de `/api/preguntas` dice de dónde salen los datos (`neon` o `copia`). Los cambios en la base tardan unos 5 minutos en verse por la caché.
 

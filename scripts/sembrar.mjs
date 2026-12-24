@@ -1,8 +1,11 @@
 // Crea las tablas y carga public/datos/preguntas.json en Neon. Se puede repetir: actualiza lo que ya exista.
+// Con --si-vacia (así corre en cada despliegue) no toca nada si ya hay países ni falla si no hay base.
 import { readFileSync } from 'node:fs';
 import { neon } from '@neondatabase/serverless';
 
+const soloVacia = process.argv.includes('--si-vacia');
 if (!process.env.DATABASE_URL) {
+  if (soloVacia) { console.log('Sin DATABASE_URL: no se siembra.'); process.exit(0); }
   console.error('Falta DATABASE_URL (cópiala en .env.local).');
   process.exit(1);
 }
@@ -10,6 +13,11 @@ const sql = neon(process.env.DATABASE_URL);
 const leer = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
 
 const sentencias = leer('db/schema.sql').replace(/--.*$/gm, '').split(';').map(s => s.trim()).filter(Boolean);
+if (soloVacia) {
+  for (const s of sentencias) await sql.query(s);
+  const [{ n }] = await sql`SELECT count(*)::int AS n FROM paises`;
+  if (n) { console.log(`La base ya tiene ${n} países: no se toca.`); process.exit(0); }
+}
 const paises = JSON.parse(leer('public/datos/preguntas.json'));
 const lote = sentencias.map(s => sql.query(s));
 for (const p of paises) {
