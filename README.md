@@ -12,12 +12,12 @@ Juego familiar con estética de bloques: pintas un personaje, le pones complemen
 | `public/js/monumentos.js` | Monumentos hechos con cubos, uno por código de país |
 | `public/datos/preguntas.json` | Textos y preguntas; se cargan en Neon y sirven de copia si la base falla |
 | `api/preguntas.js` | Función de Vercel que lee Neon |
-| `db/schema.sql` | Tablas `paises` y `preguntas` |
+| `db/schema.sql` | Tablas `paises`, `textos` y `preguntas` |
 | `scripts/sembrar.mjs` | Crea las tablas y carga los datos |
 
 ## Base de datos
 
-La base de Neon está conectada al proyecto de Vercel, que define `DATABASE_URL`. En cada despliegue se crean las tablas si faltan y, solo si no hay países, se cargan los datos de `preguntas.json`.
+La base de Neon está conectada al proyecto de Vercel, que define `DATABASE_URL`. En cada despliegue se crean las tablas si faltan y se añaden los países y textos nuevos de `preguntas.json`. Lo que ya existe en la base no se toca.
 
 Para volver a cargarlos a mano: `npm install`, crea `.env.local` con `DATABASE_URL` (cópiala de Neon) y ejecuta `npm run db:sembrar`.
 
@@ -27,7 +27,7 @@ Volver a sembrar sobrescribe los textos y las respuestas con los de `preguntas.j
 
 ## Añadir un país
 
-Una fila en `paises`, al menos una pregunta por nivel (0 fácil, 1 media, 2 difícil) y su monumento en `monumentos.js` con el mismo código. Sin monumento, el país no entra en el sorteo.
+Una fila en `paises`, uno o más textos en `textos` (clave `XX-1`, `XX-2`…), al menos una pregunta por nivel (0 fácil, 1 media, 2 difícil) para cada texto y su monumento en `monumentos.js` con el mismo código. Lo más cómodo es añadirlo a `preguntas.json` y desplegar. Sin monumento, el país no entra en el sorteo.
 
 ## Progreso
 

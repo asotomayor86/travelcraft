@@ -73,7 +73,7 @@ const ITEMS={
 // Estado
 let st={char:0,color:0,paint:CHARS.map(()=>({})),acc:CHARS.map(()=>({})),mixes:[]};
 try{const s=JSON.parse(localStorage.getItem('pinta2')||localStorage.getItem('pinta1'));if(s&&Array.isArray(s.paint)&&s.paint.length===CHARS.length)st={...st,...s}}catch(e){}
-const save=()=>{try{localStorage.setItem('pinta2',JSON.stringify({...st,col:undefined}))}catch(e){}};
+const save=()=>{try{localStorage.setItem('pinta2',JSON.stringify({...st,col:undefined,leidos:undefined}))}catch(e){}};
 const cans=()=>COLORS.concat(st.mixes);if(!cans()[st.color])st.color=0;
 const past=[],mark=()=>{past.push([st.char,JSON.stringify([st.paint[st.char],st.acc[st.char]])]);if(past.length>80)past.shift()};
 const tip=t=>$('tip').textContent=t;
@@ -248,7 +248,7 @@ $('muro').onclick=()=>irMuro(1);$('mback').onclick=()=>irMuro(0);
 let trip=null,foto=null;
 // Colección: una foto por país y nivel. st.col = {'ES-2':{f:fecha,c:personaje}}; las imágenes están en frescas.
 // De momento no se guarda: dura lo que dure la partida. PENDIENTE (GameHub): cargarla al entrar y enviar cada foto en guardar().
-st.col={};const CC=Object.keys(PAISES),TOTAL=CC.length*3,has=(k,l)=>!!st.col[k+'-'+l],full=k=>[0,1,2].every(l=>has(k,l)),count=()=>CC.reduce((n,k)=>n+[0,1,2].filter(l=>has(k,l)).length,0),frescas={};
+st.col={};st.leidos=[];const CC=Object.keys(PAISES),TOTAL=CC.length*3,has=(k,l)=>!!st.col[k+'-'+l],full=k=>[0,1,2].every(l=>has(k,l)),count=()=>CC.reduce((n,k)=>n+[0,1,2].filter(l=>has(k,l)).length,0),frescas={};
 const guardar=(id,cn)=>{st.col[id]={f:Date.now(),c:st.char};frescas[id]=cn.toDataURL('image/jpeg',.88);colgar();$('saved').textContent=`${count()} de ${TOTAL} fotos en esta partida`};
 const url=id=>st.col[id]&&frescas[id],nom=id=>PAISES[id.slice(0,2)].pais+' · '+NIV[+id.slice(3)];
 const ver=id=>{const u=url(id),k=id.slice(0,2);$('pt').textContent=nom(id);$('shot').src=u;$('shot').alt='Selfie con '+PAISES[k].mon;$('saved').textContent='';foto={k};$('next').hidden=true;$('photo').showModal()};
@@ -280,11 +280,13 @@ const spin=()=>{makeGlobe();let L=CC.filter(k=>!full(k));if(!L.length){quit();ab
  document.body.classList.add('trip');$('trip').hidden=false;Q(el('h2','','¿Dónde aterrizamos?'),el('p','','El mundo está girando…'))};
 const quit=()=>{trip=null;$('trip').hidden=true;document.body.classList.remove('trip');$('cv').focus({preventScroll:true})};
 const land=()=>{trip.done=true;pin.visible=true;trip.tp=performance.now();levels()};
-const levels=()=>{const P=trip.P,o=el('div','opts three');NIV.forEach((x,i)=>{const b=btn('','gho',()=>read(i)),y=has(trip.k,i);b.disabled=y;b.append(el('b','',x),el('small','',y?'Ya tienes esta foto':LEJ[i]));o.append(b)});
+const levels=()=>{const P=trip.P,o=el('div','opts three');NIV.forEach((x,i)=>{const b=btn('','gho',()=>{elegir();read(i)}),y=has(trip.k,i);b.disabled=y;b.append(el('b','',x),el('small','',y?'Ya tienes esta foto':LEJ[i]));o.append(b)});
  Q(el('h2','',P.ciudad+', '+P.pais),el('p','','Lee, acierta la pregunta y hazte un selfie con '+P.mon+'.'),o,el('p','',`Tu colección: ${count()} de ${TOTAL} fotos`))};
-const read=lv=>{const P=trip.P,x=el('div','lec');P.texto.split('\n\n').forEach(t=>x.append(el('p','',t)));Q(el('h2','',P.titulo),x,el('p','','Lee con atención: el texto desaparecerá y la pregunta será sobre él.'),btn('Ya lo he leído','pri',()=>ask(lv)));$('q').scrollTop=0};
-const ask=lv=>{const P=trip.P,ps=P.preguntas[lv],{enunciado:q,correcta:ok,falsas}=ps[Math.random()*ps.length|0],A=[ok,...falsas];for(let i=3;i>0;i--){const j=Math.random()*(i+1)|0;[A[i],A[j]]=[A[j],A[i]]}
- const o=el('div','opts'),B=A.map(x=>btn(x,'gho',()=>{B.forEach(b=>{b.disabled=true;if(x===ok&&b.textContent===ok)b.classList.add('ok')});if(x===ok){msg.textContent='¡Correcto! Prepara la sonrisa…';const me=trip;setTimeout(()=>{if(trip===me)selfie(lv)},still?300:1100)}
+// Cada país tiene varios textos: sale uno al azar de los que aún no se han acertado
+const elegir=()=>{const T=trip.P.textos,L=T.filter(t=>!st.leidos.includes(t.clave)),B=L.length?L:T;trip.t=B[Math.random()*B.length|0]};
+const read=lv=>{const P=trip.t,x=el('div','lec');P.texto.split('\n\n').forEach(t=>x.append(el('p','',t)));Q(el('h2','',P.titulo),x,el('p','','Lee con atención: el texto desaparecerá y la pregunta será sobre él.'),btn('Ya lo he leído','pri',()=>ask(lv)));$('q').scrollTop=0};
+const ask=lv=>{const P=trip.t,ps=P.preguntas[lv],{enunciado:q,correcta:ok,falsas}=ps[Math.random()*ps.length|0],A=[ok,...falsas];for(let i=3;i>0;i--){const j=Math.random()*(i+1)|0;[A[i],A[j]]=[A[j],A[i]]}
+ const o=el('div','opts'),B=A.map(x=>btn(x,'gho',()=>{B.forEach(b=>{b.disabled=true;if(x===ok&&b.textContent===ok)b.classList.add('ok')});if(x===ok){if(!st.leidos.includes(P.clave))st.leidos.push(P.clave);save();msg.textContent='¡Correcto! Prepara la sonrisa…';const me=trip;setTimeout(()=>{if(trip===me)selfie(lv)},still?300:1100)}
   else{B[A.indexOf(x)].classList.add('no');msg.textContent='Casi. Vuelve a leerlo e inténtalo otra vez.';const f=el('div','opts');f.append(btn('Volver a leer','gho',()=>read(lv)),btn('Girar el mundo','pri',spin));$('q').append(f)}}));o.append(...B);
  const msg=el('p','','Nivel '+NIV[lv].toLowerCase()+': '+LEJ[lv].toLowerCase());Q(el('p','ask',q),o,msg)};
 

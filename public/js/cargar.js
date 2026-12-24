@@ -8,9 +8,10 @@
   const aviso = document.getElementById('cargando');
   try {
     const lista = await pedir('/api/preguntas', 6000).catch(() => pedir('/datos/preguntas.json', 15000));
-    // Solo entran en el sorteo los países con monumento dibujado y al menos una pregunta por nivel
+    // Solo entran en el sorteo los países con monumento dibujado y con algún texto que tenga pregunta en los tres niveles
     window.PAISES = Object.fromEntries(lista
-      .filter(p => MONUMENTOS[p.codigo] && [0, 1, 2].every(n => p.preguntas[n]?.length))
+      .map(p => ({ ...p, textos: p.textos.filter(t => [0, 1, 2].every(n => t.preguntas[n]?.length)) }))
+      .filter(p => MONUMENTOS[p.codigo] && p.textos.length)
       .map(({ codigo, monumento, ...p }) => [codigo, { ...p, mon: monumento }]));
     const s = document.createElement('script');
     s.src = 'js/juego.js';

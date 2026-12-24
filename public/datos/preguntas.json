@@ -7,42 +7,127 @@
   "lat": 40.4,
   "lon": -3.7,
   "suelo": "piedra",
-  "titulo": "La Puerta de Alcalá",
-  "texto": "Hace unos 250 años, Madrid estaba rodeada por una cerca y para entrar había que cruzar una de sus puertas. Al rey Carlos III la del camino de Alcalá de Henares le parecía demasiado sencilla, así que encargó otra mucho más grande al arquitecto italiano Francesco Sabatini. Se terminó en 1778.\n\nTiene cinco huecos: tres arcos en el centro y una puerta rectangular a cada lado. Si te fijas bien, sus dos caras no son iguales. Además, es más antigua que el Arco de Triunfo de París. La cerca desapareció hace mucho tiempo, pero la puerta sigue en pie en la plaza de la Independencia, muy cerca del parque del Retiro.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué rey mandó construir la Puerta de Alcalá?",
-     "correcta": "Carlos III",
-     "falsas": [
-      "Felipe II",
-      "Alfonso XIII",
-      "Fernando VII"
+  "textos": [
+   {
+    "clave": "ES-1",
+    "titulo": "La Puerta de Alcalá",
+    "texto": "Hace unos 250 años, Madrid estaba rodeada por una cerca y para entrar había que cruzar una de sus puertas. Al rey Carlos III la del camino de Alcalá de Henares le parecía demasiado sencilla, así que encargó otra mucho más grande al arquitecto italiano Francesco Sabatini. Se terminó en 1778.\n\nTiene cinco huecos: tres arcos en el centro y una puerta rectangular a cada lado. Si te fijas bien, sus dos caras no son iguales. Además, es más antigua que el Arco de Triunfo de París. La cerca desapareció hace mucho tiempo, pero la puerta sigue en pie en la plaza de la Independencia, muy cerca del parque del Retiro.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué rey mandó construir la Puerta de Alcalá?",
+       "correcta": "Carlos III",
+       "falsas": [
+        "Felipe II",
+        "Alfonso XIII",
+        "Fernando VII"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos huecos tiene la Puerta de Alcalá para poder pasar?",
+       "correcta": "Cinco",
+       "falsas": [
+        "Tres",
+        "Cuatro",
+        "Siete"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año se terminó la Puerta de Alcalá?",
+       "correcta": "1778",
+       "falsas": [
+        "1678",
+        "1808",
+        "1878"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántos huecos tiene la Puerta de Alcalá para poder pasar?",
-     "correcta": "Cinco",
-     "falsas": [
-      "Tres",
-      "Cuatro",
-      "Siete"
+    ]
+   },
+   {
+    "clave": "ES-2",
+    "titulo": "El Camino de Santiago",
+    "texto": "Desde hace más de mil años, miles de personas cruzan España a pie para llegar a la misma ciudad: Santiago de Compostela, en Galicia. Según la tradición, allí está enterrado el apóstol Santiago. A quienes hacen el viaje se los llama peregrinos.\n\nHay muchos caminos distintos. El más famoso, el Camino Francés, empieza cerca de los Pirineos y mide casi 800 kilómetros, así que se tarda alrededor de un mes en recorrerlo. Para no perderse, hay que seguir unas flechas amarillas. Los peregrinos llevan una concha de vieira colgada de la mochila y una libreta, la credencial, donde les ponen un sello en cada parada. Al llegar, los sellos demuestran que han hecho el camino.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿A qué ciudad llegan los peregrinos?",
+       "correcta": "Santiago de Compostela",
+       "falsas": [
+        "Sevilla",
+        "Barcelona",
+        "Toledo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué llevan colgado de la mochila los peregrinos?",
+       "correcta": "Una concha de vieira",
+       "falsas": [
+        "Una campanilla",
+        "Una herradura",
+        "Una pluma"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama la libreta donde ponen los sellos?",
+       "correcta": "Credencial",
+       "falsas": [
+        "Pasaporte",
+        "Bitácora",
+        "Cartilla"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿En qué año se terminó la Puerta de Alcalá?",
-     "correcta": "1778",
-     "falsas": [
-      "1678",
-      "1808",
-      "1878"
+    ]
+   },
+   {
+    "clave": "ES-3",
+    "titulo": "Las islas Canarias",
+    "texto": "Las Canarias son ocho islas españolas que están en el océano Atlántico, mucho más cerca de África que de Madrid. Nacieron del fondo del mar gracias a los volcanes. En Tenerife está el Teide, que con 3715 metros es la montaña más alta de toda España.\n\nLos volcanes siguen vivos: en 2021 hubo una erupción en la isla de La Palma que duró 85 días y la lava llegó hasta el mar. En La Gomera hay algo muy curioso, el silbo gomero, un lenguaje de silbidos que servía para hablar de un barranco a otro. Se puede oír a varios kilómetros, y hoy los niños lo aprenden en el colegio. ¡Imagina un examen de silbar!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo nacieron las islas Canarias?",
+       "correcta": "Gracias a los volcanes",
+       "falsas": [
+        "Por un meteorito",
+        "Las construyeron personas",
+        "Por el hielo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se comunicaban de un barranco a otro en La Gomera?",
+       "correcta": "Silbando",
+       "falsas": [
+        "Con tambores",
+        "Con banderas",
+        "Con espejos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué isla hubo una erupción en 2021?",
+       "correcta": "La Palma",
+       "falsas": [
+        "Lanzarote",
+        "El Hierro",
+        "Fuerteventura"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -53,42 +138,127 @@
   "lat": 48.9,
   "lon": 2.3,
   "suelo": "hierba",
-  "titulo": "La Torre Eiffel",
-  "texto": "En 1889, París organizó una gran Exposición Universal y quiso sorprender al mundo con algo nunca visto. La empresa del ingeniero Gustave Eiffel propuso una torre de hierro altísima. Unos obreros muy valientes unieron más de 18 000 piezas en unos dos años.\n\nA muchos artistas de la época les pareció horrible y protestaron. Además, la torre solo iba a estar en pie 20 años. ¿Qué la salvó? Que era perfecta para colocar antenas de radio. Hoy mide 330 metros y, como el hierro se dilata con el calor, en verano puede crecer unos centímetros. Para que no se oxide, la pintan entera más o menos cada siete años.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿De qué material está hecha la Torre Eiffel?",
-     "correcta": "Hierro",
-     "falsas": [
-      "Madera",
-      "Mármol",
-      "Ladrillo"
+  "textos": [
+   {
+    "clave": "FR-1",
+    "titulo": "La Torre Eiffel",
+    "texto": "En 1889, París organizó una gran Exposición Universal y quiso sorprender al mundo con algo nunca visto. La empresa del ingeniero Gustave Eiffel propuso una torre de hierro altísima. Unos obreros muy valientes unieron más de 18 000 piezas en unos dos años.\n\nA muchos artistas de la época les pareció horrible y protestaron. Además, la torre solo iba a estar en pie 20 años. ¿Qué la salvó? Que era perfecta para colocar antenas de radio. Hoy mide 330 metros y, como el hierro se dilata con el calor, en verano puede crecer unos centímetros. Para que no se oxide, la pintan entera más o menos cada siete años.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué material está hecha la Torre Eiffel?",
+       "correcta": "Hierro",
+       "falsas": [
+        "Madera",
+        "Mármol",
+        "Ladrillo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué evitó que desmontaran la torre a los 20 años?",
+       "correcta": "Que servía para poner antenas de radio",
+       "falsas": [
+        "Que vivía en ella el presidente",
+        "Que era demasiado pesada",
+        "Que la compró un artista"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas piezas unieron los obreros, más o menos?",
+       "correcta": "18 000",
+       "falsas": [
+        "1 800",
+        "50 000",
+        "180 000"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué evitó que desmontaran la torre a los 20 años?",
-     "correcta": "Que servía para poner antenas de radio",
-     "falsas": [
-      "Que vivía en ella el presidente",
-      "Que era demasiado pesada",
-      "Que la compró un artista"
+    ]
+   },
+   {
+    "clave": "FR-2",
+    "titulo": "El Tour de Francia",
+    "texto": "Cada mes de julio, los mejores ciclistas del mundo dan una vuelta enorme por Francia. El Tour nació en 1903, cuando un periódico deportivo quiso vender más ejemplares organizando una carrera nunca vista. ¡Y vaya si funcionó!\n\nDura unas tres semanas y se recorren más de 3000 kilómetros, divididos en 21 etapas. Las más duras son las de montaña, en los Alpes y los Pirineos. El que va primero en la clasificación lleva un maillot amarillo, y se eligió ese color porque el periódico se imprimía en papel amarillo. El mejor escalador lleva uno blanco con lunares rojos. Millones de personas animan al borde de la carretera, y casi siempre la carrera termina en París.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué deporte se practica en el Tour de Francia?",
+       "correcta": "Ciclismo",
+       "falsas": [
+        "Natación",
+        "Atletismo",
+        "Esquí"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién lleva el maillot blanco con lunares rojos?",
+       "correcta": "El mejor escalador",
+       "falsas": [
+        "El más joven",
+        "El último",
+        "El campeón del año anterior"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué el maillot del líder es amarillo?",
+       "correcta": "Por el color del papel del periódico",
+       "falsas": [
+        "Por el sol del verano",
+        "Por la bandera de París",
+        "Porque se ve mejor de noche"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas piezas unieron los obreros, más o menos?",
-     "correcta": "18 000",
-     "falsas": [
-      "1 800",
-      "50 000",
-      "180 000"
+    ]
+   },
+   {
+    "clave": "FR-3",
+    "titulo": "La cueva de Lascaux",
+    "texto": "En septiembre de 1940, cuatro chicos franceses exploraban un bosque cerca del pueblo de Montignac. Se metieron por un agujero estrecho y, al encender su lámpara, se quedaron con la boca abierta: ¡las paredes estaban llenas de animales!\n\nHabían descubierto la cueva de Lascaux, pintada hace unos 17 000 años por personas de la Prehistoria. Hay cientos de caballos, ciervos y toros; uno de los toros mide más de cinco metros. Usaban colores hechos con minerales y se alumbraban con lámparas de grasa animal. Cuando se abrió al público, el aliento de tantos visitantes empezó a estropear las pinturas. Por eso la cueva se cerró en 1963, y hoy se visita una copia exacta construida muy cerca.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hay pintado en las paredes de Lascaux?",
+       "correcta": "Animales",
+       "falsas": [
+        "Barcos",
+        "Castillos",
+        "Planetas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quiénes descubrieron la cueva?",
+       "correcta": "Cuatro chicos",
+       "falsas": [
+        "Un rey",
+        "Unos mineros",
+        "Un grupo de turistas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué estropeaba las pinturas?",
+       "correcta": "El aliento de los visitantes",
+       "falsas": [
+        "La luz del sol",
+        "Los murciélagos",
+        "El agua del mar"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -99,42 +269,127 @@
   "lat": 41.9,
   "lon": 12.5,
   "suelo": "piedra",
-  "titulo": "El Coliseo",
-  "texto": "Imagina un estadio de hace casi 2000 años. Eso era el Coliseo de Roma. Lo empezó el emperador Vespasiano y lo inauguró su hijo Tito en el año 80, con cien días de fiestas y espectáculos.\n\nCabían unas 50 000 personas, que iban a ver luchas de gladiadores y animales salvajes. Tenía 80 entradas numeradas, así que el público podía entrar y salir muy deprisa. Cuando hacía mucho sol, unos marineros extendían un toldo gigante sobre las gradas. Debajo de la arena había túneles, jaulas y ascensores de madera para que los animales aparecieran por sorpresa. Los terremotos derribaron una parte y muchas de sus piedras se usaron en otros edificios.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Quiénes luchaban en el Coliseo?",
-     "correcta": "Los gladiadores",
-     "falsas": [
-      "Los piratas",
-      "Los samuráis",
-      "Los vikingos"
+  "textos": [
+   {
+    "clave": "IT-1",
+    "titulo": "El Coliseo",
+    "texto": "Imagina un estadio de hace casi 2000 años. Eso era el Coliseo de Roma. Lo empezó el emperador Vespasiano y lo inauguró su hijo Tito en el año 80, con cien días de fiestas y espectáculos.\n\nCabían unas 50 000 personas, que iban a ver luchas de gladiadores y animales salvajes. Tenía 80 entradas numeradas, así que el público podía entrar y salir muy deprisa. Cuando hacía mucho sol, unos marineros extendían un toldo gigante sobre las gradas. Debajo de la arena había túneles, jaulas y ascensores de madera para que los animales aparecieran por sorpresa. Los terremotos derribaron una parte y muchas de sus piedras se usaron en otros edificios.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quiénes luchaban en el Coliseo?",
+       "correcta": "Los gladiadores",
+       "falsas": [
+        "Los piratas",
+        "Los samuráis",
+        "Los vikingos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué extendían los marineros un toldo gigante?",
+       "correcta": "Para dar sombra al público",
+       "falsas": [
+        "Para recoger agua",
+        "Para esconder a los animales",
+        "Para anunciar al ganador"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas entradas numeradas tenía el Coliseo?",
+       "correcta": "80",
+       "falsas": [
+        "20",
+        "50",
+        "100"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Para qué extendían los marineros un toldo gigante?",
-     "correcta": "Para dar sombra al público",
-     "falsas": [
-      "Para recoger agua",
-      "Para esconder a los animales",
-      "Para anunciar al ganador"
+    ]
+   },
+   {
+    "clave": "IT-2",
+    "titulo": "Pompeya",
+    "texto": "Hace casi 2000 años, Pompeya era una ciudad romana llena de vida, con tiendas, teatros y termas. Estaba junto al Vesubio, una montaña que nadie creía peligrosa. Pero en el año 79 entró en erupción y la ciudad quedó enterrada bajo metros de ceniza y piedras.\n\nPompeya se olvidó durante siglos. Cuando los arqueólogos empezaron a excavarla, en 1748, encontraron una ciudad detenida en el tiempo: calles, pinturas, muebles y hasta panes carbonizados dentro del horno. En la entrada de una casa había un mosaico de un perro con un aviso en latín: «Cuidado con el perro». Gracias a la ceniza, hoy sabemos muchísimo sobre cómo vivían los romanos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué enterró la ciudad de Pompeya?",
+       "correcta": "Un volcán",
+       "falsas": [
+        "Una inundación",
+        "Un terremoto",
+        "La arena del desierto"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué avisaba el mosaico de la entrada de una casa?",
+       "correcta": "De que había un perro",
+       "falsas": [
+        "De que el suelo resbalaba",
+        "De que era una escuela",
+        "De que estaba en venta"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuándo empezaron a excavar la ciudad?",
+       "correcta": "En 1748",
+       "falsas": [
+        "En 1492",
+        "En 1648",
+        "En 1901"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas entradas numeradas tenía el Coliseo?",
-     "correcta": "80",
-     "falsas": [
-      "20",
-      "50",
-      "100"
+    ]
+   },
+   {
+    "clave": "IT-3",
+    "titulo": "Venecia",
+    "texto": "Venecia es una ciudad sin coches: sus calles principales son de agua. Está construida sobre más de cien islas pequeñas, en una laguna, y para ir de una a otra hay unos 400 puentes. Allí las ambulancias, los autobuses y hasta los camiones de la basura son barcos.\n\n¿Cómo se sostienen los edificios sobre el barro? Los venecianos clavaron millones de troncos de madera en el fondo. Bajo el agua no hay aire suficiente para que la madera se pudra, y por eso ha aguantado siglos. La barca más famosa es la góndola, larga y negra, que se mueve con un solo remo. En invierno, durante el Carnaval, la gente se pone máscaras misteriosas y trajes antiguos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo se viaja por Venecia?",
+       "correcta": "En barco",
+       "falsas": [
+        "En coche",
+        "En metro",
+        "En camello"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Sobre qué se apoyan los edificios de Venecia?",
+       "correcta": "Sobre troncos de madera",
+       "falsas": [
+        "Sobre ruedas",
+        "Sobre corcho",
+        "Sobre columnas de hierro"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Con cuántos remos se mueve una góndola?",
+       "correcta": "Uno",
+       "falsas": [
+        "Dos",
+        "Cuatro",
+        "Seis"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -145,42 +400,127 @@
   "lat": 51.5,
   "lon": -0.1,
   "suelo": "hierba",
-  "titulo": "El Big Ben",
-  "texto": "Casi todo el mundo llama Big Ben a esta torre de Londres, pero en realidad ese es el apodo de la gran campana que hay dentro. Pesa más de 13 toneladas, ¡como dos elefantes grandes! La torre se llama Torre Isabel desde 2012, en honor a la reina Isabel II.\n\nEl reloj empezó a funcionar en 1859 y tiene cuatro esferas, una en cada lado. Es famoso por su puntualidad. ¿Sabes cómo lo ajustan? Colocan monedas antiguas de un penique sobre el péndulo: cada una cambia la marcha del reloj casi medio segundo al día. La torre forma parte del Parlamento, el edificio donde se debaten las leyes del país.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué es en realidad el Big Ben?",
-     "correcta": "Una campana",
-     "falsas": [
-      "Un rey",
-      "Un puente",
-      "Un barco"
+  "textos": [
+   {
+    "clave": "GB-1",
+    "titulo": "El Big Ben",
+    "texto": "Casi todo el mundo llama Big Ben a esta torre de Londres, pero en realidad ese es el apodo de la gran campana que hay dentro. Pesa más de 13 toneladas, ¡como dos elefantes grandes! La torre se llama Torre Isabel desde 2012, en honor a la reina Isabel II.\n\nEl reloj empezó a funcionar en 1859 y tiene cuatro esferas, una en cada lado. Es famoso por su puntualidad. ¿Sabes cómo lo ajustan? Colocan monedas antiguas de un penique sobre el péndulo: cada una cambia la marcha del reloj casi medio segundo al día. La torre forma parte del Parlamento, el edificio donde se debaten las leyes del país.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué es en realidad el Big Ben?",
+       "correcta": "Una campana",
+       "falsas": [
+        "Un rey",
+        "Un puente",
+        "Un barco"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué usan para ajustar el péndulo del reloj?",
+       "correcta": "Monedas",
+       "falsas": [
+        "Piedras",
+        "Imanes",
+        "Plumas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año empezó a funcionar el reloj?",
+       "correcta": "1859",
+       "falsas": [
+        "1759",
+        "1912",
+        "2012"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué usan para ajustar el péndulo del reloj?",
-     "correcta": "Monedas",
-     "falsas": [
-      "Piedras",
-      "Imanes",
-      "Plumas"
+    ]
+   },
+   {
+    "clave": "GB-2",
+    "titulo": "El lago Ness",
+    "texto": "En el norte de Escocia hay un lago largo, oscuro y muy profundo: el lago Ness. Dicen que allí vive un monstruo, al que todos llaman cariñosamente Nessie. En 1934, un periódico publicó una foto en la que se veía asomar un cuello larguísimo, y el monstruo se hizo famoso en todo el mundo.\n\nSesenta años más tarde se supo la verdad: ¡era una broma hecha con un submarino de juguete! Los científicos han buscado a Nessie con sónares y hasta han estudiado los restos de seres vivos que hay en el agua. No encontraron ningún monstruo, pero sí muchísimas anguilas. Aun así, miles de turistas van cada año con la cámara preparada, por si acaso.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo se llama el famoso monstruo del lago?",
+       "correcta": "Nessie",
+       "falsas": [
+        "Rocky",
+        "Dolly",
+        "Moby"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Con qué se hizo la foto falsa de 1934?",
+       "correcta": "Con un submarino de juguete",
+       "falsas": [
+        "Con un elefante",
+        "Con un tronco pintado",
+        "Con un disfraz"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animal encontraron los científicos en gran cantidad?",
+       "correcta": "Anguilas",
+       "falsas": [
+        "Focas",
+        "Nutrias",
+        "Salamandras"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿En qué año empezó a funcionar el reloj?",
-     "correcta": "1859",
-     "falsas": [
-      "1759",
-      "1912",
-      "2012"
+    ]
+   },
+   {
+    "clave": "GB-3",
+    "titulo": "Stonehenge",
+    "texto": "En una llanura del sur de Inglaterra hay un círculo de piedras gigantes que lleva allí unos 4500 años. Se llama Stonehenge. Las piedras más grandes pesan unas 25 toneladas, lo mismo que cuatro elefantes, y algunas tienen otra encima, como si fueran puertas.\n\nLo más sorprendente es que las piedras pequeñas, llamadas piedras azules, vinieron de Gales, ¡a más de 200 kilómetros! Entonces no usaban ruedas para llevarlas, así que quizá las arrastraron sobre trineos de madera. Nadie sabe seguro para qué servía, pero hay una pista: el día más largo del año, el sol sale justo alineado con el círculo. Tal vez era un templo y también un calendario para seguir las estaciones.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué es Stonehenge?",
+       "correcta": "Un círculo de piedras gigantes",
+       "falsas": [
+        "Un castillo de reyes",
+        "Un bosque encantado",
+        "Un puente romano"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué ocurre allí el día más largo del año?",
+       "correcta": "El sol sale alineado con el círculo",
+       "falsas": [
+        "Las piedras se mueven",
+        "Siempre nieva",
+        "Hay un eclipse"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De dónde vinieron las piedras azules?",
+       "correcta": "De Gales",
+       "falsas": [
+        "De Irlanda",
+        "De Francia",
+        "De Noruega"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -191,42 +531,127 @@
   "lat": 52.5,
   "lon": 13.4,
   "suelo": "piedra",
-  "titulo": "La Puerta de Brandeburgo",
-  "texto": "Esta puerta de Berlín se terminó en 1791 y su arquitecto se inspiró en la entrada de la Acrópolis de Atenas. Tiene doce columnas enormes y, arriba, una cuadriga: un carro tirado por cuatro caballos y conducido por una diosa.\n\nEn 1806, Napoleón conquistó la ciudad y se llevó la cuadriga a París como trofeo. Ocho años después, los berlineses la recuperaron. Mucho más tarde, en 1961, se construyó el Muro de Berlín, que partió la ciudad en dos, y la puerta quedó cerrada justo al lado. Cuando el muro cayó, en 1989, miles de personas lo celebraron allí. Desde entonces es un símbolo de paz y de unión para toda Alemania.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué hay encima de la Puerta de Brandeburgo?",
-     "correcta": "Un carro con cuatro caballos",
-     "falsas": [
-      "Un águila gigante",
-      "Un reloj",
-      "Un león dormido"
+  "textos": [
+   {
+    "clave": "DE-1",
+    "titulo": "La Puerta de Brandeburgo",
+    "texto": "Esta puerta de Berlín se terminó en 1791 y su arquitecto se inspiró en la entrada de la Acrópolis de Atenas. Tiene doce columnas enormes y, arriba, una cuadriga: un carro tirado por cuatro caballos y conducido por una diosa.\n\nEn 1806, Napoleón conquistó la ciudad y se llevó la cuadriga a París como trofeo. Ocho años después, los berlineses la recuperaron. Mucho más tarde, en 1961, se construyó el Muro de Berlín, que partió la ciudad en dos, y la puerta quedó cerrada justo al lado. Cuando el muro cayó, en 1989, miles de personas lo celebraron allí. Desde entonces es un símbolo de paz y de unión para toda Alemania.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hay encima de la Puerta de Brandeburgo?",
+       "correcta": "Un carro con cuatro caballos",
+       "falsas": [
+        "Un águila gigante",
+        "Un reloj",
+        "Un león dormido"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién se llevó la cuadriga a París?",
+       "correcta": "Napoleón",
+       "falsas": [
+        "Julio César",
+        "Cristóbal Colón",
+        "Carlos III"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas columnas tiene la puerta?",
+       "correcta": "Doce",
+       "falsas": [
+        "Seis",
+        "Ocho",
+        "Veinte"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Quién se llevó la cuadriga a París?",
-     "correcta": "Napoleón",
-     "falsas": [
-      "Julio César",
-      "Cristóbal Colón",
-      "Carlos III"
+    ]
+   },
+   {
+    "clave": "DE-2",
+    "titulo": "Gutenberg y la imprenta",
+    "texto": "Hace unos 600 años, los libros se copiaban a mano. Un monje podía tardar más de un año en terminar uno, así que eran carísimos y muy poca gente tenía alguno. Entonces, en la ciudad alemana de Maguncia, Johannes Gutenberg tuvo una idea genial.\n\nFabricó letras sueltas de metal que se podían ordenar, manchar de tinta y apretar contra el papel. Después se desmontaban y servían para otra página. La prensa que usaba se parecía a las que exprimían uvas para hacer vino. Hacia 1455 terminó su obra más famosa: una Biblia, de la que hizo unas 180 copias. Desde entonces los libros fueron más baratos, y las ideas viajaron por toda Europa a gran velocidad.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo se hacían los libros antes de Gutenberg?",
+       "correcta": "Copiándolos a mano",
+       "falsas": [
+        "Con ordenadores",
+        "Tallándolos en piedra",
+        "Con fotografías"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿A qué máquina se parecía su prensa?",
+       "correcta": "A la que exprimía uvas",
+       "falsas": [
+        "A un telar",
+        "A un molino de viento",
+        "A un piano"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué libro famoso terminó hacia 1455?",
+       "correcta": "Una Biblia",
+       "falsas": [
+        "Un atlas",
+        "Un libro de cocina",
+        "Un diccionario"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas columnas tiene la puerta?",
-     "correcta": "Doce",
-     "falsas": [
-      "Seis",
-      "Ocho",
-      "Veinte"
+    ]
+   },
+   {
+    "clave": "DE-3",
+    "titulo": "Los cuentos de los hermanos Grimm",
+    "texto": "¿Conoces a Hansel y Gretel, a Rapunzel o a Blancanieves? Sus historias se hicieron famosas gracias a dos hermanos alemanes, Jacob y Wilhelm Grimm. Hace unos 200 años, casi nadie había escrito esos cuentos: pasaban de abuelos a nietos de viva voz.\n\nLos Grimm temían que se perdieran, así que pidieron a amigos y vecinos que se los contaran, y los publicaron en 1812. Al principio daban bastante miedo y no estaban pensados para niños, por eso los fueron suavizando en cada edición. Los dos hermanos también empezaron un enorme diccionario de alemán. Era tan largo que ellos solo llegaron hasta la letra F, y se terminó más de cien años después.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hicieron los hermanos Grimm?",
+       "correcta": "Recopilar cuentos",
+       "falsas": [
+        "Construir castillos",
+        "Inventar juguetes",
+        "Descubrir islas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se transmitían esos cuentos antes?",
+       "correcta": "Contándolos de viva voz",
+       "falsas": [
+        "Con dibujos en cuevas",
+        "En periódicos",
+        "Con canciones de radio"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Hasta qué letra llegaron en su diccionario?",
+       "correcta": "La F",
+       "falsas": [
+        "La B",
+        "La M",
+        "La Z"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -237,42 +662,127 @@
   "lat": 38,
   "lon": 23.7,
   "suelo": "arena",
-  "titulo": "El Partenón",
-  "texto": "En lo alto de una colina de Atenas, llamada la Acrópolis, está el Partenón. Los antiguos griegos lo construyeron hace casi 2500 años para dar las gracias a Atenea, la diosa de la sabiduría, que dio nombre a la ciudad.\n\nDentro había una estatua de la diosa de unos doce metros, cubierta de oro y marfil. El templo tiene un truco: sus columnas están un poquito inclinadas y son más anchas por el centro, para que nuestros ojos las vean perfectas. Con los siglos fue iglesia y también mezquita. En 1687 se usaba para guardar pólvora, una bomba cayó encima y explotó. Por eso hoy vemos solo una parte.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿A qué diosa estaba dedicado el Partenón?",
-     "correcta": "Atenea",
-     "falsas": [
-      "Afrodita",
-      "Hera",
-      "Artemisa"
+  "textos": [
+   {
+    "clave": "GR-1",
+    "titulo": "El Partenón",
+    "texto": "En lo alto de una colina de Atenas, llamada la Acrópolis, está el Partenón. Los antiguos griegos lo construyeron hace casi 2500 años para dar las gracias a Atenea, la diosa de la sabiduría, que dio nombre a la ciudad.\n\nDentro había una estatua de la diosa de unos doce metros, cubierta de oro y marfil. El templo tiene un truco: sus columnas están un poquito inclinadas y son más anchas por el centro, para que nuestros ojos las vean perfectas. Con los siglos fue iglesia y también mezquita. En 1687 se usaba para guardar pólvora, una bomba cayó encima y explotó. Por eso hoy vemos solo una parte.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿A qué diosa estaba dedicado el Partenón?",
+       "correcta": "Atenea",
+       "falsas": [
+        "Afrodita",
+        "Hera",
+        "Artemisa"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué quedó en ruinas en 1687?",
+       "correcta": "Explotó la pólvora que guardaba",
+       "falsas": [
+        "Se lo tragó el mar",
+        "Lo tapó un volcán",
+        "Lo desmontaron para venderlo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo son en realidad sus columnas?",
+       "correcta": "Un poco inclinadas y más anchas por el centro",
+       "falsas": [
+        "Totalmente rectas e iguales",
+        "Cuadradas y huecas",
+        "Más finas por el centro"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Por qué quedó en ruinas en 1687?",
-     "correcta": "Explotó la pólvora que guardaba",
-     "falsas": [
-      "Se lo tragó el mar",
-      "Lo tapó un volcán",
-      "Lo desmontaron para venderlo"
+    ]
+   },
+   {
+    "clave": "GR-2",
+    "titulo": "Los primeros Juegos Olímpicos",
+    "texto": "Los Juegos Olímpicos nacieron en Grecia hace casi 2800 años, en el año 776 antes de Cristo. Se celebraban cada cuatro años en un lugar llamado Olimpia, en honor a Zeus, el rey de los dioses. Al principio solo había una prueba: una carrera de unos 190 metros.\n\nDespués llegaron la lucha, el salto y las carreras de carros. Durante los Juegos, las ciudades que estaban en guerra hacían una tregua para que los atletas pudieran viajar sin peligro. El ganador no recibía una medalla de oro, sino una corona de ramas de olivo. Las mujeres casadas no podían ni mirar. Los Juegos modernos empezaron en Atenas en 1896, y desde entonces compiten atletas de todo el mundo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿En honor a qué dios se celebraban los Juegos?",
+       "correcta": "Zeus",
+       "falsas": [
+        "Poseidón",
+        "Ares",
+        "Hermes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué premio recibía el ganador?",
+       "correcta": "Una corona de olivo",
+       "falsas": [
+        "Una medalla de oro",
+        "Un caballo",
+        "Un escudo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuál fue la única prueba de los primeros Juegos?",
+       "correcta": "Una carrera",
+       "falsas": [
+        "La lucha",
+        "El salto",
+        "El lanzamiento de disco"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cómo son en realidad sus columnas?",
-     "correcta": "Un poco inclinadas y más anchas por el centro",
-     "falsas": [
-      "Totalmente rectas e iguales",
-      "Cuadradas y huecas",
-      "Más finas por el centro"
+    ]
+   },
+   {
+    "clave": "GR-3",
+    "titulo": "El laberinto del Minotauro",
+    "texto": "Cuenta un mito griego que en la isla de Creta vivía el Minotauro, un monstruo con cuerpo de hombre y cabeza de toro. El rey Minos lo tenía encerrado en un laberinto del que nadie sabía salir, construido por un inventor llamado Dédalo.\n\nUn joven valiente, Teseo, decidió enfrentarse a él. La princesa Ariadna le dio un ovillo de hilo: lo ató en la entrada, lo fue soltando y, después de vencer al monstruo, solo tuvo que seguirlo para salir. Hace poco más de cien años, un arqueólogo excavó en Creta un palacio enorme, el de Cnosos, con más de mil habitaciones y pinturas de toros. ¿Nació allí la leyenda del laberinto?",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué cabeza tenía el Minotauro?",
+       "correcta": "De toro",
+       "falsas": [
+        "De león",
+        "De águila",
+        "De serpiente"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué le dio Ariadna a Teseo para salir?",
+       "correcta": "Un ovillo de hilo",
+       "falsas": [
+        "Un mapa",
+        "Una antorcha",
+        "Una llave"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién construyó el laberinto?",
+       "correcta": "Dédalo",
+       "falsas": [
+        "Ícaro",
+        "Hércules",
+        "Ulises"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -283,42 +793,127 @@
   "lat": 55.8,
   "lon": 37.6,
   "suelo": "nieve",
-  "titulo": "La Catedral de San Basilio",
-  "texto": "Parece un palacio de caramelo, pero es una iglesia. La Catedral de San Basilio está en la Plaza Roja de Moscú, y la mandó construir el zar Iván el Terrible para celebrar una victoria militar. Los zares eran los emperadores de Rusia. Las obras terminaron en 1561.\n\nNo es un único edificio grande, sino nueve capillas juntas, unidas por pasillos estrechos como un laberinto. Cada cúpula tiene forma de cebolla y un dibujo distinto. Lo curioso es que al principio no eran así: los colores vivos se añadieron mucho después. Una leyenda cuenta que el zar dejó ciego al arquitecto para que no hiciera otra igual, pero los historiadores creen que no es verdad.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué forma tienen las cúpulas de San Basilio?",
-     "correcta": "De cebolla",
-     "falsas": [
-      "De pirámide",
-      "De estrella",
-      "De cubo"
+  "textos": [
+   {
+    "clave": "RU-1",
+    "titulo": "La Catedral de San Basilio",
+    "texto": "Parece un palacio de caramelo, pero es una iglesia. La Catedral de San Basilio está en la Plaza Roja de Moscú, y la mandó construir el zar Iván el Terrible para celebrar una victoria militar. Los zares eran los emperadores de Rusia. Las obras terminaron en 1561.\n\nNo es un único edificio grande, sino nueve capillas juntas, unidas por pasillos estrechos como un laberinto. Cada cúpula tiene forma de cebolla y un dibujo distinto. Lo curioso es que al principio no eran así: los colores vivos se añadieron mucho después. Una leyenda cuenta que el zar dejó ciego al arquitecto para que no hiciera otra igual, pero los historiadores creen que no es verdad.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué forma tienen las cúpulas de San Basilio?",
+       "correcta": "De cebolla",
+       "falsas": [
+        "De pirámide",
+        "De estrella",
+        "De cubo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué zar mandó construir la catedral?",
+       "correcta": "Iván el Terrible",
+       "falsas": [
+        "Pedro el Grande",
+        "Nicolás II",
+        "Alejandro I"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas capillas juntas forman el edificio, según el texto?",
+       "correcta": "Nueve",
+       "falsas": [
+        "Cinco",
+        "Siete",
+        "Doce"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué zar mandó construir la catedral?",
-     "correcta": "Iván el Terrible",
-     "falsas": [
-      "Pedro el Grande",
-      "Nicolás II",
-      "Alejandro I"
+    ]
+   },
+   {
+    "clave": "RU-2",
+    "titulo": "El lago Baikal",
+    "texto": "En Siberia, una región heladora de Rusia, está el lago Baikal. Es el más profundo del mundo, con más de 1600 metros, y también el más antiguo: tiene unos 25 millones de años. Guarda tanta agua que contiene alrededor de una quinta parte de toda el agua dulce líquida que hay en la superficie de la Tierra.\n\nEn invierno se congela por completo. El hielo es tan grueso que pasan coches por encima, y tan transparente que se ve el fondo cerca de la orilla. Allí vive un animal único: la nerpa, la única foca del mundo que habita solo en agua dulce. Nadie sabe seguro cómo llegó, porque el mar está a cientos de kilómetros.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué récord tiene el lago Baikal?",
+       "correcta": "Es el más profundo del mundo",
+       "falsas": [
+        "Es el más caliente",
+        "Es el más pequeño",
+        "Es el más salado"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué pasa en el lago en invierno?",
+       "correcta": "Se congela y pueden pasar coches",
+       "falsas": [
+        "Se queda sin agua",
+        "Se vuelve rojo",
+        "Hierve"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué es la nerpa?",
+       "correcta": "Una foca de agua dulce",
+       "falsas": [
+        "Un pez gigante",
+        "Un barco ruso",
+        "Un viento helado"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas capillas juntas forman el edificio, según el texto?",
-     "correcta": "Nueve",
-     "falsas": [
-      "Cinco",
-      "Siete",
-      "Doce"
+    ]
+   },
+   {
+    "clave": "RU-3",
+    "titulo": "El primer viaje al espacio",
+    "texto": "El 12 de abril de 1961, un piloto llamado Yuri Gagarin se convirtió en la primera persona que viajó al espacio. Despegó en la nave Vostok 1 y, justo antes, dijo una palabra que se hizo famosa: «¡Poyéjali!», que en ruso significa «¡Vamos!».\n\nDio una vuelta completa a la Tierra en 108 minutos, menos de lo que dura una película larga. Al volver, saltó de la nave y bajó en paracaídas hasta un campo. Una campesina y su nieta se asustaron al ver aparecer a alguien con traje naranja y casco. Antes que él ya había volado una perra, Laika, en 1957. Dos años después de Gagarin viajó la primera mujer: Valentina Tereshkova.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quién fue la primera persona en viajar al espacio?",
+       "correcta": "Yuri Gagarin",
+       "falsas": [
+        "Neil Armstrong",
+        "Pedro Duque",
+        "Laika"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo llegó al suelo al volver?",
+       "correcta": "En paracaídas",
+       "falsas": [
+        "En helicóptero",
+        "En barco",
+        "En avión"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos minutos duró el viaje?",
+       "correcta": "108",
+       "falsas": [
+        "45",
+        "300",
+        "24"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -329,42 +924,127 @@
   "lat": 30,
   "lon": 31.2,
   "suelo": "arena",
-  "titulo": "Las Pirámides de Guiza",
-  "texto": "Hace unos 4500 años, los egipcios construyeron estas tres pirámides cerca del río Nilo. Eran tumbas para sus reyes, los faraones. La más grande es la de Keops: se usaron más de dos millones de bloques de piedra y fue el edificio más alto del mundo durante más de 3800 años.\n\nAl principio no eran marrones. Estaban cubiertas de piedra caliza blanca y muy lisa, que brillaba con el sol. Durante mucho tiempo se creyó que las hicieron esclavos, pero los arqueólogos han encontrado las casas de los trabajadores: comían pan y carne, y tenían médicos. A su lado vigila la Gran Esfinge, con cuerpo de león y cabeza humana.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Para qué servían las pirámides?",
-     "correcta": "Eran tumbas de los faraones",
-     "falsas": [
-      "Eran escuelas",
-      "Eran graneros",
-      "Eran castillos"
+  "textos": [
+   {
+    "clave": "EG-1",
+    "titulo": "Las Pirámides de Guiza",
+    "texto": "Hace unos 4500 años, los egipcios construyeron estas tres pirámides cerca del río Nilo. Eran tumbas para sus reyes, los faraones. La más grande es la de Keops: se usaron más de dos millones de bloques de piedra y fue el edificio más alto del mundo durante más de 3800 años.\n\nAl principio no eran marrones. Estaban cubiertas de piedra caliza blanca y muy lisa, que brillaba con el sol. Durante mucho tiempo se creyó que las hicieron esclavos, pero los arqueólogos han encontrado las casas de los trabajadores: comían pan y carne, y tenían médicos. A su lado vigila la Gran Esfinge, con cuerpo de león y cabeza humana.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Para qué servían las pirámides?",
+       "correcta": "Eran tumbas de los faraones",
+       "falsas": [
+        "Eran escuelas",
+        "Eran graneros",
+        "Eran castillos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué cuerpo tiene la Gran Esfinge?",
+       "correcta": "De león",
+       "falsas": [
+        "De caballo",
+        "De cocodrilo",
+        "De águila"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué color eran las pirámides cuando se construyeron?",
+       "correcta": "Blancas",
+       "falsas": [
+        "Rojas",
+        "Negras",
+        "Doradas"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué cuerpo tiene la Gran Esfinge?",
-     "correcta": "De león",
-     "falsas": [
-      "De caballo",
-      "De cocodrilo",
-      "De águila"
+    ]
+   },
+   {
+    "clave": "EG-2",
+    "titulo": "El río Nilo",
+    "texto": "Si miras Egipto desde el aire, verás un desierto inmenso con una cinta verde en medio: es el río Nilo. Casi todos los egipcios viven cerca de sus orillas. Mide más de 6600 kilómetros y es uno de los dos ríos más largos del mundo, junto con el Amazonas.\n\nEn la Antigüedad, el Nilo se desbordaba cada verano y dejaba un barro negro muy bueno para cultivar. Por eso los egipcios contaban los años con las crecidas del río. En sus orillas crecía el papiro, una planta con la que hacían una especie de papel, y vivían cocodrilos e hipopótamos. Corre de sur a norte y, antes de llegar al mar Mediterráneo, se divide en muchos brazos: el delta.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hay a los dos lados del Nilo en Egipto?",
+       "correcta": "Desierto",
+       "falsas": [
+        "Hielo",
+        "Selva",
+        "Volcanes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hacían los egipcios con el papiro?",
+       "correcta": "Una especie de papel",
+       "falsas": [
+        "Perfume",
+        "Sopa para los faraones",
+        "Pintura azul"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué dirección corre el Nilo?",
+       "correcta": "De sur a norte",
+       "falsas": [
+        "De norte a sur",
+        "De este a oeste",
+        "De oeste a este"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿De qué color eran las pirámides cuando se construyeron?",
-     "correcta": "Blancas",
-     "falsas": [
-      "Rojas",
-      "Negras",
-      "Doradas"
+    ]
+   },
+   {
+    "clave": "EG-3",
+    "titulo": "La tumba de Tutankamón",
+    "texto": "Tutankamón fue faraón con solo nueve años, y murió cuando tenía unos 19. Lo enterraron en el Valle de los Reyes, una zona llena de tumbas secretas excavadas en la roca. Con el tiempo, los ladrones saquearon casi todas, pero la suya quedó escondida bajo los escombros.\n\nEn 1922, el arqueólogo Howard Carter llevaba años buscándola y casi no le quedaba dinero. Entonces apareció un escalón. Al asomarse con una vela, su compañero le preguntó si veía algo, y él contestó: «Sí, cosas maravillosas». Había más de 5000 objetos: carros, juegos, sandalias y la famosa máscara de oro, que pesa unos diez kilos. Tardaron diez años en sacarlo y ordenarlo todo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué era Tutankamón?",
+       "correcta": "Un faraón",
+       "falsas": [
+        "Un arqueólogo",
+        "Un dios del río",
+        "Un pirata"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién descubrió su tumba?",
+       "correcta": "Howard Carter",
+       "falsas": [
+        "Indiana Jones",
+        "Napoleón",
+        "Cristóbal Colón"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Con cuántos años se convirtió en faraón?",
+       "correcta": "Nueve",
+       "falsas": [
+        "Quince",
+        "Diecinueve",
+        "Veintidós"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -375,42 +1055,127 @@
   "lat": 28.6,
   "lon": 77.2,
   "suelo": "hierba",
-  "titulo": "El Taj Mahal",
-  "texto": "El Taj Mahal parece un palacio, pero es una tumba construida por amor. El emperador Shah Jahan se puso tristísimo cuando murió su esposa, Mumtaz Mahal, y decidió hacerle el monumento más bonito del mundo. Las obras empezaron en 1632 en la ciudad de Agra.\n\nTrabajaron unas 20 000 personas, y se cuenta que mil elefantes ayudaron a transportar los materiales. Es de mármol blanco, con flores hechas de piedras preciosas. Según la hora del día, parece cambiar de color: rosado al amanecer, blanco al mediodía y dorado con la luna. Sus cuatro torres están un poco inclinadas hacia fuera para que, si hay un terremoto, no caigan sobre la tumba.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Por qué se construyó el Taj Mahal?",
-     "correcta": "En recuerdo de una esposa muy querida",
-     "falsas": [
-      "Para guardar tesoros",
-      "Para celebrar una guerra",
-      "Para vivir en verano"
+  "textos": [
+   {
+    "clave": "IN-1",
+    "titulo": "El Taj Mahal",
+    "texto": "El Taj Mahal parece un palacio, pero es una tumba construida por amor. El emperador Shah Jahan se puso tristísimo cuando murió su esposa, Mumtaz Mahal, y decidió hacerle el monumento más bonito del mundo. Las obras empezaron en 1632 en la ciudad de Agra.\n\nTrabajaron unas 20 000 personas, y se cuenta que mil elefantes ayudaron a transportar los materiales. Es de mármol blanco, con flores hechas de piedras preciosas. Según la hora del día, parece cambiar de color: rosado al amanecer, blanco al mediodía y dorado con la luna. Sus cuatro torres están un poco inclinadas hacia fuera para que, si hay un terremoto, no caigan sobre la tumba.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Por qué se construyó el Taj Mahal?",
+       "correcta": "En recuerdo de una esposa muy querida",
+       "falsas": [
+        "Para guardar tesoros",
+        "Para celebrar una guerra",
+        "Para vivir en verano"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animales ayudaron a transportar los materiales, según se cuenta?",
+       "correcta": "Elefantes",
+       "falsas": [
+        "Camellos",
+        "Caballos",
+        "Bueyes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué están inclinadas hacia fuera las cuatro torres?",
+       "correcta": "Para no caer sobre la tumba en un terremoto",
+       "falsas": [
+        "Porque el suelo se hundió",
+        "Para dar más sombra",
+        "Por un error del arquitecto"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué animales ayudaron a transportar los materiales, según se cuenta?",
-     "correcta": "Elefantes",
-     "falsas": [
-      "Camellos",
-      "Caballos",
-      "Bueyes"
+    ]
+   },
+   {
+    "clave": "IN-2",
+    "titulo": "El tigre de Bengala",
+    "texto": "El animal nacional de la India es el tigre de Bengala, uno de los felinos más grandes del planeta. Un macho puede pesar más de 200 kilos y comerse 30 kilos de carne en una noche. Cada tigre tiene unas rayas distintas, como nuestras huellas dactilares, y si le afeitaran el pelo, ¡las rayas seguirían en la piel!\n\nA diferencia de los gatos, le encanta el agua y nada muy bien. Caza solo y de noche, acercándose en silencio. Hace un siglo había muchísimos, pero la caza y la pérdida de bosques casi acabaron con ellos. En 1973, la India creó reservas para protegerlos, y ahora vive allí la mayoría de los tigres salvajes del mundo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué le encanta al tigre, a diferencia de los gatos?",
+       "correcta": "El agua",
+       "falsas": [
+        "La fruta",
+        "El frío",
+        "La música"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué tienen de especial sus rayas?",
+       "correcta": "Son distintas en cada tigre",
+       "falsas": [
+        "Cambian de color",
+        "Brillan de noche",
+        "Desaparecen en verano"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año empezó la India a crear reservas para tigres?",
+       "correcta": "1973",
+       "falsas": [
+        "1923",
+        "1947",
+        "2003"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Por qué están inclinadas hacia fuera las cuatro torres?",
-     "correcta": "Para no caer sobre la tumba en un terremoto",
-     "falsas": [
-      "Porque el suelo se hundió",
-      "Para dar más sombra",
-      "Por un error del arquitecto"
+    ]
+   },
+   {
+    "clave": "IN-3",
+    "titulo": "Holi, la fiesta de los colores",
+    "texto": "Imagina una fiesta en la que todo el mundo te lanza polvos de colores, y nadie se enfada. Es Holi, y se celebra en la India cada año, en febrero o marzo, para dar la bienvenida a la primavera. La gente sale a la calle vestida de blanco y vuelve a casa pintada de rosa, verde y amarillo.\n\nLa noche anterior se encienden hogueras que simbolizan la victoria del bien sobre el mal. Durante un día no importa si eres rico o pobre, niño o abuelo: todos juegan juntos con globos de agua y pistolas de colores. También es un buen momento para perdonar a los amigos con los que te habías peleado. Después se comparten dulces, y todos a la ducha.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué se lanza la gente durante Holi?",
+       "correcta": "Polvos de colores",
+       "falsas": [
+        "Tomates",
+        "Bolas de nieve",
+        "Flores secas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿A qué estación da la bienvenida?",
+       "correcta": "A la primavera",
+       "falsas": [
+        "Al otoño",
+        "Al invierno",
+        "Al verano"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué se enciende la noche anterior?",
+       "correcta": "Hogueras",
+       "falsas": [
+        "Farolillos de papel",
+        "Fuegos en barcas",
+        "Velas en el pelo"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -421,42 +1186,127 @@
   "lat": 39.9,
   "lon": 116.4,
   "suelo": "hierba",
-  "titulo": "La Gran Muralla china",
-  "texto": "La Gran Muralla no es un solo muro, sino muchos, construidos durante más de 2000 años. Los emperadores chinos querían protegerse de los pueblos del norte. Si sumamos todos sus tramos, mide más de 21 000 kilómetros: ¡la mitad de la vuelta al mundo!\n\nLa parte más famosa es de la dinastía Ming. Para pegar algunos ladrillos usaron un ingrediente sorprendente: arroz pegajoso mezclado con cal. En las torres, los soldados vigilaban y avisaban del peligro con humo de día y con fuego de noche, así que el mensaje viajaba más rápido que un caballo. Seguro que has oído que se ve desde la Luna, pero no es verdad: es demasiado estrecha.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Para qué se construyó la Gran Muralla?",
-     "correcta": "Para protegerse",
-     "falsas": [
-      "Para hacer carreras",
-      "Para guardar agua",
-      "Para separar dos ríos"
+  "textos": [
+   {
+    "clave": "CN-1",
+    "titulo": "La Gran Muralla china",
+    "texto": "La Gran Muralla no es un solo muro, sino muchos, construidos durante más de 2000 años. Los emperadores chinos querían protegerse de los pueblos del norte. Si sumamos todos sus tramos, mide más de 21 000 kilómetros: ¡la mitad de la vuelta al mundo!\n\nLa parte más famosa es de la dinastía Ming. Para pegar algunos ladrillos usaron un ingrediente sorprendente: arroz pegajoso mezclado con cal. En las torres, los soldados vigilaban y avisaban del peligro con humo de día y con fuego de noche, así que el mensaje viajaba más rápido que un caballo. Seguro que has oído que se ve desde la Luna, pero no es verdad: es demasiado estrecha.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Para qué se construyó la Gran Muralla?",
+       "correcta": "Para protegerse",
+       "falsas": [
+        "Para hacer carreras",
+        "Para guardar agua",
+        "Para separar dos ríos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo avisaban del peligro durante el día?",
+       "correcta": "Con humo",
+       "falsas": [
+        "Con campanas",
+        "Con palomas",
+        "Con espejos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué ingrediente sorprendente usaron para pegar ladrillos?",
+       "correcta": "Arroz pegajoso",
+       "falsas": [
+        "Miel",
+        "Huevos de pato",
+        "Harina de trigo"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cómo avisaban del peligro durante el día?",
-     "correcta": "Con humo",
-     "falsas": [
-      "Con campanas",
-      "Con palomas",
-      "Con espejos"
+    ]
+   },
+   {
+    "clave": "CN-2",
+    "titulo": "El oso panda",
+    "texto": "El panda gigante vive en los bosques de montaña del centro de China. Es un oso, pero casi no come carne: su alimento es el bambú. Como esa planta alimenta muy poco, tiene que pasarse entre 10 y 14 horas al día masticando, y puede comer más de 12 kilos diarios.\n\nPara sujetar los tallos tiene un truco: un hueso de la muñeca que funciona como un sexto dedo. Al nacer, un panda es rosa, ciego y más pequeño que un ratón de ordenador: pesa unos 100 gramos. Durante años estuvo en peligro de extinción, pero China protegió sus bosques y ahora hay más. Los pandas no hibernan; cuando hace frío, bajan a zonas menos altas.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué come casi siempre el panda?",
+       "correcta": "Bambú",
+       "falsas": [
+        "Pescado",
+        "Miel",
+        "Hormigas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué color es un panda recién nacido?",
+       "correcta": "Rosa",
+       "falsas": [
+        "Blanco y negro",
+        "Marrón",
+        "Gris"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué usa el panda como un sexto dedo?",
+       "correcta": "Un hueso de la muñeca",
+       "falsas": [
+        "Una uña muy larga",
+        "La cola",
+        "Un colmillo"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué ingrediente sorprendente usaron para pegar ladrillos?",
-     "correcta": "Arroz pegajoso",
-     "falsas": [
-      "Miel",
-      "Huevos de pato",
-      "Harina de trigo"
+    ]
+   },
+   {
+    "clave": "CN-3",
+    "titulo": "Los grandes inventos chinos",
+    "texto": "Muchas cosas que usamos cada día se inventaron en la antigua China. Hace unos 1900 años, un funcionario llamado Cai Lun mejoró una receta para fabricar papel con corteza de árbol, trapos y redes de pescar viejas. El secreto tardó siglos en llegar a Europa.\n\nTambién inventaron la brújula, que al principio no servía para navegar, sino para orientar bien las casas y las tumbas. Y la pólvora apareció por accidente: unos alquimistas buscaban una bebida para vivir para siempre y ¡pum! Pronto la usaron para hacer fuegos artificiales. A estos inventos se suma la imprenta con bloques de madera. Los chinos los llaman «los cuatro grandes inventos», y cambiaron la historia de todo el planeta.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cuál de estos inventos es chino?",
+       "correcta": "El papel",
+       "falsas": [
+        "El teléfono",
+        "La bombilla",
+        "El avión"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué buscaban los alquimistas cuando descubrieron la pólvora?",
+       "correcta": "Una bebida para vivir siempre",
+       "falsas": [
+        "Un perfume",
+        "Un pegamento",
+        "Oro líquido"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué usaban la brújula al principio?",
+       "correcta": "Para orientar casas y tumbas",
+       "falsas": [
+        "Para navegar",
+        "Para predecir la lluvia",
+        "Para buscar oro"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -467,42 +1317,127 @@
   "lat": 35.7,
   "lon": 139.7,
   "suelo": "agua",
-  "titulo": "El torii y el monte Fuji",
-  "texto": "Cuando en Japón ves una gran puerta roja sin paredes, has encontrado un torii. Marca la entrada a un santuario sintoísta: al cruzarla, pasas del mundo de todos los días a un lugar sagrado. Algunos se construyen dentro del agua y parece que flotan.\n\nDetrás asoma el monte Fuji, la montaña más alta de Japón, con 3776 metros. Aunque parezca tranquila, es un volcán, y su última erupción fue en 1707. La ceniza llegó hasta la ciudad que hoy es Tokio. Cada verano, miles de personas suben de noche para ver el amanecer desde la cima. Los artistas japoneses la han pintado muchísimas veces, casi siempre con su gorro de nieve.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué marca un torii?",
-     "correcta": "La entrada a un lugar sagrado",
-     "falsas": [
-      "El final de una carretera",
-      "Una parada de tren",
-      "La casa de un pescador"
+  "textos": [
+   {
+    "clave": "JP-1",
+    "titulo": "El torii y el monte Fuji",
+    "texto": "Cuando en Japón ves una gran puerta roja sin paredes, has encontrado un torii. Marca la entrada a un santuario sintoísta: al cruzarla, pasas del mundo de todos los días a un lugar sagrado. Algunos se construyen dentro del agua y parece que flotan.\n\nDetrás asoma el monte Fuji, la montaña más alta de Japón, con 3776 metros. Aunque parezca tranquila, es un volcán, y su última erupción fue en 1707. La ceniza llegó hasta la ciudad que hoy es Tokio. Cada verano, miles de personas suben de noche para ver el amanecer desde la cima. Los artistas japoneses la han pintado muchísimas veces, casi siempre con su gorro de nieve.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué marca un torii?",
+       "correcta": "La entrada a un lugar sagrado",
+       "falsas": [
+        "El final de una carretera",
+        "Una parada de tren",
+        "La casa de un pescador"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué es en realidad el monte Fuji?",
+       "correcta": "Un volcán",
+       "falsas": [
+        "Una pirámide",
+        "Un glaciar",
+        "Una isla"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año fue la última erupción del Fuji?",
+       "correcta": "1707",
+       "falsas": [
+        "1607",
+        "1807",
+        "1923"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué es en realidad el monte Fuji?",
-     "correcta": "Un volcán",
-     "falsas": [
-      "Una pirámide",
-      "Un glaciar",
-      "Una isla"
+    ]
+   },
+   {
+    "clave": "JP-2",
+    "titulo": "El tren bala",
+    "texto": "En Japón hay un tren tan rápido que lo llaman tren bala. Su nombre verdadero es Shinkansen, y empezó a funcionar en 1964, justo antes de los Juegos Olímpicos de Tokio. Hoy alcanza los 320 kilómetros por hora y es puntualísimo: si se retrasa, suele ser cuestión de segundos.\n\nAl principio tenía un problema: cuando salía de los túneles hacía un ruido enorme, como un trueno. La solución la encontró un ingeniero aficionado a observar pájaros. Se fijó en el martín pescador, que entra en el agua casi sin salpicar gracias a su pico, y dio esa forma al morro del tren. Así logró que fuera más silencioso, más rápido y que gastara menos energía. ¡Gracias, pájaro!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Por qué lo llaman tren bala?",
+       "correcta": "Porque es muy rápido",
+       "falsas": [
+        "Porque hace explosiones",
+        "Porque es muy pequeño",
+        "Porque es redondo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animal inspiró la forma del morro?",
+       "correcta": "El martín pescador",
+       "falsas": [
+        "El delfín",
+        "El halcón",
+        "El tiburón"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año empezó a funcionar?",
+       "correcta": "1964",
+       "falsas": [
+        "1934",
+        "1984",
+        "2004"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿En qué año fue la última erupción del Fuji?",
-     "correcta": "1707",
-     "falsas": [
-      "1607",
-      "1807",
-      "1923"
+    ]
+   },
+   {
+    "clave": "JP-3",
+    "titulo": "Los monos de las nieves",
+    "texto": "En las montañas de Japón viven unos monos muy especiales: los macacos japoneses. Soportan inviernos de hasta 20 grados bajo cero gracias a su pelo espeso. No hay otros monos en el mundo que vivan tan al norte.\n\nEn un valle llamado Jigokudani, que significa «valle del infierno», brota agua caliente del suelo por el calor de los volcanes. En los años sesenta, una hembra joven se metió en el agua calentita, y otros la imitaron. Desde entonces se bañan cada invierno, con la nieve cayéndoles en la cabeza, como si estuvieran en un balneario. Son muy listos: en otra isla, una hembra aprendió a lavar las patatas en el mar, y todo su grupo copió la idea.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hacen estos monos para entrar en calor?",
+       "correcta": "Se bañan en agua caliente",
+       "falsas": [
+        "Encienden fuego",
+        "Se ponen ropa",
+        "Viajan al sur"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué aprendió a lavar una hembra en el mar?",
+       "correcta": "Patatas",
+       "falsas": [
+        "Manzanas",
+        "Piedras",
+        "Pescado"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa Jigokudani?",
+       "correcta": "Valle del infierno",
+       "falsas": [
+        "Montaña blanca",
+        "Río de los monos",
+        "Casa del vapor"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -513,42 +1448,127 @@
   "lat": -35.3,
   "lon": 149.1,
   "suelo": "agua",
-  "titulo": "La Ópera de Sídney",
-  "texto": "Aunque la capital de Australia es Canberra, su edificio más famoso está en Sídney, a la orilla del mar. En 1957, un concurso eligió el dibujo de un arquitecto danés, Jørn Utzon. Su tejado hace pensar en velas de barco o en conchas gigantes.\n\nNadie sabía cómo construir algo así. Los ingenieros tardaron años en resolver el problema, y las obras duraron catorce años en vez de cuatro. Utzon se enfadó, se marchó de Australia y nunca volvió para ver su obra terminada. La inauguró la reina Isabel II en 1973. El tejado está cubierto por más de un millón de azulejos, que se limpian casi solos cuando llueve.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿A qué se parece el tejado de la Ópera de Sídney?",
-     "correcta": "A velas de barco",
-     "falsas": [
-      "A una pelota",
-      "A un canguro",
-      "A una escalera"
+  "textos": [
+   {
+    "clave": "AU-1",
+    "titulo": "La Ópera de Sídney",
+    "texto": "Aunque la capital de Australia es Canberra, su edificio más famoso está en Sídney, a la orilla del mar. En 1957, un concurso eligió el dibujo de un arquitecto danés, Jørn Utzon. Su tejado hace pensar en velas de barco o en conchas gigantes.\n\nNadie sabía cómo construir algo así. Los ingenieros tardaron años en resolver el problema, y las obras duraron catorce años en vez de cuatro. Utzon se enfadó, se marchó de Australia y nunca volvió para ver su obra terminada. La inauguró la reina Isabel II en 1973. El tejado está cubierto por más de un millón de azulejos, que se limpian casi solos cuando llueve.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿A qué se parece el tejado de la Ópera de Sídney?",
+       "correcta": "A velas de barco",
+       "falsas": [
+        "A una pelota",
+        "A un canguro",
+        "A una escalera"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué país era el arquitecto?",
+       "correcta": "Dinamarca",
+       "falsas": [
+        "Australia",
+        "Inglaterra",
+        "Estados Unidos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos años duraron las obras?",
+       "correcta": "Catorce",
+       "falsas": [
+        "Cuatro",
+        "Siete",
+        "Veinte"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿De qué país era el arquitecto?",
-     "correcta": "Dinamarca",
-     "falsas": [
-      "Australia",
-      "Inglaterra",
-      "Estados Unidos"
+    ]
+   },
+   {
+    "clave": "AU-2",
+    "titulo": "El país de los canguros",
+    "texto": "Australia es una isla tan grande que ocupa casi un continente entero. Estuvo separada del resto de tierras durante millones de años, y por eso sus animales son únicos. El más famoso es el canguro, que puede saltar más de ocho metros de una vez y usa la cola para mantener el equilibrio.\n\nAl nacer, un canguro es tan pequeño como una judía. Trepa él solo hasta la bolsa de su madre y se queda allí varios meses. Los animales con bolsa se llaman marsupiales, y también lo son el koala y el wómbat, que hace la caca ¡en forma de cubo! Más raro aún es el ornitorrinco: tiene pico de pato, pone huevos y da leche a sus crías.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Dónde crece la cría del canguro?",
+       "correcta": "En la bolsa de su madre",
+       "falsas": [
+        "En un nido",
+        "En una cueva",
+        "Bajo el agua"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animal hace la caca en forma de cubo?",
+       "correcta": "El wómbat",
+       "falsas": [
+        "El koala",
+        "El canguro",
+        "El ornitorrinco"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llaman los animales con bolsa?",
+       "correcta": "Marsupiales",
+       "falsas": [
+        "Anfibios",
+        "Roedores",
+        "Reptiles"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántos años duraron las obras?",
-     "correcta": "Catorce",
-     "falsas": [
-      "Cuatro",
-      "Siete",
-      "Veinte"
+    ]
+   },
+   {
+    "clave": "AU-3",
+    "titulo": "La Gran Barrera de Coral",
+    "texto": "Frente a la costa noreste de Australia está la mayor construcción hecha por seres vivos, y no la han hecho personas. Es la Gran Barrera de Coral, que mide unos 2300 kilómetros, más del doble que España de norte a sur.\n\nLa construyeron los corales, que parecen plantas o rocas, pero son animales diminutos. Cada uno fabrica un pequeño esqueleto duro y, al juntarse millones de ellos, forman los arrecifes. Allí viven unas 1500 especies de peces, además de tortugas, delfines y tiburones. Los corales deben sus colores a unas algas que viven dentro de ellos. Cuando el agua se calienta demasiado, las algas se van y el coral se queda blanco y débil. Por eso hay que cuidar el clima y los mares.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué son en realidad los corales?",
+       "correcta": "Animales diminutos",
+       "falsas": [
+        "Plantas",
+        "Piedras",
+        "Conchas vacías"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué le pasa al coral si el agua se calienta demasiado?",
+       "correcta": "Se queda blanco",
+       "falsas": [
+        "Crece más deprisa",
+        "Se vuelve de hierro",
+        "Flota"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿A qué deben sus colores los corales?",
+       "correcta": "A unas algas",
+       "falsas": [
+        "A la arena",
+        "A la luz de la luna",
+        "A los peces"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -559,42 +1579,127 @@
   "lat": 38.9,
   "lon": -77,
   "suelo": "agua",
-  "titulo": "La Estatua de la Libertad",
-  "texto": "La Estatua de la Libertad está en Nueva York, pero nació en Francia. Fue un regalo del pueblo francés, y la diseñó el escultor Bartholdi. ¿Y sabes quién hizo el esqueleto de hierro que la sostiene por dentro? Gustave Eiffel, el de la torre de París.\n\nViajó en barco desmontada en 350 piezas, dentro de más de 200 cajas, y se inauguró en 1886. Está hecha de láminas de cobre, así que al principio era marrón y brillante. Con el aire y la lluvia se fue volviendo verde. Su corona tiene siete puntas. Durante muchos años fue lo primero que veían los emigrantes que llegaban en barco buscando una vida nueva.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué país regaló la Estatua de la Libertad?",
-     "correcta": "Francia",
-     "falsas": [
-      "España",
-      "Italia",
-      "Reino Unido"
+  "textos": [
+   {
+    "clave": "US-1",
+    "titulo": "La Estatua de la Libertad",
+    "texto": "La Estatua de la Libertad está en Nueva York, pero nació en Francia. Fue un regalo del pueblo francés, y la diseñó el escultor Bartholdi. ¿Y sabes quién hizo el esqueleto de hierro que la sostiene por dentro? Gustave Eiffel, el de la torre de París.\n\nViajó en barco desmontada en 350 piezas, dentro de más de 200 cajas, y se inauguró en 1886. Está hecha de láminas de cobre, así que al principio era marrón y brillante. Con el aire y la lluvia se fue volviendo verde. Su corona tiene siete puntas. Durante muchos años fue lo primero que veían los emigrantes que llegaban en barco buscando una vida nueva.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué país regaló la Estatua de la Libertad?",
+       "correcta": "Francia",
+       "falsas": [
+        "España",
+        "Italia",
+        "Reino Unido"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué es verde la estatua?",
+       "correcta": "Porque el cobre cambió de color",
+       "falsas": [
+        "Porque la pintaron",
+        "Porque está cubierta de plantas",
+        "Porque es de jade"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas puntas tiene su corona?",
+       "correcta": "Siete",
+       "falsas": [
+        "Cinco",
+        "Nueve",
+        "Doce"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Por qué es verde la estatua?",
-     "correcta": "Porque el cobre cambió de color",
-     "falsas": [
-      "Porque la pintaron",
-      "Porque está cubierta de plantas",
-      "Porque es de jade"
+    ]
+   },
+   {
+    "clave": "US-2",
+    "titulo": "El Gran Cañón",
+    "texto": "En el estado de Arizona hay una grieta tan enorme que cuesta creérsela. El Gran Cañón mide unos 446 kilómetros de largo y, en algunos sitios, más de un kilómetro y medio de profundidad. ¿Quién lo excavó? Un río, el Colorado, que lleva unos seis millones de años desgastando la roca.\n\nSus paredes son como un libro de historia: cada franja de color es una época distinta, y las rocas del fondo tienen casi 2000 millones de años. Allí vive el cóndor de California, un ave con casi tres metros de envergadura que estuvo a punto de desaparecer. En el fondo hay un pueblo de la tribu havasupai, y todavía hoy el correo les llega ¡a lomos de mulas!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué excavó el Gran Cañón?",
+       "correcta": "Un río",
+       "falsas": [
+        "Un meteorito",
+        "Unas máquinas",
+        "Un volcán"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo llega el correo al pueblo del fondo?",
+       "correcta": "En mulas",
+       "falsas": [
+        "En globo",
+        "En canoa",
+        "En esquís"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué río lo formó?",
+       "correcta": "El Colorado",
+       "falsas": [
+        "El Misisipi",
+        "El Hudson",
+        "El Potomac"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas puntas tiene su corona?",
-     "correcta": "Siete",
-     "falsas": [
-      "Cinco",
-      "Nueve",
-      "Doce"
+    ]
+   },
+   {
+    "clave": "US-3",
+    "titulo": "El viaje a la Luna",
+    "texto": "El 20 de julio de 1969, unos 600 millones de personas miraban la televisión a la vez. Un astronauta estadounidense, Neil Armstrong, bajaba por una escalerilla y pisaba la Luna por primera vez. Dijo que era un pequeño paso para un hombre, pero un gran salto para la humanidad.\n\nViajó en la misión Apolo 11 con Buzz Aldrin, que también caminó por la Luna, y Michael Collins, que se quedó dando vueltas en la nave. Tardaron cuatro días en llegar. Recogieron más de 20 kilos de rocas y dejaron una bandera. Sus huellas siguen allí, porque en la Luna no hay viento ni lluvia que las borre. El ordenador de la nave era miles de veces menos potente que un móvil actual.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quién pisó la Luna por primera vez?",
+       "correcta": "Neil Armstrong",
+       "falsas": [
+        "Yuri Gagarin",
+        "Michael Collins",
+        "Albert Einstein"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué siguen allí las huellas?",
+       "correcta": "Porque no hay viento ni lluvia",
+       "falsas": [
+        "Porque las cubrieron con cristal",
+        "Porque son de metal",
+        "Porque las repasan cada año"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién se quedó en la nave dando vueltas?",
+       "correcta": "Michael Collins",
+       "falsas": [
+        "Buzz Aldrin",
+        "John Glenn",
+        "Neil Armstrong"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -605,42 +1710,127 @@
   "lat": 19.4,
   "lon": -99.1,
   "suelo": "hierba",
-  "titulo": "La pirámide de Chichén Itzá",
-  "texto": "En la selva de Yucatán está Chichén Itzá, una gran ciudad de los mayas. Su pirámide más famosa está dedicada a Kukulkán, un dios con forma de serpiente con plumas.\n\nLos mayas eran unos astrónomos increíbles, y la pirámide es también un calendario. Tiene cuatro escaleras y, si sumas sus escalones con la plataforma de arriba, salen 365, como los días del año. Dos veces al año, cuando el día y la noche duran lo mismo, el sol dibuja en la escalera una sombra que parece una serpiente bajando. Y hay más sorpresas: si das una palmada delante, el eco suena como el canto de un pájaro. Dentro se esconde otra pirámide más pequeña.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué pueblo construyó Chichén Itzá?",
-     "correcta": "Los mayas",
-     "falsas": [
-      "Los romanos",
-      "Los vikingos",
-      "Los egipcios"
+  "textos": [
+   {
+    "clave": "MX-1",
+    "titulo": "La pirámide de Chichén Itzá",
+    "texto": "En la selva de Yucatán está Chichén Itzá, una gran ciudad de los mayas. Su pirámide más famosa está dedicada a Kukulkán, un dios con forma de serpiente con plumas.\n\nLos mayas eran unos astrónomos increíbles, y la pirámide es también un calendario. Tiene cuatro escaleras y, si sumas sus escalones con la plataforma de arriba, salen 365, como los días del año. Dos veces al año, cuando el día y la noche duran lo mismo, el sol dibuja en la escalera una sombra que parece una serpiente bajando. Y hay más sorpresas: si das una palmada delante, el eco suena como el canto de un pájaro. Dentro se esconde otra pirámide más pequeña.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué pueblo construyó Chichén Itzá?",
+       "correcta": "Los mayas",
+       "falsas": [
+        "Los romanos",
+        "Los vikingos",
+        "Los egipcios"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animal parece dibujar la sombra en la escalera?",
+       "correcta": "Una serpiente",
+       "falsas": [
+        "Un jaguar",
+        "Un mono",
+        "Una tortuga"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuánto suman los escalones con la plataforma de arriba?",
+       "correcta": "365",
+       "falsas": [
+        "100",
+        "250",
+        "500"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué animal parece dibujar la sombra en la escalera?",
-     "correcta": "Una serpiente",
-     "falsas": [
-      "Un jaguar",
-      "Un mono",
-      "Una tortuga"
+    ]
+   },
+   {
+    "clave": "MX-2",
+    "titulo": "El Día de Muertos",
+    "texto": "En México, el 1 y el 2 de noviembre no son días tristes. Es el Día de Muertos, una fiesta llena de color en la que las familias recuerdan a sus seres queridos que ya no están. Según la tradición, esos días sus almas vuelven de visita.\n\nPara recibirlas, se prepara en casa un altar con fotos, velas y su comida favorita. No pueden faltar las flores de cempasúchil, de color naranja: se dice que su olor guía a las almas, y a veces se hace con sus pétalos un caminito hasta la puerta. También hay calaveritas de azúcar y pan de muerto. La fiesta mezcla costumbres de los pueblos indígenas con otras que llegaron de España.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿A quién se recuerda el Día de Muertos?",
+       "correcta": "A los seres queridos que ya no están",
+       "falsas": [
+        "A los reyes",
+        "A los futbolistas",
+        "A los animales del bosque"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué son las calaveritas que se preparan?",
+       "correcta": "De azúcar",
+       "falsas": [
+        "De madera",
+        "De hielo",
+        "De chocolate blanco"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llaman las flores naranjas del altar?",
+       "correcta": "Cempasúchil",
+       "falsas": [
+        "Girasoles",
+        "Orquídeas",
+        "Margaritas"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuánto suman los escalones con la plataforma de arriba?",
-     "correcta": "365",
-     "falsas": [
-      "100",
-      "250",
-      "500"
+    ]
+   },
+   {
+    "clave": "MX-3",
+    "titulo": "El regalo del chocolate",
+    "texto": "¿Te gusta el chocolate? Dale las gracias a los antiguos pueblos de México. Los mayas y los mexicas preparaban una bebida con semillas de cacao molidas, agua y chile. No era dulce, sino amarga y picante, y le hacían mucha espuma pasándola de un recipiente a otro desde lo alto.\n\nEl cacao valía tanto que sus semillas se usaban como monedas: con unas pocas se podía comprar un tomate o un tamal. Se cuenta que el emperador Moctezuma bebía muchas tazas al día. Cuando los españoles llevaron el cacao a Europa, alguien tuvo la idea de ponerle azúcar, y se volvió un éxito. De México también vienen el tomate, el aguacate, la vainilla y el maíz.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué semilla se hace el chocolate?",
+       "correcta": "Del cacao",
+       "falsas": [
+        "Del café",
+        "Del girasol",
+        "Del maíz"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué más se usaban las semillas de cacao?",
+       "correcta": "Como monedas",
+       "falsas": [
+        "Como botones",
+        "Como dados",
+        "Como tinta"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué añadían a la bebida para que picara?",
+       "correcta": "Chile",
+       "falsas": [
+        "Pimienta negra",
+        "Jengibre",
+        "Ajo"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -651,42 +1841,127 @@
   "lat": -15.8,
   "lon": -47.9,
   "suelo": "arena",
-  "titulo": "El Cristo Redentor",
-  "texto": "Desde lo alto del monte Corcovado, a unos 700 metros, una estatua gigante parece abrazar la ciudad de Río de Janeiro. Es el Cristo Redentor, inaugurado en 1931. Mide 30 metros, sin contar el pedestal, y sus brazos abiertos tienen 28 metros de punta a punta.\n\nEstá hecho de hormigón y recubierto con miles de triangulitos de una piedra blanda llamada esteatita. Muchas voluntarias los pegaron a mano sobre tela, y se cuenta que algunas escribieron detrás los nombres de sus familiares. Como está tan alto, le caen varios rayos cada año, y en 2014 uno le rompió la punta de un pulgar. Para subir puedes tomar un trenecito que cruza el bosque.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué ciudad se ve a los pies del Cristo Redentor?",
-     "correcta": "Río de Janeiro",
-     "falsas": [
-      "Buenos Aires",
-      "Lima",
-      "Lisboa"
+  "textos": [
+   {
+    "clave": "BR-1",
+    "titulo": "El Cristo Redentor",
+    "texto": "Desde lo alto del monte Corcovado, a unos 700 metros, una estatua gigante parece abrazar la ciudad de Río de Janeiro. Es el Cristo Redentor, inaugurado en 1931. Mide 30 metros, sin contar el pedestal, y sus brazos abiertos tienen 28 metros de punta a punta.\n\nEstá hecho de hormigón y recubierto con miles de triangulitos de una piedra blanda llamada esteatita. Muchas voluntarias los pegaron a mano sobre tela, y se cuenta que algunas escribieron detrás los nombres de sus familiares. Como está tan alto, le caen varios rayos cada año, y en 2014 uno le rompió la punta de un pulgar. Para subir puedes tomar un trenecito que cruza el bosque.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué ciudad se ve a los pies del Cristo Redentor?",
+       "correcta": "Río de Janeiro",
+       "falsas": [
+        "Buenos Aires",
+        "Lima",
+        "Lisboa"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué le rompió la punta de un pulgar?",
+       "correcta": "Un rayo",
+       "falsas": [
+        "Un terremoto",
+        "Un avión",
+        "Una tormenta de nieve"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuánto miden sus brazos de punta a punta?",
+       "correcta": "28 metros",
+       "falsas": [
+        "15 metros",
+        "38 metros",
+        "50 metros"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué le rompió la punta de un pulgar?",
-     "correcta": "Un rayo",
-     "falsas": [
-      "Un terremoto",
-      "Un avión",
-      "Una tormenta de nieve"
+    ]
+   },
+   {
+    "clave": "BR-2",
+    "titulo": "La selva del Amazonas",
+    "texto": "La Amazonia es la selva tropical más grande del mundo, y más de la mitad está en Brasil. Es tan espesa que, cuando empieza a llover, el agua puede tardar varios minutos en llegar al suelo. Allí viven jaguares, perezosos, delfines rosados y millones de insectos, muchos sin nombre todavía.\n\nLa cruza el río Amazonas, el más caudaloso del planeta: lleva más agua que los siguientes siete ríos más grandes juntos, y ningún puente lo cruza en casi todo su recorrido. En la selva viven cientos de pueblos indígenas, y algunos no han tenido nunca contacto con el resto del mundo. Los árboles ayudan a enfriar el planeta, pero cada año se talan o se queman muchos. Protegerlos es tarea de todos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué es la Amazonia?",
+       "correcta": "Una selva",
+       "falsas": [
+        "Un desierto",
+        "Una montaña",
+        "Un mar"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué color son los delfines de esos ríos?",
+       "correcta": "Rosados",
+       "falsas": [
+        "Verdes",
+        "Negros",
+        "Amarillos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué récord tiene el río Amazonas?",
+       "correcta": "Es el más caudaloso",
+       "falsas": [
+        "Es el más frío",
+        "Es el más antiguo",
+        "Es el más recto"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuánto miden sus brazos de punta a punta?",
-     "correcta": "28 metros",
-     "falsas": [
-      "15 metros",
-      "38 metros",
-      "50 metros"
+    ]
+   },
+   {
+    "clave": "BR-3",
+    "titulo": "El Carnaval de Río",
+    "texto": "Cada año, en febrero o marzo, Río de Janeiro se convierte en la mayor fiesta del planeta. Es el Carnaval, y su música es la samba, que nació en Brasil con los ritmos que trajeron las personas esclavizadas de África.\n\nLas protagonistas son las escuelas de samba. No son colegios, sino grupos de vecinos de un barrio que pasan casi todo el año preparando sus disfraces, su canción y sus carrozas gigantes. En un desfile puede participar una escuela con más de 3000 personas. Desfilan por el Sambódromo, una avenida con gradas a los lados, y un jurado las puntúa. La escuela ganadora es la campeona de la ciudad, y su barrio lo celebra como si hubiera ganado un Mundial.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué música se baila en el Carnaval de Río?",
+       "correcta": "Samba",
+       "falsas": [
+        "Flamenco",
+        "Vals",
+        "Tango"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué son las escuelas de samba?",
+       "correcta": "Grupos de vecinos que desfilan",
+       "falsas": [
+        "Colegios de música",
+        "Equipos de fútbol",
+        "Tiendas de disfraces"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama la avenida del desfile?",
+       "correcta": "Sambódromo",
+       "falsas": [
+        "Maracaná",
+        "Corcovado",
+        "Copacabana"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -697,42 +1972,127 @@
   "lat": -34.6,
   "lon": -58.4,
   "suelo": "piedra",
-  "titulo": "El Obelisco de Buenos Aires",
-  "texto": "En 1936, Buenos Aires celebró que habían pasado 400 años desde su primera fundación. Para la fiesta, el arquitecto Alberto Prebisch diseñó un obelisco, y se levantó a toda velocidad: en poco más de cuatro semanas estaba terminado.\n\nMide 67 metros y es hueco. Dentro hay una escalera de 206 escalones que lleva a un mirador con cuatro ventanitas. Al principio no gustó a todo el mundo, y pocos años después el ayuntamiento votó derribarlo, pero al final se salvó. Está en la avenida 9 de Julio, una de las más anchas del mundo. Hoy los argentinos se reúnen a su alrededor para celebrar las grandes victorias de su selección de fútbol.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Dónde celebran los argentinos sus victorias de fútbol?",
-     "correcta": "Alrededor del Obelisco",
-     "falsas": [
-      "En la playa",
-      "En el aeropuerto",
-      "En lo alto de los Andes"
+  "textos": [
+   {
+    "clave": "AR-1",
+    "titulo": "El Obelisco de Buenos Aires",
+    "texto": "En 1936, Buenos Aires celebró que habían pasado 400 años desde su primera fundación. Para la fiesta, el arquitecto Alberto Prebisch diseñó un obelisco, y se levantó a toda velocidad: en poco más de cuatro semanas estaba terminado.\n\nMide 67 metros y es hueco. Dentro hay una escalera de 206 escalones que lleva a un mirador con cuatro ventanitas. Al principio no gustó a todo el mundo, y pocos años después el ayuntamiento votó derribarlo, pero al final se salvó. Está en la avenida 9 de Julio, una de las más anchas del mundo. Hoy los argentinos se reúnen a su alrededor para celebrar las grandes victorias de su selección de fútbol.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Dónde celebran los argentinos sus victorias de fútbol?",
+       "correcta": "Alrededor del Obelisco",
+       "falsas": [
+        "En la playa",
+        "En el aeropuerto",
+        "En lo alto de los Andes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hay dentro del Obelisco?",
+       "correcta": "Una escalera",
+       "falsas": [
+        "Un ascensor de oro",
+        "Una campana",
+        "Un museo de cera"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué se celebraba cuando se construyó?",
+       "correcta": "Los 400 años de la primera fundación de la ciudad",
+       "falsas": [
+        "La independencia de Argentina",
+        "Un Mundial de fútbol",
+        "El cumpleaños de un presidente"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué hay dentro del Obelisco?",
-     "correcta": "Una escalera",
-     "falsas": [
-      "Un ascensor de oro",
-      "Una campana",
-      "Un museo de cera"
+    ]
+   },
+   {
+    "clave": "AR-2",
+    "titulo": "El glaciar Perito Moreno",
+    "texto": "En el sur de Argentina, en la Patagonia, hay un río de hielo que avanza hasta dos metros al día. Es el glaciar Perito Moreno. Su frente mide unos cinco kilómetros de ancho y sus paredes se levantan unos 60 metros sobre el agua, como un edificio de 20 pisos.\n\nDe vez en cuando el hielo llega a la otra orilla del lago y forma una presa. El agua empuja, va abriendo un túnel y, al final, el puente de hielo se derrumba con un estruendo increíble. Los turistas esperan días para verlo. El hielo parece azul porque está muy apretado y absorbe los demás colores de la luz. Lleva el nombre de un explorador, Francisco Moreno, al que llamaban «perito», que significa experto.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué está hecho el Perito Moreno?",
+       "correcta": "De hielo",
+       "falsas": [
+        "De arena",
+        "De sal",
+        "De roca volcánica"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué ocurre cuando el agua empuja la presa de hielo?",
+       "correcta": "El puente se derrumba",
+       "falsas": [
+        "Sale vapor",
+        "Se forma una isla",
+        "El lago se seca"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa «perito»?",
+       "correcta": "Experto",
+       "falsas": [
+        "Pequeño",
+        "Perrito",
+        "Valiente"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué se celebraba cuando se construyó?",
-     "correcta": "Los 400 años de la primera fundación de la ciudad",
-     "falsas": [
-      "La independencia de Argentina",
-      "Un Mundial de fútbol",
-      "El cumpleaños de un presidente"
+    ]
+   },
+   {
+    "clave": "AR-3",
+    "titulo": "Los gigantes de la Patagonia",
+    "texto": "Hace unos 100 millones de años, en lo que hoy es Argentina, vivieron algunos de los animales más grandes que han pisado la Tierra. En la Patagonia, un trabajador del campo encontró un hueso enorme que asomaba del suelo. Era de un dinosaurio al que llamaron Patagotitan.\n\nMedía unos 37 metros, como tres autobuses en fila, y pesaba más que diez elefantes juntos. A pesar de su tamaño, solo comía plantas. En la misma región vivió el Giganotosaurus, un cazador tan grande como el famoso tiranosaurio, o incluso un poco más largo. El viento y la falta de árboles hacen que los fósiles queden a la vista, por eso la Patagonia es un paraíso para los paleontólogos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué comía el Patagotitan?",
+       "correcta": "Plantas",
+       "falsas": [
+        "Peces",
+        "Otros dinosaurios",
+        "Insectos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién encontró el primer hueso?",
+       "correcta": "Un trabajador del campo",
+       "falsas": [
+        "Un astronauta",
+        "Una maestra",
+        "Un pescador"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuánto medía el Patagotitan, más o menos?",
+       "correcta": "37 metros",
+       "falsas": [
+        "12 metros",
+        "20 metros",
+        "80 metros"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -743,42 +2103,127 @@
   "lat": 38.7,
   "lon": -9.1,
   "suelo": "agua",
-  "titulo": "La Torre de Belém",
-  "texto": "Hace unos 500 años, los barcos portugueses salían de Lisboa para explorar el mundo. Para vigilar la entrada del río Tajo, el rey Manuel I mandó construir la Torre de Belém. Se terminó hacia 1519 y tenía cañones para defender la ciudad.\n\nEra lo último que veían los marineros al partir y lo primero que encontraban al volver. Sus paredes están decoradas con cuerdas y nudos de piedra, como los de los barcos. Si buscas bien, descubrirás la cabeza de un rinoceronte: recuerda al que llegó a Lisboa en 1515 como regalo desde la India, cuando casi nadie en Europa había visto uno. Con el tiempo, la torre también fue faro y prisión.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Para qué se construyó la Torre de Belém?",
-     "correcta": "Para vigilar la entrada del río",
-     "falsas": [
-      "Para guardar vino",
-      "Para ver las estrellas",
-      "Para dar clases"
+  "textos": [
+   {
+    "clave": "PT-1",
+    "titulo": "La Torre de Belém",
+    "texto": "Hace unos 500 años, los barcos portugueses salían de Lisboa para explorar el mundo. Para vigilar la entrada del río Tajo, el rey Manuel I mandó construir la Torre de Belém. Se terminó hacia 1519 y tenía cañones para defender la ciudad.\n\nEra lo último que veían los marineros al partir y lo primero que encontraban al volver. Sus paredes están decoradas con cuerdas y nudos de piedra, como los de los barcos. Si buscas bien, descubrirás la cabeza de un rinoceronte: recuerda al que llegó a Lisboa en 1515 como regalo desde la India, cuando casi nadie en Europa había visto uno. Con el tiempo, la torre también fue faro y prisión.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Para qué se construyó la Torre de Belém?",
+       "correcta": "Para vigilar la entrada del río",
+       "falsas": [
+        "Para guardar vino",
+        "Para ver las estrellas",
+        "Para dar clases"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animal está esculpido en la torre?",
+       "correcta": "Un rinoceronte",
+       "falsas": [
+        "Un delfín",
+        "Un dragón",
+        "Un elefante"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué rey mandó construirla?",
+       "correcta": "Manuel I",
+       "falsas": [
+        "Juan II",
+        "Carlos III",
+        "Alfonso X"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué animal está esculpido en la torre?",
-     "correcta": "Un rinoceronte",
-     "falsas": [
-      "Un delfín",
-      "Un dragón",
-      "Un elefante"
+    ]
+   },
+   {
+    "clave": "PT-2",
+    "titulo": "La primera vuelta al mundo",
+    "texto": "Fernando de Magallanes era un marino portugués con una idea atrevida: llegar a Asia navegando hacia el oeste. El rey de Portugal no quiso ayudarlo, así que se lo propuso al rey de España. En 1519 salió con cinco barcos y unos 240 hombres.\n\nEncontró un paso muy difícil en el sur de América, que hoy se llama estrecho de Magallanes. Después cruzó un océano enorme y, como estaba tranquilo, lo llamó Pacífico. Pasaron tanta hambre que comieron cuero y ratas. Magallanes murió en Filipinas, y Juan Sebastián Elcano dirigió el regreso. Tres años después volvió un solo barco, la nao Victoria, con 18 hombres. Eran los primeros en dar la vuelta al mundo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué consiguió esta expedición?",
+       "correcta": "Dar la primera vuelta al mundo",
+       "falsas": [
+        "Llegar al Polo Norte",
+        "Descubrir la Luna",
+        "Cruzar el Sahara"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué llamó Pacífico al océano?",
+       "correcta": "Porque estaba tranquilo",
+       "falsas": [
+        "Porque era azul",
+        "Por el nombre del rey",
+        "Porque había peces"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llamaba el barco que volvió?",
+       "correcta": "Victoria",
+       "falsas": [
+        "Santa María",
+        "Pinta",
+        "Trinidad"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué rey mandó construirla?",
-     "correcta": "Manuel I",
-     "falsas": [
-      "Juan II",
-      "Carlos III",
-      "Alfonso X"
+    ]
+   },
+   {
+    "clave": "PT-3",
+    "titulo": "El corcho y los azulejos",
+    "texto": "¿Has visto alguna vez un tapón de corcho? Es muy probable que viniera de Portugal, el país que más corcho produce en el mundo. No hace falta cortar el árbol: se le quita la corteza al alcornoque con mucho cuidado, y vuelve a crecer. Hay que esperar nueve años para repetirlo, por eso pintan un número en el tronco.\n\nEl corcho flota, es ligero y protege del calor. ¡Hasta se ha usado en naves espaciales! Otra cosa muy portuguesa son los azulejos, unas baldosas de cerámica pintadas que cubren casas, iglesias y estaciones de tren. Muchas son azules y blancas y cuentan historias, como un cómic gigante en la pared. Su nombre viene del árabe y significa «piedrecita pulida».",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De dónde se saca el corcho?",
+       "correcta": "De la corteza de un árbol",
+       "falsas": [
+        "Del fondo del mar",
+        "De una mina",
+        "De un animal"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos años hay que esperar para volver a sacar corcho?",
+       "correcta": "Nueve",
+       "falsas": [
+        "Uno",
+        "Tres",
+        "Treinta"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa la palabra «azulejo» en árabe?",
+       "correcta": "Piedrecita pulida",
+       "falsas": [
+        "Color del cielo",
+        "Pared bonita",
+        "Agua clara"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -789,42 +2234,127 @@
   "lat": 52.4,
   "lon": 4.9,
   "suelo": "hierba",
-  "titulo": "Los molinos de Kinderdijk",
-  "texto": "Una cuarta parte de los Países Bajos está por debajo del nivel del mar. Para no acabar con los pies mojados, sus habitantes construyeron diques, que son muros contra el agua, y molinos de viento. En Kinderdijk hay 19 molinos, casi todos de alrededor de 1740.\n\nNo servían para hacer harina, sino para sacar agua: el viento movía las aspas y estas hacían girar una rueda que subía el agua de los campos hasta el río. En varios de ellos todavía viven familias de molineros. El nombre del pueblo significa «dique del niño». Según la leyenda, tras una gran inundación apareció flotando una cuna con un bebé, y un gato saltaba de lado a lado para que no volcara.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Para qué servían los molinos de Kinderdijk?",
-     "correcta": "Para sacar agua",
-     "falsas": [
-      "Para hacer harina",
-      "Para dar luz",
-      "Para cortar madera"
+  "textos": [
+   {
+    "clave": "NL-1",
+    "titulo": "Los molinos de Kinderdijk",
+    "texto": "Una cuarta parte de los Países Bajos está por debajo del nivel del mar. Para no acabar con los pies mojados, sus habitantes construyeron diques, que son muros contra el agua, y molinos de viento. En Kinderdijk hay 19 molinos, casi todos de alrededor de 1740.\n\nNo servían para hacer harina, sino para sacar agua: el viento movía las aspas y estas hacían girar una rueda que subía el agua de los campos hasta el río. En varios de ellos todavía viven familias de molineros. El nombre del pueblo significa «dique del niño». Según la leyenda, tras una gran inundación apareció flotando una cuna con un bebé, y un gato saltaba de lado a lado para que no volcara.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Para qué servían los molinos de Kinderdijk?",
+       "correcta": "Para sacar agua",
+       "falsas": [
+        "Para hacer harina",
+        "Para dar luz",
+        "Para cortar madera"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "Según la leyenda, ¿qué animal mantuvo la cuna a flote?",
+       "correcta": "Un gato",
+       "falsas": [
+        "Un perro",
+        "Un pato",
+        "Una cabra"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos molinos hay en Kinderdijk?",
+       "correcta": "19",
+       "falsas": [
+        "9",
+        "28",
+        "40"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "Según la leyenda, ¿qué animal mantuvo la cuna a flote?",
-     "correcta": "Un gato",
-     "falsas": [
-      "Un perro",
-      "Un pato",
-      "Una cabra"
+    ]
+   },
+   {
+    "clave": "NL-2",
+    "titulo": "La fiebre de los tulipanes",
+    "texto": "Cada primavera, los campos de los Países Bajos se llenan de rayas de colores: son los tulipanes. Aunque parezcan holandeses de toda la vida, llegaron desde Turquía hace más de 400 años. Gustaron tanto que la gente se volvió loca por ellos.\n\nHacia 1637, por un solo bulbo raro se llegó a pagar lo mismo que por una casa en Ámsterdam. Los más deseados tenían rayas, y nadie sabía por qué. Hoy lo sabemos: ¡estaban enfermos por un virus! De repente los precios se hundieron y muchos perdieron dinero. Fue una de las primeras burbujas económicas de la historia. Hoy el país vende miles de millones de flores al año a todo el mundo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué flor es típica de los Países Bajos?",
+       "correcta": "El tulipán",
+       "falsas": [
+        "La rosa",
+        "El girasol",
+        "El clavel"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Desde dónde llegaron los tulipanes?",
+       "correcta": "Desde Turquía",
+       "falsas": [
+        "Desde China",
+        "Desde México",
+        "Desde Egipto"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué tenían rayas algunos tulipanes?",
+       "correcta": "Por un virus",
+       "falsas": [
+        "Porque los pintaban",
+        "Por el frío",
+        "Por el agua salada"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántos molinos hay en Kinderdijk?",
-     "correcta": "19",
-     "falsas": [
-      "9",
-      "28",
-      "40"
+    ]
+   },
+   {
+    "clave": "NL-3",
+    "titulo": "El país de las bicicletas",
+    "texto": "En los Países Bajos hay más bicicletas que personas. Se usan para ir al trabajo, a la compra y al colegio, incluso cuando llueve. Es fácil porque el país es casi completamente plano y tiene más de 35 000 kilómetros de carriles bici.\n\nNo siempre fue así. Hacia 1970 las calles estaban llenas de coches y había muchos accidentes, también de niños. Las familias protestaron, y el país decidió construir carriles seguros. Hoy los niños hacen un examen de bicicleta en el colegio, y en la ciudad de Utrecht hay un aparcamiento para más de 12 000 bicis. En los canales de Ámsterdam se pescan cada año miles de bicicletas que han caído al agua. ¡Hay un barco con una garra solo para eso!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hay más en los Países Bajos?",
+       "correcta": "Bicicletas que personas",
+       "falsas": [
+        "Coches que bicicletas",
+        "Montañas que ríos",
+        "Osos que gatos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué es fácil ir en bici allí?",
+       "correcta": "Porque el país es plano",
+       "falsas": [
+        "Porque nunca llueve",
+        "Porque las bicis vuelan",
+        "Porque no hay calles"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué ciudad hay un aparcamiento para más de 12 000 bicis?",
+       "correcta": "Utrecht",
+       "falsas": [
+        "Róterdam",
+        "La Haya",
+        "Bruselas"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -835,42 +2365,127 @@
   "lat": 39.9,
   "lon": 32.9,
   "suelo": "piedra",
-  "titulo": "Santa Sofía",
-  "texto": "La ciudad de Estambul está entre dos continentes, Europa y Asia. Allí se encuentra Santa Sofía, que tiene casi 1500 años. El emperador Justiniano la inauguró en el año 537 como iglesia, y se construyó en menos de seis años, ¡rapidísimo para su época!\n\nSu gran cúpula mide unos 31 metros de ancho y parece flotar, porque en la base tiene 40 ventanas por las que entra la luz. Durante casi mil años fue la catedral más grande del mundo. En 1453, los turcos otomanos conquistaron la ciudad y la convirtieron en mezquita; entonces se le añadieron los minaretes, que son las torres finas. En el siglo XX fue museo, y desde 2020 vuelve a ser mezquita.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿En qué ciudad está Santa Sofía?",
-     "correcta": "Estambul",
-     "falsas": [
-      "Atenas",
-      "Roma",
-      "El Cairo"
+  "textos": [
+   {
+    "clave": "TR-1",
+    "titulo": "Santa Sofía",
+    "texto": "La ciudad de Estambul está entre dos continentes, Europa y Asia. Allí se encuentra Santa Sofía, que tiene casi 1500 años. El emperador Justiniano la inauguró en el año 537 como iglesia, y se construyó en menos de seis años, ¡rapidísimo para su época!\n\nSu gran cúpula mide unos 31 metros de ancho y parece flotar, porque en la base tiene 40 ventanas por las que entra la luz. Durante casi mil años fue la catedral más grande del mundo. En 1453, los turcos otomanos conquistaron la ciudad y la convirtieron en mezquita; entonces se le añadieron los minaretes, que son las torres finas. En el siglo XX fue museo, y desde 2020 vuelve a ser mezquita.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿En qué ciudad está Santa Sofía?",
+       "correcta": "Estambul",
+       "falsas": [
+        "Atenas",
+        "Roma",
+        "El Cairo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué parece flotar la cúpula?",
+       "correcta": "Por las ventanas que tiene en la base",
+       "falsas": [
+        "Porque cuelga de cables",
+        "Porque es de cristal",
+        "Porque se mueve con el viento"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué emperador la inauguró?",
+       "correcta": "Justiniano",
+       "falsas": [
+        "Nerón",
+        "Augusto",
+        "Constantino"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Por qué parece flotar la cúpula?",
-     "correcta": "Por las ventanas que tiene en la base",
-     "falsas": [
-      "Porque cuelga de cables",
-      "Porque es de cristal",
-      "Porque se mueve con el viento"
+    ]
+   },
+   {
+    "clave": "TR-2",
+    "titulo": "Capadocia",
+    "texto": "En el centro de Turquía hay un paisaje que parece de otro planeta. Se llama Capadocia, y está lleno de torres de roca con una especie de sombrero encima. Las llaman chimeneas de hadas. Se formaron con la ceniza de unos volcanes, que se endureció y que después el viento y la lluvia fueron tallando.\n\nComo la roca es blanda, la gente excavó dentro casas, iglesias y hasta ciudades enteras bajo tierra. La de Derinkuyu tiene más de 60 metros de profundidad, y allí podían esconderse unas 20 000 personas con sus animales. Cerraban los túneles haciendo rodar piedras redondas gigantes. Hoy, al amanecer, decenas de globos aerostáticos flotan sobre las chimeneas, y se puede dormir en un hotel dentro de una cueva.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué vuela al amanecer sobre Capadocia?",
+       "correcta": "Globos",
+       "falsas": [
+        "Cometas",
+        "Dragones",
+        "Helicópteros"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo cerraban los túneles?",
+       "correcta": "Con piedras redondas",
+       "falsas": [
+        "Con puertas de hierro",
+        "Con agua",
+        "Con telarañas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama la ciudad subterránea del texto?",
+       "correcta": "Derinkuyu",
+       "falsas": [
+        "Troya",
+        "Éfeso",
+        "Esmirna"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué emperador la inauguró?",
-     "correcta": "Justiniano",
-     "falsas": [
-      "Nerón",
-      "Augusto",
-      "Constantino"
+    ]
+   },
+   {
+    "clave": "TR-3",
+    "titulo": "El caballo de Troya",
+    "texto": "Un poeta griego llamado Homero contó la historia de una guerra larguísima. Los griegos querían conquistar Troya, una ciudad que estaba en la actual Turquía, pero sus murallas eran imposibles de cruzar. Llevaban diez años intentándolo.\n\nEntonces a Ulises se le ocurrió un truco: construir un caballo gigante de madera, dejarlo como regalo y fingir que se marchaban. Los troyanos lo metieron en la ciudad y lo celebraron. Por la noche, unos soldados escondidos dentro salieron y abrieron las puertas. Muchos creían que Troya era solo una leyenda, hasta que en 1870 un alemán, Heinrich Schliemann, empezó a excavar y encontró las ruinas. ¡No había una ciudad, sino nueve, una encima de otra!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué había escondido dentro del caballo?",
+       "correcta": "Soldados",
+       "falsas": [
+        "Oro",
+        "Comida",
+        "Un león"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿A quién se le ocurrió el truco?",
+       "correcta": "A Ulises",
+       "falsas": [
+        "A Aquiles",
+        "A Homero",
+        "A Hércules"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas ciudades había, una encima de otra?",
+       "correcta": "Nueve",
+       "falsas": [
+        "Dos",
+        "Cinco",
+        "Veinte"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -881,42 +2496,127 @@
   "lat": -12,
   "lon": -77,
   "suelo": "hierba",
-  "titulo": "Machu Picchu",
-  "texto": "En lo alto de los Andes, a 2430 metros, los incas construyeron una ciudad de piedra entre las nubes. Fue hacia el año 1450, en tiempos del emperador Pachacútec. Machu Picchu significa «montaña vieja» en quechua, la lengua de los incas.\n\nSus paredes son un rompecabezas perfecto: las piedras de los edificios más importantes encajan sin cemento, tan juntas que casi no cabe una hoja de papel. En las laderas hicieron terrazas, como escalones gigantes, para cultivar maíz y para que la lluvia no arrastrara la tierra. Los incas la abandonaron más o menos un siglo después. En 1911, un explorador llamado Hiram Bingham la dio a conocer al mundo. Hoy pasean por allí las llamas.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Quiénes construyeron Machu Picchu?",
-     "correcta": "Los incas",
-     "falsas": [
-      "Los mayas",
-      "Los romanos",
-      "Los españoles"
+  "textos": [
+   {
+    "clave": "PE-1",
+    "titulo": "Machu Picchu",
+    "texto": "En lo alto de los Andes, a 2430 metros, los incas construyeron una ciudad de piedra entre las nubes. Fue hacia el año 1450, en tiempos del emperador Pachacútec. Machu Picchu significa «montaña vieja» en quechua, la lengua de los incas.\n\nSus paredes son un rompecabezas perfecto: las piedras de los edificios más importantes encajan sin cemento, tan juntas que casi no cabe una hoja de papel. En las laderas hicieron terrazas, como escalones gigantes, para cultivar maíz y para que la lluvia no arrastrara la tierra. Los incas la abandonaron más o menos un siglo después. En 1911, un explorador llamado Hiram Bingham la dio a conocer al mundo. Hoy pasean por allí las llamas.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quiénes construyeron Machu Picchu?",
+       "correcta": "Los incas",
+       "falsas": [
+        "Los mayas",
+        "Los romanos",
+        "Los españoles"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué servían las terrazas de las laderas?",
+       "correcta": "Para cultivar",
+       "falsas": [
+        "Para jugar a la pelota",
+        "Para guardar barcos",
+        "Para dormir"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa Machu Picchu?",
+       "correcta": "Montaña vieja",
+       "falsas": [
+        "Ciudad de oro",
+        "Nido del cóndor",
+        "Puerta del sol"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Para qué servían las terrazas de las laderas?",
-     "correcta": "Para cultivar",
-     "falsas": [
-      "Para jugar a la pelota",
-      "Para guardar barcos",
-      "Para dormir"
+    ]
+   },
+   {
+    "clave": "PE-2",
+    "titulo": "Las líneas de Nazca",
+    "texto": "En un desierto del sur de Perú hay dibujos tan grandes que desde el suelo casi no se entienden. Son las líneas de Nazca. Hay un colibrí, un mono con la cola en espiral, una araña y una ballena. Algunos miden más de 100 metros, y también hay líneas rectas de varios kilómetros.\n\nLas hizo el pueblo nazca hace unos 2000 años. El método era sencillo: quitaban las piedras oscuras de la superficie y dejaban a la vista la tierra clara de debajo. Han durado tanto porque allí casi nunca llueve ni hace viento fuerte. ¿Para qué servían? Quizá para pedir agua a los dioses. Una matemática alemana, Maria Reiche, dedicó su vida a estudiarlas y ¡las barría con una escoba!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué se ve en las líneas de Nazca?",
+       "correcta": "Dibujos gigantes de animales",
+       "falsas": [
+        "Nombres de reyes",
+        "Un mapa del mundo",
+        "Números"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo hicieron los dibujos?",
+       "correcta": "Quitando piedras oscuras",
+       "falsas": [
+        "Con pintura blanca",
+        "Plantando árboles",
+        "Con fuego"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién dedicó su vida a estudiarlas?",
+       "correcta": "Maria Reiche",
+       "falsas": [
+        "Marie Curie",
+        "Hiram Bingham",
+        "Jane Goodall"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué significa Machu Picchu?",
-     "correcta": "Montaña vieja",
-     "falsas": [
-      "Ciudad de oro",
-      "Nido del cóndor",
-      "Puerta del sol"
+    ]
+   },
+   {
+    "clave": "PE-3",
+    "titulo": "El tesoro de los Andes: la patata",
+    "texto": "La patata no nació en Europa, sino en las montañas de los Andes, cerca del lago Titicaca. Los pueblos de Perú la cultivan desde hace unos 8000 años, y tienen más de 3000 variedades: moradas, rojas, amarillas, redondas o retorcidas.\n\nLos incas inventaron una forma de conservarla: la dejaban fuera por la noche para que se congelara y por el día la secaban al sol y la pisaban. El resultado, llamado chuño, dura años sin estropearse. Los españoles la llevaron a Europa en el siglo XVI, pero al principio la gente desconfiaba: ¡decían que era comida para cerdos! Después salvó del hambre a millones de personas. En 1995 fue la primera verdura que se cultivó en el espacio.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De dónde es originaria la patata?",
+       "correcta": "De los Andes",
+       "falsas": [
+        "De los Alpes",
+        "De China",
+        "De África"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué pensaban de ella en Europa al principio?",
+       "correcta": "Que era comida para cerdos",
+       "falsas": [
+        "Que era mágica",
+        "Que era una flor sagrada",
+        "Que daba sueño"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama la patata congelada y secada al sol?",
+       "correcta": "Chuño",
+       "falsas": [
+        "Quinoa",
+        "Ceviche",
+        "Charqui"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -927,42 +2627,127 @@
   "lat": -33.4,
   "lon": -70.7,
   "suelo": "hierba",
-  "titulo": "Los moáis de la Isla de Pascua",
-  "texto": "En medio del océano Pacífico, a más de 3500 kilómetros de la costa de Chile, está la Isla de Pascua. Sus habitantes la llaman Rapa Nui. Allí hay unas 900 estatuas gigantes de piedra: los moáis.\n\nLos tallaron hace cientos de años en la roca de un volcán, y representan a los antepasados de cada familia. Casi todos los que están de pie miran hacia el interior de la isla, para proteger a su pueblo. Algunos llevan una especie de moño de piedra roja. ¿Cómo los movieron sin ruedas ni animales? Es un misterio, pero algunos científicos creen que los hacían «caminar» balanceándolos con cuerdas. ¡Y muchos que parecen solo cabezas tienen el cuerpo enterrado!",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué son los moáis?",
-     "correcta": "Estatuas de piedra",
-     "falsas": [
-      "Barcos antiguos",
-      "Volcanes",
-      "Aves marinas"
+  "textos": [
+   {
+    "clave": "CL-1",
+    "titulo": "Los moáis de la Isla de Pascua",
+    "texto": "En medio del océano Pacífico, a más de 3500 kilómetros de la costa de Chile, está la Isla de Pascua. Sus habitantes la llaman Rapa Nui. Allí hay unas 900 estatuas gigantes de piedra: los moáis.\n\nLos tallaron hace cientos de años en la roca de un volcán, y representan a los antepasados de cada familia. Casi todos los que están de pie miran hacia el interior de la isla, para proteger a su pueblo. Algunos llevan una especie de moño de piedra roja. ¿Cómo los movieron sin ruedas ni animales? Es un misterio, pero algunos científicos creen que los hacían «caminar» balanceándolos con cuerdas. ¡Y muchos que parecen solo cabezas tienen el cuerpo enterrado!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué son los moáis?",
+       "correcta": "Estatuas de piedra",
+       "falsas": [
+        "Barcos antiguos",
+        "Volcanes",
+        "Aves marinas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Hacia dónde miran casi todos los moáis que están de pie?",
+       "correcta": "Hacia el interior de la isla",
+       "falsas": [
+        "Hacia el sol",
+        "Hacia el cielo",
+        "Hacia Chile"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos moáis hay, más o menos?",
+       "correcta": "900",
+       "falsas": [
+        "90",
+        "300",
+        "5000"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Hacia dónde miran casi todos los moáis que están de pie?",
-     "correcta": "Hacia el interior de la isla",
-     "falsas": [
-      "Hacia el sol",
-      "Hacia el cielo",
-      "Hacia Chile"
+    ]
+   },
+   {
+    "clave": "CL-2",
+    "titulo": "El desierto de Atacama",
+    "texto": "En el norte de Chile está el desierto de Atacama, el más seco del mundo sin contar los polos. Hay lugares donde pasan años sin caer una gota. Es tan parecido a Marte que la NASA lo usa para probar los robots que manda al espacio.\n\nComo el cielo casi nunca tiene nubes y no hay ciudades cerca, es uno de los mejores sitios para ver las estrellas. Allí están algunos de los telescopios más potentes del planeta. Y tiene una sorpresa: algunos años, si llueve un poco, millones de semillas dormidas despiertan a la vez y el desierto se cubre de flores moradas, blancas y amarillas. A veces, en la costa, atrapan la niebla con unas redes para conseguir agua.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué récord tiene el desierto de Atacama?",
+       "correcta": "Es de los más secos del mundo",
+       "falsas": [
+        "Es el más pequeño",
+        "Es el más lluvioso",
+        "Es el que tiene más árboles"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué lo usa la NASA?",
+       "correcta": "Para probar robots de Marte",
+       "falsas": [
+        "Para lanzar cohetes a la Luna",
+        "Para guardar meteoritos",
+        "Para entrenar pilotos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo consiguen agua en la costa?",
+       "correcta": "Atrapan la niebla con redes",
+       "falsas": [
+        "Derriten nieve",
+        "Exprimen cactus",
+        "La traen en globos"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántos moáis hay, más o menos?",
-     "correcta": "900",
-     "falsas": [
-      "90",
-      "300",
-      "5000"
+    ]
+   },
+   {
+    "clave": "CL-3",
+    "titulo": "El país más estrecho",
+    "texto": "Chile parece una cinta: mide más de 4200 kilómetros de norte a sur, pero de media solo unos 180 de ancho. En un mismo viaje puedes pasar del desierto a los viñedos, a los bosques lluviosos y a los glaciares con pingüinos.\n\nA un lado tiene el océano Pacífico y al otro la cordillera de los Andes. Debajo chocan dos placas gigantes de la corteza terrestre, y por eso hay tantos volcanes y terremotos. El más fuerte que se ha medido en el mundo ocurrió en Chile, cerca de Valdivia, en 1960: fue de magnitud 9,5. Desde entonces los chilenos construyen edificios que se balancean sin caerse, y en los colegios hacen simulacros para saber qué hacer.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué forma tiene Chile en el mapa?",
+       "correcta": "Larga y estrecha",
+       "falsas": [
+        "Redonda",
+        "Cuadrada",
+        "De estrella"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué cordillera recorre el país?",
+       "correcta": "Los Andes",
+       "falsas": [
+        "Los Alpes",
+        "El Himalaya",
+        "Los Urales"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cerca de qué ciudad fue el terremoto de 1960?",
+       "correcta": "Valdivia",
+       "falsas": [
+        "Santiago",
+        "Arica",
+        "Valparaíso"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -973,42 +2758,127 @@
   "lat": 45.4,
   "lon": -75.7,
   "suelo": "piedra",
-  "titulo": "La Torre CN",
-  "texto": "La capital de Canadá es Ottawa, pero en su ciudad más grande, Toronto, hay una torre que casi toca las nubes. La Torre CN se terminó en 1976 y mide 553 metros. Durante más de 30 años fue la estructura más alta del mundo que se sostenía sola, sin cables.\n\nSe construyó para enviar bien las señales de radio y televisión, porque los rascacielos las tapaban. La última parte, la antena, la colocó pieza a pieza un helicóptero gigante al que llamaban Olga. Sus ascensores suben en menos de un minuto. Arriba hay un suelo de cristal: puedes mirar entre tus pies y ver la calle a más de 340 metros. ¿Te atreverías?",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿En qué ciudad está la Torre CN?",
-     "correcta": "Toronto",
-     "falsas": [
-      "Ottawa",
-      "Montreal",
-      "Vancouver"
+  "textos": [
+   {
+    "clave": "CA-1",
+    "titulo": "La Torre CN",
+    "texto": "La capital de Canadá es Ottawa, pero en su ciudad más grande, Toronto, hay una torre que casi toca las nubes. La Torre CN se terminó en 1976 y mide 553 metros. Durante más de 30 años fue la estructura más alta del mundo que se sostenía sola, sin cables.\n\nSe construyó para enviar bien las señales de radio y televisión, porque los rascacielos las tapaban. La última parte, la antena, la colocó pieza a pieza un helicóptero gigante al que llamaban Olga. Sus ascensores suben en menos de un minuto. Arriba hay un suelo de cristal: puedes mirar entre tus pies y ver la calle a más de 340 metros. ¿Te atreverías?",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿En qué ciudad está la Torre CN?",
+       "correcta": "Toronto",
+       "falsas": [
+        "Ottawa",
+        "Montreal",
+        "Vancouver"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué se construyó la torre?",
+       "correcta": "Para enviar señales de radio y televisión",
+       "falsas": [
+        "Para vigilar barcos",
+        "Para vivir en ella",
+        "Para saltar en paracaídas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo llamaban al helicóptero que colocó la antena?",
+       "correcta": "Olga",
+       "falsas": [
+        "Daisy",
+        "Bruno",
+        "Maple"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Para qué se construyó la torre?",
-     "correcta": "Para enviar señales de radio y televisión",
-     "falsas": [
-      "Para vigilar barcos",
-      "Para vivir en ella",
-      "Para saltar en paracaídas"
+    ]
+   },
+   {
+    "clave": "CA-2",
+    "titulo": "El jarabe de arce",
+    "texto": "¿Sabes por qué hay una hoja roja en la bandera de Canadá? Es una hoja de arce, un árbol que en otoño pinta los bosques de rojo y naranja. Y además regala un postre: el jarabe de arce, que se echa sobre las tortitas.\n\nAl final del invierno, cuando de noche hiela y de día hace un poco de calor, se hace un agujerito en el tronco y sale la savia, que parece agua. Hay que hervirla durante horas: con unos 40 litros de savia se consigue solo uno de jarabe. Los pueblos indígenas ya lo hacían mucho antes de que llegaran los europeos. Canadá produce la mayor parte del jarabe del mundo, y hasta guarda una reserva en almacenes, por si un año hay poco.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué hoja sale en la bandera de Canadá?",
+       "correcta": "La del arce",
+       "falsas": [
+        "La del roble",
+        "La del olivo",
+        "La de la palmera"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hay que hacer con la savia para tener jarabe?",
+       "correcta": "Hervirla",
+       "falsas": [
+        "Congelarla",
+        "Mezclarla con huevo",
+        "Enterrarla"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos litros de savia hacen falta para uno de jarabe?",
+       "correcta": "Unos 40",
+       "falsas": [
+        "Unos 2",
+        "Unos 10",
+        "Unos 200"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cómo llamaban al helicóptero que colocó la antena?",
-     "correcta": "Olga",
-     "falsas": [
-      "Daisy",
-      "Bruno",
-      "Maple"
+    ]
+   },
+   {
+    "clave": "CA-3",
+    "titulo": "La capital de los osos polares",
+    "texto": "En el norte de Canadá hay un pueblecito llamado Churchill, de menos de mil habitantes. Cada otoño recibe unos visitantes muy especiales: cientos de osos polares. Esperan junto a la bahía de Hudson a que el mar se congele para poder caminar sobre el hielo y cazar focas.\n\nA veces se pasean por las calles, así que muchos vecinos dejan el coche sin cerrar con llave, por si alguien necesita refugiarse. Si un oso se porta mal, lo llevan a una «cárcel de osos» y luego lo sueltan lejos, en helicóptero. ¿Sabías que su piel es negra? Es su pelo, hueco y transparente, el que los hace parecer blancos. El problema es que cada año el hielo tarda más en formarse.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué animales visitan Churchill en otoño?",
+       "correcta": "Osos polares",
+       "falsas": [
+        "Pingüinos",
+        "Lobos marinos",
+        "Renos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué dejan los coches sin cerrar?",
+       "correcta": "Para refugiarse si viene un oso",
+       "falsas": [
+        "Porque no hay ladrones",
+        "Porque se congelan las llaves",
+        "Para prestarlos a los turistas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué color es la piel del oso polar?",
+       "correcta": "Negra",
+       "falsas": [
+        "Blanca",
+        "Rosa",
+        "Gris"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1019,42 +2889,127 @@
   "lat": 34,
   "lon": -6.8,
   "suelo": "arena",
-  "titulo": "La Torre Hasán",
-  "texto": "Hace más de 800 años, el sultán Yaqub al-Mansur soñó con construir en Rabat una de las mezquitas más grandes del mundo. Empezó por el minarete, la torre desde la que se llama a la oración. Debía medir más de 80 metros.\n\nPero en 1199 el sultán murió y las obras se pararon para siempre. La torre se quedó en 44 metros, más o menos la mitad. A su lado siguen en pie unas columnas de la mezquita que nunca se terminó. Dentro no tiene escaleras, sino rampas. La torre es de piedra rojiza y tiene dos hermanas famosas de la misma época: la Kutubía de Marrakech y la Giralda de Sevilla.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué le pasa a la Torre Hasán?",
-     "correcta": "Que nunca se terminó",
-     "falsas": [
-      "Que está hecha de oro",
-      "Que flota en el mar",
-      "Que está inclinada"
+  "textos": [
+   {
+    "clave": "MA-1",
+    "titulo": "La Torre Hasán",
+    "texto": "Hace más de 800 años, el sultán Yaqub al-Mansur soñó con construir en Rabat una de las mezquitas más grandes del mundo. Empezó por el minarete, la torre desde la que se llama a la oración. Debía medir más de 80 metros.\n\nPero en 1199 el sultán murió y las obras se pararon para siempre. La torre se quedó en 44 metros, más o menos la mitad. A su lado siguen en pie unas columnas de la mezquita que nunca se terminó. Dentro no tiene escaleras, sino rampas. La torre es de piedra rojiza y tiene dos hermanas famosas de la misma época: la Kutubía de Marrakech y la Giralda de Sevilla.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué le pasa a la Torre Hasán?",
+       "correcta": "Que nunca se terminó",
+       "falsas": [
+        "Que está hecha de oro",
+        "Que flota en el mar",
+        "Que está inclinada"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hay dentro de la torre en lugar de escaleras?",
+       "correcta": "Rampas",
+       "falsas": [
+        "Ascensores",
+        "Toboganes",
+        "Cuerdas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué torre española es su «hermana»?",
+       "correcta": "La Giralda de Sevilla",
+       "falsas": [
+        "La Torre del Oro",
+        "La Torre de Hércules",
+        "El Micalet de Valencia"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué hay dentro de la torre en lugar de escaleras?",
-     "correcta": "Rampas",
-     "falsas": [
-      "Ascensores",
-      "Toboganes",
-      "Cuerdas"
+    ]
+   },
+   {
+    "clave": "MA-2",
+    "titulo": "El desierto del Sahara",
+    "texto": "El sur de Marruecos es la puerta del Sahara, el desierto cálido más grande del mundo. Es casi tan grande como toda Europa. Mucha gente cree que es todo arena, pero la mayor parte está cubierta de piedras y rocas. Las dunas más altas de Marruecos superan los 100 metros.\n\nDurante siglos lo cruzaron caravanas de camellos cargadas de sal, oro y telas. El camello que vive allí, el dromedario, tiene una sola joroba, y no la llena de agua, como se suele creer, sino de grasa, que le da energía. Cuando encuentra agua, puede beber más de 100 litros en unos minutos. Hace unos 8000 años, el Sahara era verde: había lagos, jirafas e hipopótamos, y sabemos cómo era por las pinturas de las rocas.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué animal cruza el desierto en caravanas?",
+       "correcta": "El dromedario",
+       "falsas": [
+        "El caballito de mar",
+        "El elefante marino",
+        "El oso"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué guarda el dromedario en la joroba?",
+       "correcta": "Grasa",
+       "falsas": [
+        "Agua",
+        "Arena",
+        "Aire"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué está cubierta la mayor parte del Sahara?",
+       "correcta": "De piedras y rocas",
+       "falsas": [
+        "De dunas de arena",
+        "De sal",
+        "De palmeras"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué torre española es su «hermana»?",
-     "correcta": "La Giralda de Sevilla",
-     "falsas": [
-      "La Torre del Oro",
-      "La Torre de Hércules",
-      "El Micalet de Valencia"
+    ]
+   },
+   {
+    "clave": "MA-3",
+    "titulo": "La medina de Fez",
+    "texto": "En la ciudad de Fez hay un barrio antiguo con unas 9000 callejuelas, un laberinto en el que hasta los mapas se pierden. Es la medina. Son tan estrechas que no caben los coches, así que los burros siguen siendo los repartidores. Cuando oyes gritar «¡balak!», apártate: quiere decir «¡cuidado!».\n\nLo más llamativo son las curtidurías, donde se prepara el cuero desde hace casi mil años. Los trabajadores se meten en pozos redondos llenos de tintes de colores, como una caja de acuarelas gigante. Huele tan mal que a los visitantes les dan ramitas de menta para ponérselas en la nariz. En Fez está también una de las universidades más antiguas del mundo, fundada, según la tradición, por una mujer: Fátima al-Fihri.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quién reparte las cosas por las calles de la medina?",
+       "correcta": "Los burros",
+       "falsas": [
+        "Los camiones",
+        "Los drones",
+        "Los trenes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué dan a los visitantes en las curtidurías?",
+       "correcta": "Ramitas de menta",
+       "falsas": [
+        "Gafas de sol",
+        "Botas de goma",
+        "Caramelos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué quiere decir «balak»?",
+       "correcta": "Cuidado",
+       "falsas": [
+        "Bienvenido",
+        "Gracias",
+        "Barato"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1065,42 +3020,127 @@
   "lat": 31.9,
   "lon": 35.9,
   "suelo": "arena",
-  "titulo": "El Tesoro de Petra",
-  "texto": "Petra es una ciudad escondida en el desierto. Para llegar hay que caminar más de un kilómetro por un desfiladero muy estrecho, llamado Siq, con paredes altísimas. Y, de repente, al final aparece una fachada gigante de color rosa: el Tesoro.\n\nNo está construido con bloques, sino tallado directamente en la montaña, hace unos 2000 años. Lo hicieron los nabateos, un pueblo de comerciantes que se hizo rico con las caravanas de camellos que llevaban incienso y especias. También sabían guardar el agua de lluvia en pleno desierto. Se llama Tesoro porque una leyenda decía que la vasija de arriba escondía oro, y mucha gente le disparó para romperla. Pero es de piedra maciza: seguramente era una tumba.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Cómo se hizo el Tesoro de Petra?",
-     "correcta": "Tallando la montaña",
-     "falsas": [
-      "Apilando ladrillos",
-      "Con madera de palmera",
-      "Con cristal"
+  "textos": [
+   {
+    "clave": "JO-1",
+    "titulo": "El Tesoro de Petra",
+    "texto": "Petra es una ciudad escondida en el desierto. Para llegar hay que caminar más de un kilómetro por un desfiladero muy estrecho, llamado Siq, con paredes altísimas. Y, de repente, al final aparece una fachada gigante de color rosa: el Tesoro.\n\nNo está construido con bloques, sino tallado directamente en la montaña, hace unos 2000 años. Lo hicieron los nabateos, un pueblo de comerciantes que se hizo rico con las caravanas de camellos que llevaban incienso y especias. También sabían guardar el agua de lluvia en pleno desierto. Se llama Tesoro porque una leyenda decía que la vasija de arriba escondía oro, y mucha gente le disparó para romperla. Pero es de piedra maciza: seguramente era una tumba.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo se hizo el Tesoro de Petra?",
+       "correcta": "Tallando la montaña",
+       "falsas": [
+        "Apilando ladrillos",
+        "Con madera de palmera",
+        "Con cristal"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué pueblo construyó Petra?",
+       "correcta": "Los nabateos",
+       "falsas": [
+        "Los griegos",
+        "Los persas",
+        "Los fenicios"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama el desfiladero que lleva hasta el Tesoro?",
+       "correcta": "Siq",
+       "falsas": [
+        "Oasis",
+        "Nilo",
+        "Wadi Rum"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué pueblo construyó Petra?",
-     "correcta": "Los nabateos",
-     "falsas": [
-      "Los griegos",
-      "Los persas",
-      "Los fenicios"
+    ]
+   },
+   {
+    "clave": "JO-2",
+    "titulo": "El mar Muerto",
+    "texto": "En el oeste de Jordania hay un lago en el que nadie se hunde: el mar Muerto. Es casi diez veces más salado que el océano. Hay tanta sal que el cuerpo flota solo, y puedes tumbarte en el agua a leer un libro. Eso sí, ¡que no te entre en los ojos!\n\nSe llama así porque ni los peces ni las plantas pueden vivir en él; solo resisten algunos microbios. Además, su orilla es el lugar más bajo de la Tierra en el que puedes caminar: está a más de 430 metros por debajo del nivel del mar. A la gente le encanta cubrirse de su barro negro, que cuida la piel. Por desgracia, cada año baja casi un metro, porque llega menos agua del río Jordán.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué pasa si te bañas en el mar Muerto?",
+       "correcta": "Que flotas sin esfuerzo",
+       "falsas": [
+        "Que te vuelves azul",
+        "Que te congelas",
+        "Que te hundes enseguida"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué se llama mar Muerto?",
+       "correcta": "Porque no viven peces ni plantas",
+       "falsas": [
+        "Porque no tiene agua",
+        "Porque está muy lejos",
+        "Porque es de noche"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué río lleva agua al mar Muerto?",
+       "correcta": "El Jordán",
+       "falsas": [
+        "El Nilo",
+        "El Éufrates",
+        "El Tigris"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cómo se llama el desfiladero que lleva hasta el Tesoro?",
-     "correcta": "Siq",
-     "falsas": [
-      "Oasis",
-      "Nilo",
-      "Wadi Rum"
+    ]
+   },
+   {
+    "clave": "JO-3",
+    "titulo": "Wadi Rum, el valle de la Luna",
+    "texto": "En el sur de Jordania hay un desierto de arena roja y montañas altísimas de roca. Se llama Wadi Rum, pero todos lo conocen como el valle de la Luna. Se parece tanto a otro planeta que muchas películas sobre Marte se han rodado allí.\n\nEn sus rocas hay miles de dibujos e inscripciones que dejaron los viajeros durante 12 000 años: camellos, cazadores y letras antiguas. Allí viven los beduinos, un pueblo del desierto famoso por su hospitalidad. Si llegas a su tienda, hecha de pelo de cabra, te ofrecerán té muy dulce. Su plato más sorprendente es el zarb: carne y verduras que se cocinan enterradas en la arena, sobre brasas, durante horas. Por la noche se ven miles de estrellas.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué color es la arena de Wadi Rum?",
+       "correcta": "Roja",
+       "falsas": [
+        "Verde",
+        "Azul",
+        "Negra"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué películas se han rodado allí?",
+       "correcta": "Películas sobre Marte",
+       "falsas": [
+        "Películas de piratas",
+        "Películas de esquí",
+        "Películas submarinas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se cocina el zarb?",
+       "correcta": "Enterrado en la arena",
+       "falsas": [
+        "Al vapor en una olla",
+        "Frito en aceite",
+        "Secado al sol"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1111,42 +3151,127 @@
   "lat": 11.6,
   "lon": 104.9,
   "suelo": "hierba",
-  "titulo": "Angkor Wat",
-  "texto": "En la selva de Camboya está Angkor Wat, el monumento religioso más grande del mundo. Lo mandó construir el rey Suryavarman II hace unos 900 años. Primero fue un templo hinduista, dedicado al dios Visnú, y después pasó a ser budista.\n\nTiene cinco torres con forma de flor de loto que representan el monte Meru, la montaña donde vivían los dioses. Alrededor hay un foso de agua tan ancho como dos campos de fútbol puestos en fila. Sus paredes están cubiertas de relieves con batallas, dioses y bailarinas. Camboya está tan orgullosa de él que aparece en su bandera. Muy cerca hay otro templo donde los árboles han crecido encima de los muros.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Dónde aparece dibujado Angkor Wat?",
-     "correcta": "En la bandera de Camboya",
-     "falsas": [
-      "En la bandera de Japón",
-      "En los sellos de Francia",
-      "En las monedas de euro"
+  "textos": [
+   {
+    "clave": "KH-1",
+    "titulo": "Angkor Wat",
+    "texto": "En la selva de Camboya está Angkor Wat, el monumento religioso más grande del mundo. Lo mandó construir el rey Suryavarman II hace unos 900 años. Primero fue un templo hinduista, dedicado al dios Visnú, y después pasó a ser budista.\n\nTiene cinco torres con forma de flor de loto que representan el monte Meru, la montaña donde vivían los dioses. Alrededor hay un foso de agua tan ancho como dos campos de fútbol puestos en fila. Sus paredes están cubiertas de relieves con batallas, dioses y bailarinas. Camboya está tan orgullosa de él que aparece en su bandera. Muy cerca hay otro templo donde los árboles han crecido encima de los muros.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Dónde aparece dibujado Angkor Wat?",
+       "correcta": "En la bandera de Camboya",
+       "falsas": [
+        "En la bandera de Japón",
+        "En los sellos de Francia",
+        "En las monedas de euro"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué forma tienen sus cinco torres?",
+       "correcta": "De flor de loto",
+       "falsas": [
+        "De elefante",
+        "De cubo",
+        "De media luna"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué montaña representan las torres?",
+       "correcta": "El monte Meru",
+       "falsas": [
+        "El monte Fuji",
+        "El Everest",
+        "El Olimpo"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué forma tienen sus cinco torres?",
-     "correcta": "De flor de loto",
-     "falsas": [
-      "De elefante",
-      "De cubo",
-      "De media luna"
+    ]
+   },
+   {
+    "clave": "KH-2",
+    "titulo": "El lago que cambia de tamaño",
+    "texto": "En el centro de Camboya hay un lago casi mágico: el Tonlé Sap. En la estación seca es bastante pequeño y poco profundo. Pero cuando llegan las lluvias crece hasta cinco veces más y se convierte en el mayor lago del sudeste de Asia.\n\nEl secreto está en el río que lo une con el Mekong, el gran río de la región. Con las lluvias, el Mekong sube tanto que empuja el agua hacia atrás, ¡y el río cambia de sentido dos veces al año! Los camboyanos lo celebran con una fiesta de regatas de barcas. En el lago hay pueblos flotantes con casas, tiendas y hasta colegios sobre el agua. Los niños van a clase en barca, y algunos se desplazan en barreños.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo van al colegio los niños del lago?",
+       "correcta": "En barca",
+       "falsas": [
+        "En tren",
+        "En elefante",
+        "En patinete"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuándo crece el lago?",
+       "correcta": "Cuando llegan las lluvias",
+       "falsas": [
+        "En la estación seca",
+        "Cuando nieva",
+        "Cuando hay luna llena"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué gran río empuja el agua hacia el lago?",
+       "correcta": "El Mekong",
+       "falsas": [
+        "El Ganges",
+        "El Yangtsé",
+        "El Nilo"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué montaña representan las torres?",
-     "correcta": "El monte Meru",
-     "falsas": [
-      "El monte Fuji",
-      "El Everest",
-      "El Olimpo"
+    ]
+   },
+   {
+    "clave": "KH-3",
+    "titulo": "Las ratas heroínas",
+    "texto": "Hace años, Camboya sufrió una guerra que dejó millones de minas escondidas bajo la tierra. Son muy peligrosas, y encontrarlas es difícil. Por suerte llegaron unas ayudantes inesperadas: las ratas gigantes africanas. Tienen un olfato increíble y pesan tan poco que las minas no explotan cuando pasan por encima.\n\nLas entrenan desde pequeñas para oler los explosivos y rascar el suelo cuando los encuentran. A cambio reciben un trocito de plátano. Una rata puede revisar en media hora el tamaño de una pista de tenis; una persona con un detector tardaría días. La más famosa se llamaba Magawa: encontró más de 100 minas y otros explosivos, y en 2020 le dieron una medalla de oro por su valentía. Gracias a ellas, los campesinos vuelven a cultivar sus campos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué buscan estas ratas?",
+       "correcta": "Minas escondidas",
+       "falsas": [
+        "Queso",
+        "Tesoros",
+        "Fósiles"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué premio reciben cuando encuentran una?",
+       "correcta": "Un trocito de plátano",
+       "falsas": [
+        "Un baño",
+        "Una galleta de pescado",
+        "Un juguete"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llamaba la rata que ganó una medalla?",
+       "correcta": "Magawa",
+       "falsas": [
+        "Laika",
+        "Ratatouille",
+        "Angkor"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1157,42 +3282,127 @@
   "lat": 37.6,
   "lon": 127,
   "suelo": "piedra",
-  "titulo": "La puerta Gwanghwamun",
-  "texto": "Gwanghwamun es la puerta principal del gran palacio de los reyes de Corea, en el centro de Seúl. Se construyó en 1395. Tiene una base de piedra con tres arcos y, encima, un pabellón de madera de dos tejados pintado con muchos colores.\n\nCada arco tenía sus normas: por el del centro solo podía pasar el rey, y por los de los lados, los príncipes y los funcionarios. Delante hay dos estatuas de haetae, un animal imaginario parecido a un león que protege del fuego. La puerta lo necesitaba, porque a lo largo de su historia fue destruida varias veces. La última gran restauración terminó en 2010, con granito y madera como la original.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Quién podía pasar por el arco del centro?",
-     "correcta": "El rey",
-     "falsas": [
-      "Los soldados",
-      "Los comerciantes",
-      "Los niños"
+  "textos": [
+   {
+    "clave": "KR-1",
+    "titulo": "La puerta Gwanghwamun",
+    "texto": "Gwanghwamun es la puerta principal del gran palacio de los reyes de Corea, en el centro de Seúl. Se construyó en 1395. Tiene una base de piedra con tres arcos y, encima, un pabellón de madera de dos tejados pintado con muchos colores.\n\nCada arco tenía sus normas: por el del centro solo podía pasar el rey, y por los de los lados, los príncipes y los funcionarios. Delante hay dos estatuas de haetae, un animal imaginario parecido a un león que protege del fuego. La puerta lo necesitaba, porque a lo largo de su historia fue destruida varias veces. La última gran restauración terminó en 2010, con granito y madera como la original.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Quién podía pasar por el arco del centro?",
+       "correcta": "El rey",
+       "falsas": [
+        "Los soldados",
+        "Los comerciantes",
+        "Los niños"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿De qué protege el haetae?",
+       "correcta": "Del fuego",
+       "falsas": [
+        "De la lluvia",
+        "De los ladrones",
+        "Del frío"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué año se construyó la puerta por primera vez?",
+       "correcta": "1395",
+       "falsas": [
+        "1195",
+        "1592",
+        "1865"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿De qué protege el haetae?",
-     "correcta": "Del fuego",
-     "falsas": [
-      "De la lluvia",
-      "De los ladrones",
-      "Del frío"
+    ]
+   },
+   {
+    "clave": "KR-2",
+    "titulo": "El rey que inventó un alfabeto",
+    "texto": "Hace unos 600 años, los coreanos escribían con caracteres chinos. Había miles, y solo los ricos tenían tiempo para aprenderlos. Al rey Sejong le parecía injusto que la mayoría de su pueblo no supiera leer, así que inventó un alfabeto nuevo: el hangul. Lo presentó en 1446.\n\nEs muy fácil de aprender. El rey dijo que una persona lista podía dominarlo en una mañana, y otra menos lista, en diez días. Muchas letras imitan la forma que ponen la boca y la lengua al pronunciarlas. A los nobles no les gustó nada, porque ya no serían los únicos que sabían leer. Hoy los coreanos están tan orgullosos que el 9 de octubre es fiesta en Corea del Sur: ¡el día del alfabeto!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué inventó el rey Sejong?",
+       "correcta": "Un alfabeto",
+       "falsas": [
+        "Un juego de mesa",
+        "Un reloj de arena",
+        "Un instrumento"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué imitan muchas de sus letras?",
+       "correcta": "La forma de la boca y la lengua",
+       "falsas": [
+        "Animales",
+        "Montañas y ríos",
+        "Las estrellas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama el alfabeto coreano?",
+       "correcta": "Hangul",
+       "falsas": [
+        "Kanji",
+        "Cirílico",
+        "Sejong"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿En qué año se construyó la puerta por primera vez?",
-     "correcta": "1395",
-     "falsas": [
-      "1195",
-      "1592",
-      "1865"
+    ]
+   },
+   {
+    "clave": "KR-3",
+    "titulo": "El taekwondo",
+    "texto": "El taekwondo es el deporte nacional de Corea del Sur, y hoy lo practican millones de personas en todo el planeta. Su nombre se compone de tres palabras: «tae» significa pie, «kwon» significa puño y «do» significa camino. Así que es algo así como «el camino del pie y del puño».\n\nLo más espectacular son las patadas, algunas con salto y giro en el aire. Los alumnos llevan un traje blanco y un cinturón cuyo color cambia según lo que saben: se empieza con el blanco y se sueña con el negro. Pero no se trata solo de pelear: antes de cada combate, los rivales se saludan con una inclinación, porque el respeto es la primera regla. Es deporte olímpico oficial desde el año 2000.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Con qué cinturón se empieza?",
+       "correcta": "Con el blanco",
+       "falsas": [
+        "Con el negro",
+        "Con el rojo",
+        "Con el azul"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hacen los rivales antes del combate?",
+       "correcta": "Se saludan con una inclinación",
+       "falsas": [
+        "Se cambian el cinturón",
+        "Cantan una canción",
+        "Se dan un abrazo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa «do»?",
+       "correcta": "Camino",
+       "falsas": [
+        "Pie",
+        "Puño",
+        "Fuerza"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1203,42 +3413,127 @@
   "lat": 24.5,
   "lon": 54.4,
   "suelo": "arena",
-  "titulo": "El Burj Khalifa",
-  "texto": "En la ciudad de Dubái, en medio del desierto, está el Burj Khalifa. Cuando se inauguró, en 2010, se convirtió en el edificio más alto del mundo. Mide 828 metros: ¡como dos torres Eiffel y media, una encima de otra!\n\nConstruirlo llevó unos seis años. Hacía tanto calor que muchas veces echaban el hormigón por la noche y le ponían hielo para que no se secara demasiado deprisa. Visto desde arriba, el edificio tiene forma de Y, inspirada en una flor del desierto, y eso ayuda a que el viento no lo mueva mucho. Limpiar todas sus ventanas lleva unos tres meses. Y cuando los limpiadores terminan… ¡toca empezar otra vez!",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿En qué ciudad está el Burj Khalifa?",
-     "correcta": "Dubái",
-     "falsas": [
-      "Abu Dabi",
-      "Doha",
-      "El Cairo"
+  "textos": [
+   {
+    "clave": "AE-1",
+    "titulo": "El Burj Khalifa",
+    "texto": "En la ciudad de Dubái, en medio del desierto, está el Burj Khalifa. Cuando se inauguró, en 2010, se convirtió en el edificio más alto del mundo. Mide 828 metros: ¡como dos torres Eiffel y media, una encima de otra!\n\nConstruirlo llevó unos seis años. Hacía tanto calor que muchas veces echaban el hormigón por la noche y le ponían hielo para que no se secara demasiado deprisa. Visto desde arriba, el edificio tiene forma de Y, inspirada en una flor del desierto, y eso ayuda a que el viento no lo mueva mucho. Limpiar todas sus ventanas lleva unos tres meses. Y cuando los limpiadores terminan… ¡toca empezar otra vez!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿En qué ciudad está el Burj Khalifa?",
+       "correcta": "Dubái",
+       "falsas": [
+        "Abu Dabi",
+        "Doha",
+        "El Cairo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué ponían hielo en el hormigón?",
+       "correcta": "Para que no se secara demasiado deprisa",
+       "falsas": [
+        "Para que fuera blanco",
+        "Para que pesara menos",
+        "Para que los obreros bebieran"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿En qué se inspira la forma del edificio?",
+       "correcta": "En una flor del desierto",
+       "falsas": [
+        "En una duna",
+        "En un camello",
+        "En un cohete"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Por qué ponían hielo en el hormigón?",
-     "correcta": "Para que no se secara demasiado deprisa",
-     "falsas": [
-      "Para que fuera blanco",
-      "Para que pesara menos",
-      "Para que los obreros bebieran"
+    ]
+   },
+   {
+    "clave": "AE-2",
+    "titulo": "Halcones con pasaporte",
+    "texto": "En los Emiratos Árabes Unidos, el animal nacional es el halcón. Durante siglos, los beduinos del desierto los entrenaron para cazar, porque con ellos conseguían carne en un lugar donde había poca comida. Hoy ya no los necesitan para comer, pero la cetrería sigue siendo un deporte muy querido.\n\nEl halcón peregrino es el animal más rápido del mundo: cuando se lanza en picado supera los 300 kilómetros por hora. Son tan valiosos que tienen su propio pasaporte, con sus datos y todo, y algunos viajan en avión en un asiento al lado de su dueño. En Abu Dabi hay incluso un hospital solo para halcones, donde les curan las alas y les arreglan las uñas. Se les pone una capucha de cuero para que estén tranquilos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué récord tiene el halcón peregrino?",
+       "correcta": "Es el animal más rápido",
+       "falsas": [
+        "Es el más grande",
+        "Es el que más duerme",
+        "Es el más ruidoso"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué documento tienen estos halcones?",
+       "correcta": "Un pasaporte",
+       "falsas": [
+        "Un carné de conducir",
+        "Una entrada de cine",
+        "Un diploma"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué les ponen una capucha?",
+       "correcta": "Para que estén tranquilos",
+       "falsas": [
+        "Para que no pasen frío",
+        "Para que vuelen más",
+        "Para que no coman"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿En qué se inspira la forma del edificio?",
-     "correcta": "En una flor del desierto",
-     "falsas": [
-      "En una duna",
-      "En un camello",
-      "En un cohete"
+    ]
+   },
+   {
+    "clave": "AE-3",
+    "titulo": "De las perlas a los rascacielos",
+    "texto": "Hace cien años, Dubái era un pueblo de pescadores y buscadores de perlas. Los buceadores bajaban al fondo del golfo con una pinza en la nariz y una piedra atada al pie para hundirse más deprisa. Aguantaban la respiración más de un minuto y repetían la inmersión decenas de veces al día.\n\nDespués, en Japón aprendieron a cultivar perlas y el negocio se hundió. Pero hacia 1960 se descubrió petróleo, y todo cambió a gran velocidad. En 1971 varios emiratos se unieron para formar un país, y hoy son siete. Con el dinero del petróleo construyeron carreteras, hoteles e islas artificiales, una de ellas con forma de palmera. Hoy hay hasta una pista de esquí con nieve de verdad dentro de un centro comercial, ¡en pleno desierto!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué buscaban los buceadores en el fondo del mar?",
+       "correcta": "Perlas",
+       "falsas": [
+        "Petróleo",
+        "Barcos hundidos",
+        "Corales"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué forma tiene una de las islas artificiales?",
+       "correcta": "De palmera",
+       "falsas": [
+        "De camello",
+        "De corazón",
+        "De barco"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántos emiratos forman hoy el país?",
+       "correcta": "Siete",
+       "falsas": [
+        "Tres",
+        "Cinco",
+        "Doce"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1249,42 +3544,127 @@
   "lat": 13.75,
   "lon": 100.5,
   "suelo": "agua",
-  "titulo": "Wat Arun, el Templo del Amanecer",
-  "texto": "A la orilla del río Chao Phraya, en Bangkok, brilla Wat Arun, el Templo del Amanecer. Se cuenta que el rey Taksin llegó allí en barco justo cuando salía el sol, después de una guerra contra los birmanos, y prometió arreglar el templo.\n\nSu torre central es altísima y tiene forma de mazorca de maíz. A su alrededor hay otras cuatro más pequeñas. De lejos parece blanca, pero de cerca descubres miles de trocitos de porcelana de colores y conchas marinas que forman flores. ¿De dónde salieron? De los barcos que venían de China: llevaban porcelana en el fondo como peso, para no volcar. ¡Un ejemplo de reciclaje de hace unos 200 años!",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué significa el nombre del templo?",
-     "correcta": "Templo del Amanecer",
-     "falsas": [
-      "Templo de la Luna",
-      "Templo del Tigre",
-      "Templo de la Lluvia"
+  "textos": [
+   {
+    "clave": "TH-1",
+    "titulo": "Wat Arun, el Templo del Amanecer",
+    "texto": "A la orilla del río Chao Phraya, en Bangkok, brilla Wat Arun, el Templo del Amanecer. Se cuenta que el rey Taksin llegó allí en barco justo cuando salía el sol, después de una guerra contra los birmanos, y prometió arreglar el templo.\n\nSu torre central es altísima y tiene forma de mazorca de maíz. A su alrededor hay otras cuatro más pequeñas. De lejos parece blanca, pero de cerca descubres miles de trocitos de porcelana de colores y conchas marinas que forman flores. ¿De dónde salieron? De los barcos que venían de China: llevaban porcelana en el fondo como peso, para no volcar. ¡Un ejemplo de reciclaje de hace unos 200 años!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué significa el nombre del templo?",
+       "correcta": "Templo del Amanecer",
+       "falsas": [
+        "Templo de la Luna",
+        "Templo del Tigre",
+        "Templo de la Lluvia"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Con qué está decorada la torre?",
+       "correcta": "Con trocitos de porcelana y conchas",
+       "falsas": [
+        "Con plumas de pavo real",
+        "Con monedas de plata",
+        "Con hojas de té"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué llevaban porcelana en el fondo los barcos chinos?",
+       "correcta": "Como peso, para no volcar",
+       "falsas": [
+        "Para cocinar a bordo",
+        "Para pagar al rey",
+        "Para hacer ruido"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Con qué está decorada la torre?",
-     "correcta": "Con trocitos de porcelana y conchas",
-     "falsas": [
-      "Con plumas de pavo real",
-      "Con monedas de plata",
-      "Con hojas de té"
+    ]
+   },
+   {
+    "clave": "TH-2",
+    "titulo": "El país de los elefantes",
+    "texto": "El elefante es el animal nacional de Tailandia. Durante siglos ayudó a transportar troncos y hasta participó en batallas: los reyes luchaban subidos a su lomo. Los elefantes blancos se consideran sagrados y, según la tradición, pertenecen al rey.\n\nEl elefante asiático tiene las orejas más pequeñas que el africano. Come unos 150 kilos de plantas al día y su trompa tiene decenas de miles de músculos: puede arrancar un árbol o recoger un cacahuete. Es muy inteligente y tiene una memoria excelente. En 1900 había unos 100 000 en Tailandia; hoy quedan pocos miles en libertad. Por eso existen santuarios donde se cuida a los que antes trabajaban, y cada 13 de marzo se celebra su día con un banquete de fruta para ellos.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cómo son las orejas del elefante asiático?",
+       "correcta": "Más pequeñas que las del africano",
+       "falsas": [
+        "Más grandes que las del africano",
+        "No tiene orejas",
+        "De color rojo"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿A quién pertenecen los elefantes blancos, según la tradición?",
+       "correcta": "Al rey",
+       "falsas": [
+        "A los monjes",
+        "A los niños",
+        "A los soldados"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué día se celebra la fiesta del elefante?",
+       "correcta": "El 13 de marzo",
+       "falsas": [
+        "El 1 de enero",
+        "El 5 de mayo",
+        "El 25 de diciembre"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Para qué llevaban porcelana en el fondo los barcos chinos?",
-     "correcta": "Como peso, para no volcar",
-     "falsas": [
-      "Para cocinar a bordo",
-      "Para pagar al rey",
-      "Para hacer ruido"
+    ]
+   },
+   {
+    "clave": "TH-3",
+    "titulo": "Songkran, la gran guerra de agua",
+    "texto": "En Tailandia, el Año Nuevo tradicional se celebra en abril, el mes más caluroso, y de la forma más refrescante posible: ¡con una guerra de agua gigante! La fiesta se llama Songkran y dura varios días, a partir del 13 de abril.\n\nTodo empezó como una costumbre tranquila. La gente echaba un poco de agua perfumada sobre las estatuas de Buda y sobre las manos de los abuelos, para mostrar respeto y pedir buena suerte. El agua limpia lo malo del año que termina. Con el tiempo se convirtió en una batalla en la que participan todos, con cubos, mangueras y pistolas de agua. Hasta los elefantes mojan a la gente con la trompa. Si te encuentras en la calle ese día, no hay escapatoria.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Con qué se moja la gente en Songkran?",
+       "correcta": "Con agua",
+       "falsas": [
+        "Con zumo",
+        "Con pintura",
+        "Con leche"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué se celebra en Songkran?",
+       "correcta": "El Año Nuevo tradicional",
+       "falsas": [
+        "El fin del colegio",
+        "La cosecha del arroz",
+        "El cumpleaños del rey"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Sobre las manos de quién se echaba agua perfumada?",
+       "correcta": "De los abuelos",
+       "falsas": [
+        "De los médicos",
+        "De los pescadores",
+        "De los recién nacidos"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1295,42 +3675,127 @@
   "lat": 3.1,
   "lon": 101.7,
   "suelo": "hierba",
-  "titulo": "Las Torres Petronas",
-  "texto": "En Kuala Lumpur, la capital de Malasia, hay dos rascacielos gemelos que brillan como si fueran de plata. Son las Torres Petronas. Miden 452 metros y tienen 88 pisos. Entre 1998 y 2004 fueron los edificios más altos del mundo.\n\nLas diseñó un arquitecto nacido en Argentina, César Pelli. Quiso que recordaran a la cultura del país, así que, vistas desde arriba, tienen forma de estrella, como los dibujos del arte islámico. A mitad de altura las une un puente a unos 170 metros del suelo. No está sujeto con fuerza a las torres: puede deslizarse un poco, porque cuando sopla el viento cada torre se mueve a su manera. Así el puente no se rompe.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Qué une las dos torres?",
-     "correcta": "Un puente",
-     "falsas": [
-      "Un tobogán",
-      "Una cadena",
-      "Un túnel bajo tierra"
+  "textos": [
+   {
+    "clave": "MY-1",
+    "titulo": "Las Torres Petronas",
+    "texto": "En Kuala Lumpur, la capital de Malasia, hay dos rascacielos gemelos que brillan como si fueran de plata. Son las Torres Petronas. Miden 452 metros y tienen 88 pisos. Entre 1998 y 2004 fueron los edificios más altos del mundo.\n\nLas diseñó un arquitecto nacido en Argentina, César Pelli. Quiso que recordaran a la cultura del país, así que, vistas desde arriba, tienen forma de estrella, como los dibujos del arte islámico. A mitad de altura las une un puente a unos 170 metros del suelo. No está sujeto con fuerza a las torres: puede deslizarse un poco, porque cuando sopla el viento cada torre se mueve a su manera. Así el puente no se rompe.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué une las dos torres?",
+       "correcta": "Un puente",
+       "falsas": [
+        "Un tobogán",
+        "Una cadena",
+        "Un túnel bajo tierra"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué forma tienen las torres vistas desde arriba?",
+       "correcta": "De estrella",
+       "falsas": [
+        "De triángulo",
+        "De corazón",
+        "De círculo perfecto"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Dónde nació el arquitecto César Pelli?",
+       "correcta": "En Argentina",
+       "falsas": [
+        "En Malasia",
+        "En Italia",
+        "En Japón"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué forma tienen las torres vistas desde arriba?",
-     "correcta": "De estrella",
-     "falsas": [
-      "De triángulo",
-      "De corazón",
-      "De círculo perfecto"
+    ]
+   },
+   {
+    "clave": "MY-2",
+    "titulo": "Los orangutanes de Borneo",
+    "texto": "Una parte de Malasia está en Borneo, una de las islas más grandes del mundo. En sus selvas vive el orangután, cuyo nombre significa en malayo «persona del bosque». Y es que se nos parece mucho: compartimos con él alrededor del 97 % de nuestro ADN.\n\nPasa casi toda la vida en los árboles. Cada noche construye un nido nuevo con ramas y hojas para dormir, y cuando llueve se fabrica un paraguas con una hoja grande. Las crías se quedan con su madre unos siete años, porque tienen que aprender qué frutas se comen y cuáles no. Está en peligro porque se talan bosques para plantar palmas y sacar aceite. En los centros de rescate, los huérfanos van a la «escuela» para aprender a trepar.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Dónde pasa casi toda la vida el orangután?",
+       "correcta": "En los árboles",
+       "falsas": [
+        "En el agua",
+        "En cuevas",
+        "En la nieve"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué usa como paraguas?",
+       "correcta": "Una hoja grande",
+       "falsas": [
+        "Un coco",
+        "Una piedra",
+        "Sus brazos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué significa «orangután» en malayo?",
+       "correcta": "Persona del bosque",
+       "falsas": [
+        "Mono naranja",
+        "Rey de la selva",
+        "Abuelo del árbol"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Dónde nació el arquitecto César Pelli?",
-     "correcta": "En Argentina",
-     "falsas": [
-      "En Malasia",
-      "En Italia",
-      "En Japón"
+    ]
+   },
+   {
+    "clave": "MY-3",
+    "titulo": "La flor más grande y apestosa",
+    "texto": "En las selvas de Malasia crece una flor que nadie querría en un ramo. Es la rafflesia, la flor más grande del mundo: puede medir un metro de ancho y pesar hasta diez kilos. Es roja con manchas claras y ¡huele a carne podrida!\n\nEse olor horrible tiene un motivo: atrae a las moscas, que creen haber encontrado comida y llevan el polen de una flor a otra. La rafflesia no tiene hojas, ni tallo, ni raíces de verdad. Es una planta parásita, que vive dentro de una liana y le roba el alimento. El capullo tarda muchos meses en crecer, y después la flor solo dura unos cinco días. Por eso, encontrar una abierta es cuestión de suerte.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿A qué huele la rafflesia?",
+       "correcta": "A carne podrida",
+       "falsas": [
+        "A chocolate",
+        "A limón",
+        "A rosas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animales atrae con su olor?",
+       "correcta": "Moscas",
+       "falsas": [
+        "Abejas",
+        "Monos",
+        "Colibríes"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuánto dura abierta la flor?",
+       "correcta": "Unos cinco días",
+       "falsas": [
+        "Un año",
+        "Una hora",
+        "Tres meses"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1341,42 +3806,127 @@
   "lat": 50.8,
   "lon": 4.4,
   "suelo": "hierba",
-  "titulo": "El Atomium",
-  "texto": "¿Has visto alguna vez un trocito de hierro tan ampliado que puedas caminar por dentro? En Bruselas sí se puede. El Atomium representa la estructura del hierro, aumentada 165 000 millones de veces.\n\nSe construyó para la Exposición Universal de 1958, cuando la gente soñaba con el futuro y la ciencia. Tiene nueve esferas brillantes, cada una de 18 metros de ancho, unidas por tubos con escaleras mecánicas. En total mide 102 metros. Estaba pensado para durar solo seis meses, pero gustó tanto que nadie quiso desmontarlo. En la esfera más alta hay un mirador, y en otra incluso se ha preparado un lugar para que los colegios pasen la noche. ¡Dormir dentro de un átomo!",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿Cuántas esferas tiene el Atomium?",
-     "correcta": "Nueve",
-     "falsas": [
-      "Cinco",
-      "Siete",
-      "Doce"
+  "textos": [
+   {
+    "clave": "BE-1",
+    "titulo": "El Atomium",
+    "texto": "¿Has visto alguna vez un trocito de hierro tan ampliado que puedas caminar por dentro? En Bruselas sí se puede. El Atomium representa la estructura del hierro, aumentada 165 000 millones de veces.\n\nSe construyó para la Exposición Universal de 1958, cuando la gente soñaba con el futuro y la ciencia. Tiene nueve esferas brillantes, cada una de 18 metros de ancho, unidas por tubos con escaleras mecánicas. En total mide 102 metros. Estaba pensado para durar solo seis meses, pero gustó tanto que nadie quiso desmontarlo. En la esfera más alta hay un mirador, y en otra incluso se ha preparado un lugar para que los colegios pasen la noche. ¡Dormir dentro de un átomo!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Cuántas esferas tiene el Atomium?",
+       "correcta": "Nueve",
+       "falsas": [
+        "Cinco",
+        "Siete",
+        "Doce"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuánto tiempo iba a durar al principio?",
+       "correcta": "Seis meses",
+       "falsas": [
+        "Dos semanas",
+        "Diez años",
+        "Cien años"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué material representa, ampliado muchísimas veces?",
+       "correcta": "El hierro",
+       "falsas": [
+        "El oro",
+        "El agua",
+        "La sal"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuánto tiempo iba a durar al principio?",
-     "correcta": "Seis meses",
-     "falsas": [
-      "Dos semanas",
-      "Diez años",
-      "Cien años"
+    ]
+   },
+   {
+    "clave": "BE-2",
+    "titulo": "El país de los cómics",
+    "texto": "Bélgica es un país pequeño, pero ha llenado el mundo de personajes de cómic. Allí nacieron Tintín, el reportero del tupé, los Pitufos y Lucky Luke, el vaquero que dispara más rápido que su sombra. Si paseas por Bruselas, verás edificios enteros pintados con viñetas.\n\nEl padre de Tintín firmaba como Hergé. No era su nombre, sino un juego con sus iniciales al revés: se llamaba Georges Remi, y en francés las letras R y G suenan «er-gé». Tintín viajó a la Luna en un cómic unos 15 años antes que los astronautas de verdad. Los Pitufos los creó Peyo, y su nombre salió de una broma: un día no le salía la palabra «salero» y se inventó una. En Bélgica llaman al cómic «el noveno arte».",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué personaje de cómic es belga?",
+       "correcta": "Tintín",
+       "falsas": [
+        "Superman",
+        "Mortadelo",
+        "Mafalda"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Adónde viajó Tintín antes que los astronautas?",
+       "correcta": "A la Luna",
+       "falsas": [
+        "A Marte",
+        "Al Sol",
+        "A Saturno"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Quién creó a los Pitufos?",
+       "correcta": "Peyo",
+       "falsas": [
+        "Hergé",
+        "Walt Disney",
+        "Goscinny"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué material representa, ampliado muchísimas veces?",
-     "correcta": "El hierro",
-     "falsas": [
-      "El oro",
-      "El agua",
-      "La sal"
+    ]
+   },
+   {
+    "clave": "BE-3",
+    "titulo": "Chocolate, gofres y patatas fritas",
+    "texto": "Si te gusta comer, Bélgica es tu país. Produce cientos de miles de toneladas de chocolate al año, y en 1912 un chocolatero de Bruselas, Jean Neuhaus, inventó el bombón relleno. Su abuelo había sido farmacéutico y cubría las medicinas con chocolate para que supieran mejor. ¡Qué buena idea!\n\nTambién son famosos los gofres, con sus cuadraditos para que no se escape el sirope. Y los belgas aseguran que las patatas fritas son suyas, no francesas. Cuentan que, en un pueblo junto al río Mosa, la gente freía pececillos; un invierno el río se heló y, como no podían pescar, cortaron patatas con forma de pez. Allí se fríen dos veces, para que queden crujientes, y se comen en un cucurucho con mayonesa.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué comida dicen los belgas que es suya y no francesa?",
+       "correcta": "Las patatas fritas",
+       "falsas": [
+        "La pizza",
+        "La tortilla",
+        "El sushi"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Por qué tienen cuadraditos los gofres?",
+       "correcta": "Para que no se escape el sirope",
+       "falsas": [
+        "Para contar calorías",
+        "Para jugar al ajedrez",
+        "Para que floten"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Con qué cubría las medicinas el abuelo de Neuhaus?",
+       "correcta": "Con chocolate",
+       "falsas": [
+        "Con miel",
+        "Con azúcar",
+        "Con mermelada"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1387,42 +3937,127 @@
   "lat": 12.6,
   "lon": -8,
   "suelo": "arena",
-  "titulo": "La Gran Mezquita de Djenné",
-  "texto": "En la ciudad de Djenné, en Malí, está el edificio de barro más grande del mundo: su Gran Mezquita. Ha habido una en ese lugar desde hace unos 700 años, pero la que vemos hoy se terminó en 1907.\n\nEstá hecha con ladrillos de adobe, que es barro secado al sol. El problema es que la lluvia lo desgasta. Por eso, cada año todo el pueblo se reúne en una gran fiesta para cubrir las paredes con barro nuevo. ¡Hasta los niños ayudan! Los palos de palmera que salen de los muros no son solo un adorno: sirven de escalera para trabajar. Y en lo alto de cada torre hay un huevo de avestruz, símbolo de pureza.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿De qué está hecha la Gran Mezquita de Djenné?",
-     "correcta": "De barro",
-     "falsas": [
-      "De mármol",
-      "De hierro",
-      "De cristal"
+  "textos": [
+   {
+    "clave": "ML-1",
+    "titulo": "La Gran Mezquita de Djenné",
+    "texto": "En la ciudad de Djenné, en Malí, está el edificio de barro más grande del mundo: su Gran Mezquita. Ha habido una en ese lugar desde hace unos 700 años, pero la que vemos hoy se terminó en 1907.\n\nEstá hecha con ladrillos de adobe, que es barro secado al sol. El problema es que la lluvia lo desgasta. Por eso, cada año todo el pueblo se reúne en una gran fiesta para cubrir las paredes con barro nuevo. ¡Hasta los niños ayudan! Los palos de palmera que salen de los muros no son solo un adorno: sirven de escalera para trabajar. Y en lo alto de cada torre hay un huevo de avestruz, símbolo de pureza.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué está hecha la Gran Mezquita de Djenné?",
+       "correcta": "De barro",
+       "falsas": [
+        "De mármol",
+        "De hierro",
+        "De cristal"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Para qué sirven los palos que salen de los muros?",
+       "correcta": "Para subirse a repararlos",
+       "falsas": [
+        "Para colgar ropa",
+        "Para espantar pájaros",
+        "Para sujetar banderas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué hay en lo alto de cada torre?",
+       "correcta": "Un huevo de avestruz",
+       "falsas": [
+        "Una media luna de oro",
+        "Una campana",
+        "Un nido de cigüeña"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Para qué sirven los palos que salen de los muros?",
-     "correcta": "Para subirse a repararlos",
-     "falsas": [
-      "Para colgar ropa",
-      "Para espantar pájaros",
-      "Para sujetar banderas"
+    ]
+   },
+   {
+    "clave": "ML-2",
+    "titulo": "Tombuctú, la ciudad de los libros",
+    "texto": "En el borde del Sahara, en Malí, está Tombuctú, una ciudad que parecía de leyenda. Hace más de 500 años era riquísima, porque allí se encontraban las caravanas de camellos que traían sal del desierto y los barcos que llegaban por el río Níger con oro.\n\nPero lo más valioso eran los libros. Había bibliotecas y miles de estudiantes que aprendían matemáticas, medicina y astronomía. Todavía se conservan cientos de miles de manuscritos, muchos guardados por las familias en baúles. En 2012, cuando unos grupos armados quisieron quemarlos, un bibliotecario llamado Abdel Kader Haidara y sus amigos los sacaron a escondidas, de noche, en burros, coches y barcas. Salvaron más de 300 000. ¡Unos auténticos héroes de los libros!",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué tesoro guardaba Tombuctú?",
+       "correcta": "Libros",
+       "falsas": [
+        "Diamantes",
+        "Dinosaurios",
+        "Esmeraldas"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué traían las caravanas del desierto?",
+       "correcta": "Sal",
+       "falsas": [
+        "Hielo",
+        "Madera",
+        "Pescado"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llamaba el bibliotecario que los salvó?",
+       "correcta": "Abdel Kader Haidara",
+       "falsas": [
+        "Mansa Musa",
+        "Ibn Battuta",
+        "Fátima al-Fihri"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué hay en lo alto de cada torre?",
-     "correcta": "Un huevo de avestruz",
-     "falsas": [
-      "Una media luna de oro",
-      "Una campana",
-      "Un nido de cigüeña"
+    ]
+   },
+   {
+    "clave": "ML-3",
+    "titulo": "Mansa Musa, el rey del oro",
+    "texto": "Hace 700 años, el emperador de Malí se llamaba Mansa Musa, y quizá haya sido la persona más rica de la historia. En su imperio había minas de las que salía buena parte del oro que se usaba en el mundo.\n\nEn 1324 hizo un viaje a La Meca, la ciudad sagrada de los musulmanes, a miles de kilómetros. Se cuenta que lo acompañaron unas 60 000 personas y decenas de camellos cargados de oro. Al pasar por El Cairo regaló tanto que el oro perdió valor y tardó años en recuperarlo. Su fama llegó a Europa: en un mapa hecho en Mallorca en 1375 aparece sentado en su trono, con una gran pepita de oro en la mano. Con sus riquezas construyó mezquitas y escuelas.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Por qué es famoso Mansa Musa?",
+       "correcta": "Por su enorme riqueza",
+       "falsas": [
+        "Por ser un gran futbolista",
+        "Por inventar la rueda",
+        "Por ser muy alto"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué pasó cuando regaló tanto oro en El Cairo?",
+       "correcta": "Que el oro perdió valor",
+       "falsas": [
+        "Que lo nombraron faraón",
+        "Que se quedó sin camellos",
+        "Que construyeron una pirámide"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Dónde se hizo el mapa de 1375 en el que aparece?",
+       "correcta": "En Mallorca",
+       "falsas": [
+        "En Venecia",
+        "En Lisboa",
+        "En Londres"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  },
  {
@@ -1433,42 +4068,127 @@
   "lat": 59.9,
   "lon": 10.8,
   "suelo": "nieve",
-  "titulo": "La iglesia de madera de Borgund",
-  "texto": "En un valle de Noruega hay una iglesia que parece sacada de un cuento de vikingos. La iglesia de Borgund se construyó con madera cortada hacia el año 1180, así que tiene más de 800 años.\n\nEn la Edad Media hubo en Noruega unas mil iglesias de madera como esta, pero hoy solo quedan 28. Sus tejados se apilan unos sobre otros, cubiertos de tablillas que parecen escamas. En lo más alto asoman cuatro cabezas de dragón, como las que llevaban los barcos vikingos en la proa. Se pensaba que asustaban a los malos espíritus. Para que la madera no se pudra, la cubren con alquitrán de pino, que le da su color oscuro.",
-  "preguntas": [
-   [
-    {
-     "enunciado": "¿De qué material es la iglesia de Borgund?",
-     "correcta": "De madera",
-     "falsas": [
-      "De hielo",
-      "De ladrillo",
-      "De hierro"
+  "textos": [
+   {
+    "clave": "NO-1",
+    "titulo": "La iglesia de madera de Borgund",
+    "texto": "En un valle de Noruega hay una iglesia que parece sacada de un cuento de vikingos. La iglesia de Borgund se construyó con madera cortada hacia el año 1180, así que tiene más de 800 años.\n\nEn la Edad Media hubo en Noruega unas mil iglesias de madera como esta, pero hoy solo quedan 28. Sus tejados se apilan unos sobre otros, cubiertos de tablillas que parecen escamas. En lo más alto asoman cuatro cabezas de dragón, como las que llevaban los barcos vikingos en la proa. Se pensaba que asustaban a los malos espíritus. Para que la madera no se pudra, la cubren con alquitrán de pino, que le da su color oscuro.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿De qué material es la iglesia de Borgund?",
+       "correcta": "De madera",
+       "falsas": [
+        "De hielo",
+        "De ladrillo",
+        "De hierro"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué animales fantásticos hay en el tejado?",
+       "correcta": "Dragones",
+       "falsas": [
+        "Unicornios",
+        "Sirenas",
+        "Grifos"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cuántas iglesias como esta quedan en Noruega?",
+       "correcta": "28",
+       "falsas": [
+        "8",
+        "100",
+        "280"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Qué animales fantásticos hay en el tejado?",
-     "correcta": "Dragones",
-     "falsas": [
-      "Unicornios",
-      "Sirenas",
-      "Grifos"
+    ]
+   },
+   {
+    "clave": "NO-2",
+    "titulo": "Los fiordos",
+    "texto": "La costa de Noruega está llena de brazos de mar larguísimos que se meten entre las montañas. Se llaman fiordos. Los excavaron los glaciares: durante la última glaciación, enormes ríos de hielo rasparon la roca y abrieron valles muy profundos. Cuando el hielo se derritió, el mar entró y los llenó.\n\nEl más largo es el Sognefjord, que mide unos 200 kilómetros y tiene 1300 metros de profundidad. Hay cascadas que caen desde acantilados altísimos, y granjas a las que antes solo se llegaba subiendo por escaleras. Cuentan que, cuando venía el cobrador de impuestos, ¡las retiraban! Con tantos fiordos e islas, si estiraras toda la costa de Noruega daría más de dos vueltas al mundo.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué es un fiordo?",
+       "correcta": "Un brazo de mar entre montañas",
+       "falsas": [
+        "Un tipo de barco",
+        "Un pez del norte",
+        "Una casa de madera"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué excavó los fiordos?",
+       "correcta": "Los glaciares",
+       "falsas": [
+        "Los volcanes",
+        "Los vikingos",
+        "El viento"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Cómo se llama el fiordo más largo de Noruega?",
+       "correcta": "Sognefjord",
+       "falsas": [
+        "Geiranger",
+        "Lofoten",
+        "Oslofjord"
+       ]
+      }
      ]
-    }
-   ],
-   [
-    {
-     "enunciado": "¿Cuántas iglesias como esta quedan en Noruega?",
-     "correcta": "28",
-     "falsas": [
-      "8",
-      "100",
-      "280"
+    ]
+   },
+   {
+    "clave": "NO-3",
+    "titulo": "Sol de medianoche y luces del norte",
+    "texto": "En el norte de Noruega pasan cosas muy raras con el sol. En verano no se pone durante semanas: a las doce de la noche es de día y puedes jugar al fútbol en la calle. Se llama sol de medianoche. En invierno ocurre lo contrario, y el sol no sale en casi dos meses. Todo se debe a que la Tierra gira inclinada.\n\nPero la oscuridad trae un regalo: las auroras boreales, unas cortinas de luz verde, rosa o violeta que bailan en el cielo. Aparecen cuando unas partículas que lanza el sol chocan con el aire, muy arriba. Los vikingos creían que eran el reflejo de los escudos de las valquirias, unas guerreras. Y el pueblo sami, que cría renos, las respetaba en silencio.",
+    "preguntas": [
+     [
+      {
+       "enunciado": "¿Qué son las auroras boreales?",
+       "correcta": "Luces de colores en el cielo",
+       "falsas": [
+        "Tormentas de nieve",
+        "Estrellas fugaces",
+        "Fuegos artificiales"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué es el sol de medianoche?",
+       "correcta": "Que en verano no se hace de noche",
+       "falsas": [
+        "Un eclipse",
+        "Una lámpara gigante",
+        "Una fiesta de invierno"
+       ]
+      }
+     ],
+     [
+      {
+       "enunciado": "¿Qué pueblo del norte cría renos?",
+       "correcta": "Los sami",
+       "falsas": [
+        "Los inuit",
+        "Los vikingos",
+        "Los beduinos"
+       ]
+      }
      ]
-    }
-   ]
+    ]
+   }
   ]
  }
 ]
