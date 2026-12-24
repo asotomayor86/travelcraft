@@ -76,7 +76,7 @@ let st={char:0,color:0,paint:CHARS.map(()=>({})),acc:CHARS.map(()=>({})),mixes:[
 const yo=CUENTA.usuario;{const e=CUENTA.estado;if(e&&['paint','acc'].every(k=>Array.isArray(e[k])&&e[k].length===CHARS.length)&&Array.isArray(e.mixes))for(const k in st)if(e[k]!=null)st[k]=e[k];if(!CHARS[st.char])st.char=0}
 const api=(ruta,method,body,extra)=>fetch(ruta,{method,headers:{'Content-Type':'application/json','X-Travelcraft':'1'},body:JSON.stringify(body),...extra});
 let tGuardar=0,ultimo='';const estado=()=>({char:st.char,color:st.color,paint:st.paint,acc:st.acc,mixes:st.mixes});if(yo)ultimo=JSON.stringify(estado());
-const subir=async extra=>{clearTimeout(tGuardar);tGuardar=0;const e=estado(),j=JSON.stringify(e);if(j===ultimo)return;try{const r=await api('api/progreso','PUT',{estado:e},extra);if(r.ok)ultimo=j;else if(r.status===401)tip('Tu sesión ha caducado: vuelve a entrar para guardar');else throw 0}catch(x){if(!extra)tGuardar=setTimeout(subir,15000)}};
+const subir=async extra=>{clearTimeout(tGuardar);tGuardar=0;const e=estado(),j=JSON.stringify(e);if(j===ultimo)return;try{const r=await api('api/progreso/','PUT',{estado:e},extra);if(r.ok)ultimo=j;else if(r.status===401)tip('Tu sesión ha caducado: vuelve a entrar para guardar');else throw 0}catch(x){if(!extra)tGuardar=setTimeout(subir,15000)}};
 const save=()=>{if(yo){clearTimeout(tGuardar);tGuardar=setTimeout(subir,1500)}};
 addEventListener('pagehide',()=>{if(tGuardar)subir({keepalive:true})});
 const cans=()=>COLORS.concat(st.mixes);if(!cans()[st.color])st.color=0;
@@ -255,7 +255,7 @@ let trip=null,foto=null;
 st.col=Object.fromEntries((CUENTA.fotos||[]).map(f=>[f.id,{f:f.fecha,c:f.personaje,s:1,p:f.puntos}]));st.leidos=(CUENTA.fotos||[]).map(f=>f.texto);const CC=Object.keys(PAISES),TOTAL=CC.length*3,has=(k,l)=>!!st.col[k+'-'+l],full=k=>[0,1,2].every(l=>has(k,l)),count=()=>CC.reduce((n,k)=>n+[0,1,2].filter(l=>has(k,l)).length,0),frescas={};
 const total=()=>Object.values(st.col).reduce((n,f)=>n+(f.p||0),0),cola=[];let tCola=0;
 const enviar=async()=>{clearTimeout(tCola);while(cola.length){const f=cola[0],di=t=>{if($('photo').open&&foto&&foto.id===f.id)$('saved').textContent=t};di('Guardando en tu cuenta…');let r;
-  try{r=await api('api/foto','POST',f)}catch(e){}
+  try{r=await api('api/foto/','POST',f)}catch(e){}
   if(r&&r.ok){const j=await r.json();cola.shift();if(st.col[f.id])Object.assign(st.col[f.id],{s:1,p:j.puntos});di(`${j.nueva?'+'+j.puntos+(j.puntos>1?' puntos':' punto')+' · ':''}${count()} de ${TOTAL} fotos guardadas`)}
   else if(r&&r.status===401)return di('Tu sesión ha caducado y la foto no se ha guardado. Descárgala antes de volver a entrar.');
   else if(r&&r.status===400){cola.shift();di('No se ha podido guardar esta foto.')}
@@ -265,7 +265,7 @@ const guardar=(id,cn)=>{st.col[id]={f:Date.now(),c:st.char};frescas[id]=cn.toDat
  if(!yo||!trip.q){$('saved').textContent=`${count()} de ${TOTAL} fotos en esta partida`+(yo?'':'. Sin cuenta no se guardan');return}
  const c=document.createElement('canvas');c.width=810;c.height=Math.round(cn.height*.75);c.getContext('2d').drawImage(cn,0,0,c.width,c.height);const vacia=!cola.length;
  cola.push({id,personaje:st.char,texto:trip.t.clave,enunciado:trip.q,respuesta:trip.r,imagen:c.toDataURL('image/jpeg',.85)});if(vacia)setTimeout(enviar)};
-const url=id=>st.col[id]&&(frescas[id]||(st.col[id].s&&`api/imagen?id=${id}&v=${Math.round(st.col[id].f)}`)),nom=id=>PAISES[id.slice(0,2)].pais+' · '+NIV[+id.slice(3)];
+const url=id=>st.col[id]&&(frescas[id]||(st.col[id].s&&`api/imagen/?id=${id}&v=${Math.round(st.col[id].f)}`)),nom=id=>PAISES[id.slice(0,2)].pais+' · '+NIV[+id.slice(3)];
 const ver=id=>{const u=url(id),k=id.slice(0,2);$('pt').textContent=nom(id);$('shot').src=u;$('shot').alt='Selfie con '+PAISES[k].mon;$('saved').textContent='';foto={k};$('next').hidden=true;$('photo').showModal()};
 // Recuerdos en la pared: las fotos del personaje actual, alrededor de él y tan grandes como quepan
 const wall=new T.Group(),lam={};wall.position.z=-23.4;scene.add(wall);const centro=new T.Group();let dim=[40,40],wk='',muro=null,mk='';
