@@ -3,5 +3,6 @@
   "framework": null,
   "buildCommand": "",
   "outputDirectory": "public",
+  "regions": ["fra1"],
   "functions": { "api/preguntas.js": { "includeFiles": "public/datos/preguntas.json" } }
 }
