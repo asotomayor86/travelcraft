@@ -115,6 +115,8 @@ body.dis>:is(.side,#top,#chars,#stage,#tabs){-webkit-mask-image:var(--mk);mask-i
 .tres{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.ft{border-radius:10px;overflow:hidden;background:var(--soft);border:1px solid var(--hair);padding:0 0 4px;color:var(--mute)}
 .ft img,.ft b{display:grid;place-items:center;width:100%;aspect-ratio:1080/1370;object-fit:cover}.ft b{font:700 15px "Instrument Sans",sans-serif}.ft small{font-size:13px;font-weight:600}.ft:disabled{cursor:default}
 #saved{margin:0 0 12px;font-size:14px;color:var(--mute)}#tb{display:flex;justify-content:space-between;width:100%}#book2{background:var(--flat)}.opts button:disabled{opacity:.5}
+.opts .ya:disabled{opacity:1;border:2px solid #34c77b;background:rgb(52 199 123/.14);cursor:default;display:flex;align-items:center;justify-content:center;gap:8px;padding:6px}.ya img{width:38px;aspect-ratio:1080/1370;object-fit:cover;border-radius:5px;flex:none}.ya small{color:light-dark(#12693d,#6fe3a6);font-weight:600}
+@media(max-width:600px){.opts .ya:disabled{flex-direction:column;gap:4px}}
 </style>
 <dialog id="album" aria-labelledby="at"><header><h2 id="at">Mi colección</h2><button id="noalbum" class="gho press">Cerrar</button></header><p id="an"></p><p id="cuenta"></p><div id="fotos"></div></dialog>
 <dialog id="photo" aria-labelledby="pt"><header><h2 id="pt"></h2></header><img id="shot" alt="Foto de tu personaje"><p id="saved" role="status"></p><footer><button id="again" class="gho press">Cerrar</button><button id="next" class="gho press">Otro viaje</button><button id="copy" class="gho press">Copiar foto</button><button id="dl" class="pri press" hidden>Descargar foto</button></footer></dialog><div id="flash"></div>
