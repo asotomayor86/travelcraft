@@ -125,6 +125,8 @@ body.dis>:is(.side,#top,#chars,#stage,#tabs){-webkit-mask-image:var(--mk);mask-i
 /* Móvil: barra con tres botones y un solo panel abierto a la vez. En pantallas grandes no se aplica nada de esto */
 #tabs,#activa{display:none}
 @media(max-width:700px),(max-height:500px){
+body,#trip,#mv{position:fixed;inset:0 0 auto;height:100dvh;height:var(--alto,100dvh)}
+#q{max-height:calc(var(--alto,100dvh) - 90px)}
 body{grid-template:auto minmax(0,1fr) auto auto/minmax(0,1fr);grid-template-areas:"top" "stage" "panel" "tabs"}
 #fine{left:auto;right:0;margin:0}
 #activa{display:block;position:absolute;bottom:0;left:50%;transform:translateX(-50%);max-width:calc(100% - 128px);padding:4px 14px;border-radius:99px;font-size:14px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}body[data-panel=pal] #activa{display:none}
@@ -145,6 +147,7 @@ body{grid-template:auto minmax(0,1fr) auto/minmax(0,1fr) auto;grid-template-area
 </style>
 <nav id="tabs" class="glass" aria-label="Paneles"><button data-p="chars" aria-expanded="false" aria-controls="chars"><img alt="">Personajes</button><button data-p="pal" aria-expanded="false" aria-controls="pal"><img alt="">Pintura</button><button data-p="arm" aria-expanded="false" aria-controls="arm"><img alt="">Complementos</button></nav>
 <p id="cargando" class="glass">Cargando el mundo…</p>
+<script src="js/pantalla.js"></script>
 <script src="vendor/three.min.js"></script>
 <script src="js/monumentos.js"></script>
 <script src="js/cargar.js"></script>
