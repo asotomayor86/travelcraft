@@ -38,7 +38,8 @@ El juego se abre en `gamehub.family/travelcraft/` (regla en `next.config.ts` del
 | `GET api/yo` | Jugador, progreso y lista de fotos |
 | `PUT api/progreso` | Guarda personaje, colores, complementos y mezclas |
 | `POST api/foto` | Comprueba la respuesta, guarda la foto y envía los puntos |
-| `GET api/imagen?id=ES-2` | La foto, solo para su dueño |
+| `GET api/imagen?id=ES-2` | La foto propia; con `&jugador=ID`, la de otro jugador |
+| `GET api/galeria?jugador=ID` | Fotos de un jugador, para la galería de las estadísticas del gamehub. Exige cuenta |
 
 Los datos están en las tablas `jugadores` y `fotos` (la imagen va dentro). Cada foto suma una vez en el gamehub: 1 punto la fácil, 2 la media y 3 la difícil. Si el gamehub no responde, `fotos.partida` queda vacío y se reintenta la próxima vez que el jugador entre o consiga otra foto.
 
